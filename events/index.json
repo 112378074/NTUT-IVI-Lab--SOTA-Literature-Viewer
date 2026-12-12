@@ -1,0 +1,691 @@
+{
+  "updated": "2026-12-13",
+  "total": 90162,
+  "topics": 3731,
+  "counts": {
+    "CVPR": 23103,
+    "ICCV": 8202,
+    "ECCV": 9441,
+    "CVGIP": 36,
+    "CGW": 133,
+    "ACCV": 1348,
+    "BMVC": 2207,
+    "NeurIPS": 30162,
+    "ICLR": 15530
+  },
+  "tagged": {
+    "CVPR": 1557,
+    "ICCV": 567,
+    "ECCV": 669,
+    "CVGIP": 15,
+    "CGW": 3,
+    "ACCV": 147,
+    "BMVC": 211,
+    "NeurIPS": 380,
+    "ICLR": 182
+  },
+  "domains": {
+    "OD": 1941,
+    "CLS": 1176,
+    "AD": 603,
+    "AS": 63
+  },
+  "sources": {
+    "paper": 73310,
+    "poster": 2834,
+    "author": 26,
+    "award": 20,
+    "program": 123,
+    "accepted": 13849
+  },
+  "coverage": [
+    {
+      "c": "CVPR",
+      "y": 2020,
+      "url": "https://openaccess.thecvf.com/CVPR2020.py",
+      "status": "ok",
+      "note": "CVF 主會 1,466 筆，工作坊 522 筆（40 份目錄）。",
+      "n": 1988,
+      "topics": 171
+    },
+    {
+      "c": "CVPR",
+      "y": 2021,
+      "url": "https://openaccess.thecvf.com/CVPR2021",
+      "status": "ok",
+      "note": "CVF 主會 1,660 筆，工作坊 517 筆（43 份目錄）。",
+      "n": 2177,
+      "topics": 192
+    },
+    {
+      "c": "CVPR",
+      "y": 2022,
+      "url": "https://openaccess.thecvf.com/CVPR2022",
+      "status": "ok",
+      "note": "CVF 主會 2,074 筆，工作坊 561 筆（40 份目錄）。",
+      "n": 2635,
+      "topics": 233
+    },
+    {
+      "c": "CVPR",
+      "y": 2023,
+      "url": "https://openaccess.thecvf.com/CVPR2023",
+      "status": "ok",
+      "note": "CVF 主會 2,353 筆，工作坊 697 筆（60 份目錄）。",
+      "n": 3050,
+      "topics": 265
+    },
+    {
+      "c": "CVPR",
+      "y": 2024,
+      "url": "https://openaccess.thecvf.com/CVPR2024",
+      "status": "ok",
+      "note": "CVF 主會 2,716 筆，工作坊 855 筆（78 份目錄）。",
+      "n": 3571,
+      "topics": 223
+    },
+    {
+      "c": "CVPR",
+      "y": 2025,
+      "url": "https://openaccess.thecvf.com/CVPR2025",
+      "status": "ok",
+      "note": "CVF 主會 2,871 筆，工作坊 660 筆（56 份目錄）。",
+      "n": 3531,
+      "topics": 175
+    },
+    {
+      "c": "CVPR",
+      "y": 2026,
+      "url": "https://openaccess.thecvf.com/CVPR2026",
+      "status": "ok",
+      "note": "CVF 主會 4,042 筆，另列 Findings 941 筆，工作坊 1,168 筆（97 份目錄）。",
+      "n": 6151,
+      "topics": 298
+    },
+    {
+      "c": "CVPR",
+      "y": 2027,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "future",
+      "note": "會議年度未到，尚無可核對的正式篇目。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICCV",
+      "y": 2020,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICCV",
+      "y": 2021,
+      "url": "https://openaccess.thecvf.com/ICCV2021",
+      "status": "ok",
+      "note": "CVF 主會 1,612 筆，工作坊 465 筆（57 份目錄）。",
+      "n": 2077,
+      "topics": 180
+    },
+    {
+      "c": "ICCV",
+      "y": 2022,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICCV",
+      "y": 2023,
+      "url": "https://openaccess.thecvf.com/ICCV2023",
+      "status": "ok",
+      "note": "CVF 主會 2,156 筆，工作坊 497 筆（35 份目錄）。",
+      "n": 2653,
+      "topics": 205
+    },
+    {
+      "c": "ICCV",
+      "y": 2024,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICCV",
+      "y": 2025,
+      "url": "https://openaccess.thecvf.com/ICCV2025",
+      "status": "partial",
+      "note": "CVF 主會 2,701 筆，工作坊 771 筆（88 份目錄），2 個分頁未取得篇目。",
+      "n": 3472,
+      "topics": 182
+    },
+    {
+      "c": "ICCV",
+      "y": 2026,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICCV",
+      "y": 2027,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "future",
+      "note": "會議年度未到，尚無可核對的正式篇目。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ECCV",
+      "y": 2020,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "partial",
+      "note": "ECVA 主會目錄 1,358 筆。Springer 工作坊論文集經 Crossref 核對 280 筆，僅列已確認章節。",
+      "n": 1638,
+      "topics": 157
+    },
+    {
+      "c": "ECCV",
+      "y": 2021,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ECCV",
+      "y": 2022,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "partial",
+      "note": "ECVA 主會目錄 1,645 筆。Springer 工作坊論文集經 Crossref 核對 367 筆，僅列已確認章節。",
+      "n": 2012,
+      "topics": 188
+    },
+    {
+      "c": "ECCV",
+      "y": 2023,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ECCV",
+      "y": 2024,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "partial",
+      "note": "ECVA 主會目錄 2,387 筆。Springer 工作坊論文集經 Crossref 核對 570 筆，僅列已確認章節。",
+      "n": 2957,
+      "topics": 211
+    },
+    {
+      "c": "ECCV",
+      "y": 2025,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ECCV",
+      "y": 2026,
+      "url": "https://eccv.ecva.net/virtual/2026/papers.html",
+      "status": "partial",
+      "note": "ECVA 官方議程有論文檔的海報 2,834 筆，排除重複口頭與焦點場次。未取得已登錄的 Springer 工作坊論文集。",
+      "n": 2834,
+      "topics": 113
+    },
+    {
+      "c": "ECCV",
+      "y": 2027,
+      "url": "https://www.ecva.net/papers.php",
+      "status": "not-held",
+      "note": "本會雙年舉辦，此年非主會年度。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "CVGIP",
+      "y": 2020,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "partial",
+      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "n": 3,
+      "topics": 1
+    },
+    {
+      "c": "CVGIP",
+      "y": 2021,
+      "url": "https://ippr.org.tw/wp-content/uploads/2022/04/CVGIP2021-%E7%8D%B2%E7%8D%8E%E5%90%8D%E5%96%AE.pdf",
+      "status": "partial",
+      "note": "IPPR 獲獎名單與研究團隊公開書目",
+      "n": 9,
+      "topics": 2
+    },
+    {
+      "c": "CVGIP",
+      "y": 2022,
+      "url": "https://ippr.org.tw/wp-content/uploads/2022/09/CVGIP2022-%E7%8D%B2%E7%8D%8E%E5%90%8D%E5%96%AE.pdf",
+      "status": "partial",
+      "note": "IPPR 獲獎名單與研究團隊公開書目",
+      "n": 13,
+      "topics": 2
+    },
+    {
+      "c": "CVGIP",
+      "y": 2023,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "partial",
+      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "n": 1,
+      "topics": 1
+    },
+    {
+      "c": "CVGIP",
+      "y": 2024,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "partial",
+      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "n": 1,
+      "topics": 1
+    },
+    {
+      "c": "CVGIP",
+      "y": 2025,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "partial",
+      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "n": 4,
+      "topics": 3
+    },
+    {
+      "c": "CVGIP",
+      "y": 2026,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "partial",
+      "note": "研究團隊公開書目，未取得完整官方論文集。北科大作者頁另有屆次與地點不一致，僅按作者列出的年份標示。",
+      "n": 5,
+      "topics": 5
+    },
+    {
+      "c": "CVGIP",
+      "y": 2027,
+      "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
+      "status": "future",
+      "note": "尚未取得 2027 年正式書目。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2020,
+      "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
+      "status": "partial",
+      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "n": 4,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2021,
+      "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
+      "status": "partial",
+      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "n": 3,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2022,
+      "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
+      "status": "partial",
+      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "n": 3,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2023,
+      "url": "https://easychair.org/smart-program/CGW2023/",
+      "status": "partial",
+      "note": "取自官方分場議程。部分是已發表作品的報告，不據此主張首發或同儕審查。",
+      "n": 27,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2024,
+      "url": "https://sites.google.com/csie.ntu.edu.tw/cgw2024/",
+      "status": "partial",
+      "note": "取自官方分場議程。部分是已發表作品的報告，不據此主張首發或同儕審查。",
+      "n": 24,
+      "topics": 1
+    },
+    {
+      "c": "CGW",
+      "y": 2025,
+      "url": "https://sites.google.com/view/cgw2025/",
+      "status": "partial",
+      "note": "取自官方分場議程。部分是已發表作品的報告，不據此主張首發或同儕審查。",
+      "n": 33,
+      "topics": 0
+    },
+    {
+      "c": "CGW",
+      "y": 2026,
+      "url": "https://sites.google.com/gm.ncue.edu.tw/cgw2026/",
+      "status": "partial",
+      "note": "取自官方分場議程。部分是已發表作品的報告，不據此主張首發或同儕審查。",
+      "n": 39,
+      "topics": 2
+    },
+    {
+      "c": "CGW",
+      "y": 2027,
+      "url": "",
+      "status": "future",
+      "note": "尚未取得 2027 年正式書目。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ACCV",
+      "y": 2020,
+      "url": "https://openaccess.thecvf.com/ACCV2020?day=all",
+      "status": "ok",
+      "note": "CVF 主會 254 篇、工作坊 13 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "n": 267,
+      "topics": 28
+    },
+    {
+      "c": "ACCV",
+      "y": 2021,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "ACCV 主會為雙年會，僅收錄偶數年份。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ACCV",
+      "y": 2022,
+      "url": "https://openaccess.thecvf.com/ACCV2022?day=all",
+      "status": "ok",
+      "note": "CVF 主會 277 篇、工作坊 25 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "n": 302,
+      "topics": 42
+    },
+    {
+      "c": "ACCV",
+      "y": 2023,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "ACCV 主會為雙年會，僅收錄偶數年份。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ACCV",
+      "y": 2024,
+      "url": "https://openaccess.thecvf.com/ACCV2024?day=all",
+      "status": "ok",
+      "note": "CVF 主會 269 篇、工作坊 46 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "n": 315,
+      "topics": 35
+    },
+    {
+      "c": "ACCV",
+      "y": 2025,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "ACCV 主會為雙年會，僅收錄偶數年份。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ACCV",
+      "y": 2026,
+      "url": "https://openaccess.thecvf.com/ACCV2026?day=all",
+      "status": "ok",
+      "note": "CVF 主會 373 篇、工作坊 91 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "n": 464,
+      "topics": 42
+    },
+    {
+      "c": "ACCV",
+      "y": 2027,
+      "url": "https://openaccess.thecvf.com/menu",
+      "status": "not-held",
+      "note": "ACCV 主會為雙年會，僅收錄偶數年份。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "BMVC",
+      "y": 2020,
+      "url": "https://bmva-archive.org.uk/bmvc/2020/programme/accepted-papers/",
+      "status": "ok",
+      "note": "官方錄取名單，核對題名、作者與論文網址。",
+      "n": 196,
+      "topics": 11
+    },
+    {
+      "c": "BMVC",
+      "y": 2021,
+      "url": "https://bmva-archive.org.uk/bmvc/2021/programme/accepted-papers/",
+      "status": "ok",
+      "note": "官方錄取名單，核對題名、作者與論文網址。",
+      "n": 435,
+      "topics": 62
+    },
+    {
+      "c": "BMVC",
+      "y": 2022,
+      "url": "https://papers-bmvc2022.cvml.group/",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 365,
+      "topics": 27
+    },
+    {
+      "c": "BMVC",
+      "y": 2023,
+      "url": "https://bmvc2023.cvml.group/proceedings/",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。原網址失效的 28 篇改用會議鏡像站的同編號 PDF。",
+      "n": 267,
+      "topics": 25
+    },
+    {
+      "c": "BMVC",
+      "y": 2024,
+      "url": "https://bmvc2024.org/proceedings/conference-proceedings/",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 263,
+      "topics": 27
+    },
+    {
+      "c": "BMVC",
+      "y": 2025,
+      "url": "https://bmvc2025.bmva.org/proceedings/conference-proceedings/",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 276,
+      "topics": 23
+    },
+    {
+      "c": "BMVC",
+      "y": 2026,
+      "url": "https://bmvc2026.bmva.org/proceedings/",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 405,
+      "topics": 36
+    },
+    {
+      "c": "BMVC",
+      "y": 2027,
+      "url": "https://www.bmva.org/bmvc",
+      "status": "future",
+      "note": "未來年度，待官方公布。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2020,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 1898,
+      "topics": 20
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2021,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 2508,
+      "topics": 38
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2022,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 2834,
+      "topics": 57
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2023,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 3540,
+      "topics": 61
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2024,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 4493,
+      "topics": 65
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2025,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 5887,
+      "topics": 62
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2026,
+      "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "status": "ok",
+      "note": "官方錄取議程，核對題名、作者與論文網址。依錄取軌別去重，排除期刊展示及活動。",
+      "n": 9002,
+      "topics": 77
+    },
+    {
+      "c": "NeurIPS",
+      "y": 2027,
+      "url": "https://proceedings.neurips.cc/",
+      "status": "future",
+      "note": "未來年度，待官方公布。",
+      "n": 0,
+      "topics": 0
+    },
+    {
+      "c": "ICLR",
+      "y": 2020,
+      "url": "https://iclr.cc/virtual_2020/papers.json",
+      "status": "ok",
+      "note": "官方錄取議程，核對題名、作者與論文網址。",
+      "n": 687,
+      "topics": 10
+    },
+    {
+      "c": "ICLR",
+      "y": 2021,
+      "url": "https://iclr.cc/static/virtual/data/iclr-2021-orals-posters.json",
+      "status": "ok",
+      "note": "官方錄取議程，核對題名、作者與論文網址。",
+      "n": 860,
+      "topics": 19
+    },
+    {
+      "c": "ICLR",
+      "y": 2022,
+      "url": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+      "status": "ok",
+      "note": "官方錄取議程，核對題名、作者與論文網址。",
+      "n": 1095,
+      "topics": 16
+    },
+    {
+      "c": "ICLR",
+      "y": 2023,
+      "url": "https://iclr.cc/static/virtual/data/iclr-2023-orals-posters.json",
+      "status": "ok",
+      "note": "官方錄取議程，核對題名、作者與論文網址。",
+      "n": 1574,
+      "topics": 40
+    },
+    {
+      "c": "ICLR",
+      "y": 2024,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 2260,
+      "topics": 32
+    },
+    {
+      "c": "ICLR",
+      "y": 2025,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 3703,
+      "topics": 28
+    },
+    {
+      "c": "ICLR",
+      "y": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026",
+      "status": "ok",
+      "note": "官方正式論文集，核對題名、作者與論文網址。",
+      "n": 5351,
+      "topics": 37
+    },
+    {
+      "c": "ICLR",
+      "y": 2027,
+      "url": "https://proceedings.iclr.cc/",
+      "status": "future",
+      "note": "未來年度，待官方公布。",
+      "n": 0,
+      "topics": 0
+    }
+  ]
+}

@@ -90,10 +90,12 @@ def combine(old, new):
     main, other = (new, old) if promote or upgrade else (old, new)
     # Preserve the field order of existing records on repeated scans.
     result = {**old, **other, **main}
+    if main is new and (new["t"], new["u"]) != (old["t"], old["u"]):
+        result.pop("b", None)
     result["g"] = list(dict.fromkeys(main["g"] + other["g"]))
     if "AS" in result["g"]:
         if old.get("m"):
-            result["r"] = old["r"]
+            result["r"] = old.get("r") or other.get("r") or ["other"]
         else:
             tags = dict.fromkeys(main.get("r", []) + other.get("r", []))
             result["r"] = [t for t in tags if t != "other"] or ["other"]

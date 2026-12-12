@@ -797,6 +797,7 @@
       <a href="#" data-page="home"><span class="wide-label">研究</span>總覽</a>
       <a href="#journals" data-page="journals">期刊<span class="wide-label">新文</span></a>
       <a href="#explore" data-page="explore">歷年<span class="wide-label">論文</span></a>
+      <a href="#events" data-page="events">會議<span class="wide-label">論文</span></a>
       <a href="#rank/AD" data-page="rank"><span class="wide-label">模型</span>排名</a>
       <a href="#audit" data-page="audit">核對<span class="wide-label">紀錄</span></a>
       <a href="#saved" data-page="saved"><span class="wide-label">我的</span>收藏 <span id="saved-count"></span></a>
@@ -1386,7 +1387,7 @@ function parseHash() {
   state.dsFilter = '';
   state.odMetric = null;
   state.odAllProtocols = false;
-  if (/^(rank|audit|explore)(\/|$)/.test(h)){
+  if (/^(rank|audit|explore|events)(\/|$)/.test(h)){
     state.view=h.split('/')[0]; render(); return;
   }
   if (!h || h === 'journals' || h === 'saved') {
@@ -1433,7 +1434,7 @@ function render() {
   const crumb = document.getElementById('crumb');
   const title = document.getElementById('page-title');
   const areaSel = document.getElementById('area-selector');
-  const libraryView = ['home','journals','saved','rank','audit','explore'].includes(state.view);
+  const libraryView = ['home','journals','saved','rank','audit','explore','events'].includes(state.view);
   document.querySelector('.topbar').hidden = libraryView;
   app.classList.toggle('library-view', libraryView);
   document.querySelectorAll('[data-page]').forEach(a => {
@@ -1447,7 +1448,7 @@ function render() {
     title.textContent = '視覺檢測 SOTA 文獻檢視器';
     crumb.innerHTML = '請選擇研究領域';
     if (areaSel) areaSel.value = '';
-    if (['rank','audit','explore'].includes(state.view)) research.show(app,location.hash.slice(1).split('/'));
+    if (['rank','audit','explore','events'].includes(state.view)) research.show(app,location.hash.slice(1).split('/'));
     else library.show(app,state.view);
   } else if (state.view === 'ad') {
     back.style.display = '';

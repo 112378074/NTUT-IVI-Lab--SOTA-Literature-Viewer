@@ -1,0 +1,3039 @@
+[
+  {
+    "title": "The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "OpenMarcie: Dataset for Multimodal Action Recognition in Industrial Environments",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Bello_OpenMarcie_Dataset_for_Multimodal_Action_Recognition_in_Industrial_Environments_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Seeing Motion Through Polarity for Event-based Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Seeing_Motion_Through_Polarity_for_Event-based_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DarkShake-DVS: Event-based Human Action Recognition under Low-light and Shaking Camera Conditions",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DarkShake-DVS_Event-based_Human_Action_Recognition_under_Low-light_and_Shaking_Camera_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SFR-Net: Steering-Fusion-Refining Network in Multi-label Zero-Shot Sewer Defect Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SFR-Net_Steering-Fusion-Refining_Network_in_Multi-label_Zero-Shot_Sewer_Defect_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Thinking Beyond Labels: Vocabulary-Free Fine-Grained Recognition using Reasoning-Augmented LMMs",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Demidov_Thinking_Beyond_Labels_Vocabulary-Free_Fine-Grained_Recognition_using_Reasoning-Augmented_LMMs_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SMV-EAR: Bring Spatiotemporal Multi-View Representation Learning into Efficient Event-Based Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMV-EAR_Bring_Spatiotemporal_Multi-View_Representation_Learning_into_Efficient_Event-Based_Action_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "STUR3D: Spatio-Temporal Unified Representation Learning for 3D Object Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_STUR3D_Spatio-Temporal_Unified_Representation_Learning_for_3D_Object_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Anomaly-Related Residual Fields for Cross-domain Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Anomaly-Related_Residual_Fields_for_Cross-domain_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Condensed Test-Time Adaptation of VLMs for Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Condensed_Test-Time_Adaptation_of_VLMs_for_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Beyond Pixel Simulation: Pathology Image Generation via Diagnostic Semantic Tokens and Prototype Control",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Beyond_Pixel_Simulation_Pathology_Image_Generation_via_Diagnostic_Semantic_Tokens_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Taxonomy-Aware Representation Alignment for Hierarchical Visual Recognition with Large Multimodal Models",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/He_Taxonomy-Aware_Representation_Alignment_for_Hierarchical_Visual_Recognition_with_Large_Multimodal_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Defect Cue-Preserved Structural Feature Refinement for Few-Shot Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Defect_Cue-Preserved_Structural_Feature_Refinement_for_Few-Shot_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "QuCNet: Quantum Deep Learning Driven Multi-Circuit Network for Remote Sensing Image Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Komal_QuCNet_Quantum_Deep_Learning_Driven_Multi-Circuit_Network_for_Remote_Sensing_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "GPFlow: Gaussian Prototype Probability Flow for Unsupervised Multi-Modal Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_GPFlow_Gaussian_Prototype_Probability_Flow_for_Unsupervised_Multi-Modal_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS",
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ORIC: Benchmarking Object Recognition under Contextual Incongruity in Large Vision-Language Models",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_ORIC_Benchmarking_Object_Recognition_under_Contextual_Incongruity_in_Large_Vision-Language_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Universal-to-Specific_Dynamic_Knowledge-Guided_Multiple_Instance_Learning_for_Few-Shot_Whole_Slide_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Multi-Prototype Compactness and Boundary-Aware Synthesis for Unsupervised Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Multi-Prototype_Compactness_and_Boundary-Aware_Synthesis_for_Unsupervised_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Dual-Prototype-Guided Multi-task Learning for Unsupervised Anomaly Detection and Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Dual-Prototype-Guided_Multi-task_Learning_for_Unsupervised_Anomaly_Detection_and_Classification_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ORSATR-X: A Foundation Model based on Differential-and-Excitation Networks for Optical Remote Sensing Object Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Mo_ORSATR-X_A_Foundation_Model_based_on_Differential-and-Excitation_Networks_for_Optical_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "From Attraction to Equilibrium: Physics-Inspired Semantic Gravitons for Zero-Shot Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_From_Attraction_to_Equilibrium_Physics-Inspired_Semantic_Gravitons_for_Zero-Shot_Anomaly_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Free-Grained Hierarchical Visual Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Park_Free-Grained_Hierarchical_Visual_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised Human-Object Interaction Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Park_RegFormer_Transferable_Relational_Grounding_for_Efficient_Weakly-Supervised_Human-Object_Interaction_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Post-training Feature Pruning for Fundus Images Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pham_Post-training_Feature_Pruning_for_Fundus_Images_Classification_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Protect to Adapt: Orthogonal Subspace Control with Ranked Negative-Prompt Curriculum for Few-Shot Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Protect_to_Adapt_Orthogonal_Subspace_Control_with_Ranked_Negative-Prompt_Curriculum_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Seo_Mining_Instance-Centric_Vision-Language_Contexts_for_Human-Object_Interaction_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Wavelet-Driven 3D Anomaly Detection under Pose-Agnostic and Sparse-View",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Wavelet-Driven_3D_Anomaly_Detection_under_Pose-Agnostic_and_Sparse-View_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Omni-AD: A Large-scale and Versatile Benchmark for Industrial Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Omni-AD_A_Large-scale_and_Versatile_Benchmark_for_Industrial_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VLM4RSDet: Collaborative Optimization with Vision-Language Model for Enhancing Remote Sensing Object Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_VLM4RSDet_Collaborative_Optimization_with_Vision-Language_Model_for_Enhancing_Remote_Sensing_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Exploring Adaptive Masked Reconstruction for Self-Supervised Skeleton-Based Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Exploring_Adaptive_Masked_Reconstruction_for_Self-Supervised_Skeleton-Based_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Joint Learning of General and Diverse Patterns with Mixture of Memory Experts for Weakly-Supervised Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Joint_Learning_of_General_and_Diverse_Patterns_with_Mixture_of_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Streamlined Open-Vocabulary Human-Object Interaction Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Streamlined_Open-Vocabulary_Human-Object_Interaction_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DarkAct: A RGB-Thermal Dataset and Fusion Framework for Multimodal Low-Light Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_DarkAct_A_RGB-Thermal_Dataset_and_Fusion_Framework_for_Multimodal_Low-Light_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "The LLM Bottleneck: Why Open-Source Vision LLMs Struggle with Hierarchical Visual Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_The_LLM_Bottleneck_Why_Open-Source_Vision_LLMs_Struggle_with_Hierarchical_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "D^3FER: Dual Channel and Dual Branch Network for Robust Facial Expression Recognition under Dual Challenges",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_D3FER_Dual_Channel_and_Dual_Branch_Network_for_Robust_Facial_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Agile Deliberation: Concept Deliberation for Subjective Visual Classification",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Agile_Deliberation_Concept_Deliberation_for_Subjective_Visual_Classification_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CLEX_Complementary_Label_Exchange_Learning_for_Noisy_Facial_Expression_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Hunting Normality from Query Sample via Residual Learning for Generalist Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Hunting_Normality_from_Query_Sample_via_Residual_Learning_for_Generalist_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "RHCNet: Residual-Guided Hierarchical Calibration Network for Robust Underwater Object Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RHCNet_Residual-Guided_Hierarchical_Calibration_Network_for_Robust_Underwater_Object_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SkeletonContext: Skeleton-side Context Prompt Learning for Zero-Shot Skeleton-based Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SkeletonContext_Skeleton-side_Context_Prompt_Learning_for_Zero-Shot_Skeleton-based_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Geometry-Aligned and Anomaly-Aware Reconstruction for 3D Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Geometry-Aligned_and_Anomaly-Aware_Reconstruction_for_3D_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TACO: Task-Aware Contrastive Learning for Joint LiDAR Localization and 3D Object Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Progressive Cross-Modal Causal Intervention for Long-Term Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Progressive_Cross-Modal_Causal_Intervention_for_Long-Term_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TLMA: Mitigating the Impact of Weakly Labeled Information for Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_TLMA_Mitigating_the_Impact_of_Weakly_Labeled_Information_for_Video_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VideoNet: A Large-Scale Dataset for Domain-Specific Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yadav_VideoNet_A_Large-Scale_Dataset_for_Domain-Specific_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Target-Aware Invertible Encoder with Reconstruction Guidance for Infrared Small Target Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Target-Aware_Invertible_Encoder_with_Reconstruction_Guidance_for_Infrared_Small_Target_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Dynamic Label Noise Suppression with Optimal Teacher Pool for Facial Expression Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Dynamic_Label_Noise_Suppression_with_Optimal_Teacher_Pool_for_Facial_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MPL: Match-guided Prototype Learning for Few-shot Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Seeing Through the Noise: Improving Infrared Small Target Detection and Segmentation from Noise Suppression Perspective",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Seeing_Through_the_Noise_Improving_Infrared_Small_Target_Detection_and_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "LayoutAD: Exploring Semantic-Geometric Misalignment Reasoning for Scene Layout Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_LayoutAD_Exploring_Semantic-Geometric_Misalignment_Reasoning_for_Scene_Layout_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Rotation Invariant and Symmetry Aware Pixel Difference Network for Remote Sensing Object Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_Rotation_Invariant_and_Symmetry_Aware_Pixel_Difference_Network_for_Remote_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ADSeeker: A Knowledge-Grounded Reasoning Framework for Industry Anomaly Detection and Reasoning",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DLVP-CLIP: Enhancing Fine-Grained Zero-Shot Anomaly Detection via Dynamic Local Visual Prompting",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DLVP-CLIP_Enhancing_Fine-Grained_Zero-Shot_Anomaly_Detection_via_Dynamic_Local_Visual_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Fine-VAD: Towards Fine-Grained Video Anomaly Detection via Progressive Cross-Granularity Learning",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Complementary Prototype Mapping for Efficient Multimodal Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Complementary_Prototype_Mapping_for_Efficient_Multimodal_Anomaly_Detection_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning from Noisy Supervision: A Denoising-Debiasing Framework for Weakly Supervised Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Gamba: Mamba-based graph convolutional network with dynamic graph topology learning for action recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Gamba_Mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learning_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Trust-calibrated Collaborative Learning for Long-Tailed Visual Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trust-calibrated_Collaborative_Learning_for_Long-Tailed_Visual_Recognition_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Alert-CLIP: Abnormality-aware Latent-Enhanced Representation Tuning of CLIP for Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Alert-CLIP_Abnormality-aware_Latent-Enhanced_Representation_Tuning_of_CLIP_for_Video_Anomaly_CVPR_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning by Neighbor-Aware Semantics, Deciding by Open-Form Flows: Towards Robust Zero-Shot Skeleton Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Learning_by_Neighbor-Aware_Semantics_Deciding_by_Open-Form_Flows_Towards_Robust_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TP^2-DETR: Unlocking Deformable DETR for Zero-Shot Temporal Action Proposal Generation with Temporal Feature Pyramids",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Cheng_TP2-DETR_Unlocking_Deformable_DETR_for_Zero-Shot_Temporal_Action_Proposal_Generation_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MAGIC: Few-Shot Mask-Guided Anomaly Inpainting with Prompt Perturbation, Spatially Adaptive Guidance, and Context Awareness",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Choi_MAGIC_Few-Shot_Mask-Guided_Anomaly_Inpainting_with_Prompt_Perturbation_Spatially_Adaptive_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "REBA: Residual Mixture-of-Experts and Bidirectional Video-Text Alignment for Better Fine-grained Weakly Supervised Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Chu_REBA_Residual_Mixture-of-Experts_and_Bidirectional_Video-Text_Alignment_for_Better_Fine-grained_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "HypHOI: Exploring Hierarchical Hyperbolic Embeddings for Human-Object Interaction Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Guo_HypHOI_Exploring_Hierarchical_Hyperbolic_Embeddings_for_Human-Object_Interaction_Detection_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CurrMix: Curriculum-Enhanced MixUp for Long-Tailed Visual Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Jian_CurrMix_Curriculum-Enhanced_MixUp_for_Long-Tailed_Visual_Recognition_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MegAD: An Expert in Meta-Learning Guided Few-Shot Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Li_MegAD_An_Expert_in_Meta-Learning_Guided_Few-Shot_Anomaly_Detection_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Seeing Through Fog: Towards Fog-Invariant Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Liu_Seeing_Through_Fog_Towards_Fog-Invariant_Action_Recognition_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Co-Adaptive Graph Learning Through Coupled Spectral Refinement for 3D Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Mukkamala_Co-Adaptive_Graph_Learning_Through_Coupled_Spectral_Refinement_for_3D_Anomaly_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "B-MoE: A Body-Part-Aware Mixture-of-Experts \"All Parts Matter\" Approach to Micro-Action Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Poddar_B-MoE_A_Body-Part-Aware_Mixture-of-Experts_All_Parts_Matter_Approach_to_Micro-Action_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "BMD-45: A Large-Scale CCTV Vehicle Detection Dataset for Urban Traffic in Developing Cities",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Sharma_BMD-45_A_Large-Scale_CCTV_Vehicle_Detection_Dataset_for_Urban_Traffic_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning to Reason: Targeted Knowledge Discovery and Fuzzy Logic Update for Robust Image Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Srinivas_Learning_to_Reason_Targeted_Knowledge_Discovery_and_Fuzzy_Logic_Update_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Attention-Guided Energy Optimization for Label-Aligned Anomaly Generation",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wan_Attention-Guided_Energy_Optimization_for_Label-Aligned_Anomaly_Generation_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "A Low-Rank Learning Framework Integrating Detection, Masking, and Recovery for Occluded Facial Expression Recognition",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_A_Low-Rank_Learning_Framework_Integrating_Detection_Masking_and_Recovery_for_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "UMI-HOI: Unifying Multimodal Information with Semantic Multi-Head Attention for Human-Object Interaction Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wu_UMI-HOI_Unifying_Multimodal_Information_with_Semantic_Multi-Head_Attention_for_Human-Object_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "IRDINO: Adapting DINOv3 with Second-Order Motion Awareness for Moving Infrared Small Target Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Xu_IRDINO_Adapting_DINOv3_with_Second-Order_Motion_Awareness_for_Moving_Infrared_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Leveraging Unlabeled Data from Unknown Sources via Dual-Path Guidance for Deepfake Face Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yang_Leveraging_Unlabeled_Data_from_Unknown_Sources_via_Dual-Path_Guidance_for_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ReMem: A Dynamic Memory Evolution Detector for Zero-Shot Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yi_ReMem_A_Dynamic_Memory_Evolution_Detector_for_Zero-Shot_Anomaly_Detection_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Logical Consistency Optimization for Few-Shot Weakly Supervised Video Anomaly Detection",
+    "venue": "CVPR 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Zheng_Logical_Consistency_Optimization_for_Few-Shot_Weakly_Supervised_Video_Anomaly_Detection_CVPRF_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MAP-VD: Cross Match-Guided Video Diffusion for AM Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/A4VM/html/Paul_MAP-VD_Cross_Match-Guided_Video_Diffusion_for_AM_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Deconfounding Demographic Bias Estimation in Facial Expression Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Ferre_Deconfounding_Demographic_Bias_Estimation_in_Facial_Expression_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SBF: Augmenting Skeleton for Effective Video-based Human Action Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Peng_SBF_Augmenting_Skeleton_for_Effective_Video-based_Human_Action_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Confidence-Gated Calibration for Video-based Facial Expression Recognition in-the-Wild",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Savchenko_Confidence-Gated_Calibration_for_Video-based_Facial_Expression_Recognition_in-the-Wild_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "A Two-Stage Dual-Modality Model for Facial Expression Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ABAW/html/Sun_A_Two-Stage_Dual-Modality_Model_for_Facial_Expression_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SAM-OOD: Foundation-Model-Guided Unknown Mining for Object-Level Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/ADFM/html/Kanwal_SAM-OOD_Foundation-Model-Guided_Unknown_Mining_for_Object-Level_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Enhancing Aerial Pedestrian Detection via High-Resolution P2 Feature Integration in YOLOv12",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/AERO-HPR/html/S_Enhancing_Aerial_Pedestrian_Detection_via_High-Resolution_P2_Feature_Integration_in_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Thermal Anomaly Detection using Physics Aware Neuromorphic Networks: Comparison between Raw and L1C Sentinel-2 Data",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/AI4Space/html/Smith_Thermal_Anomaly_Detection_using_Physics_Aware_Neuromorphic_Networks_Comparison_between_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "From Pixels to Privacy: Temporally Consistent Video Anonymization via Token Pruning for Privacy Preserving Action Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/AIMS/html/Aslam_From_Pixels_to_Privacy_Temporally_Consistent_Video_Anonymization_via_Token_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Evaluating Web-trained Facial Expression Recognition in Naturalistic Collaborative Learning",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/CV4Edu/html/Anindho_Evaluating_Web-trained_Facial_Expression_Recognition_in_Naturalistic_Collaborative_Learning_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Focusing Attention in Self-Supervised Learning for Action Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/CV4Smalls/html/Tibrewal_Focusing_Attention_in_Self-Supervised_Learning_for_Action_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Multimodal for Cervical Cancer Histopathology Classification and Automated Diagnostic Report Generation",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVMI/html/Nakasi_Multimodal_for_Cervical_Cancer_Histopathology_Classification_and_Automated_Diagnostic_Report_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Chang_BST_Badminton_Stroke-type_Transformer_for_Skeleton-based_Action_Recognition_in_Racket_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Transition-Constrained Sequence Modeling for Fine-Grained Skating Action Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Koshkina_Transition-Constrained_Sequence_Modeling_for_Fine-Grained_Skating_Action_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Which Frames Matter? Frame Selection for Training Object Detectors on Driving Videos",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DataCV/html/Avena_Which_Frames_Matter_Frame_Selection_for_Training_Object_Detectors_on_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VLA-AD: Agentic Vision-Language Foundation Models for Context-Aware Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DataMFM/html/Belhadi_VLA-AD_Agentic_Vision-Language_Foundation_Models_for_Context-Aware_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Uncertainty-Guided Data Curation for 3D Object Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DataMFM/html/Durasov_Uncertainty-Guided_Data_Curation_for_3D_Object_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "GaussianDet3D: Bridging Gaussian Splatting and Sparse LiDAR Detection for Multi-View 3D Object Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DriveX/html/Tamim_GaussianDet3D_Bridging_Gaussian_Splatting_and_Sparse_LiDAR_Detection_for_Multi-View_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Calibration-Free View-Agnostic Monocular 3D Object Detection for Urban Scenes",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DriveX/html/Turkcan_Calibration-Free_View-Agnostic_Monocular_3D_Object_Detection_for_Urban_Scenes_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Agentic Prompt Optimization with Visual Contrastive Reasoning for Fine-Grained Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/FGVC13/html/Goncalves_Agentic_Prompt_Optimization_with_Visual_Contrastive_Reasoning_for_Fine-Grained_Classification_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "HSIFoodInspection: A Comprehensive Hyperspectral Dataset for Industrial Food Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/MTF/html/Zhang_HSIFoodInspection_A_Comprehensive_Hyperspectral_Dataset_for_Industrial_Food_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Towards Robust Object Detection in Underwater Sonar Imagery: A Cross-Modality Transfer Learning Study Leveraging RGB, FLS, and SAS Data",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/html/Auer_Towards_Robust_Object_Detection_in_Underwater_Sonar_Imagery_A_Cross-Modality_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Thermal-Adapted RF-DETR with Skyline-Guided Filtering and Cross-Scale Fusion for Maritime Thermal Object Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/html/Jo_Thermal-Adapted_RF-DETR_with_Skyline-Guided_Filtering_and_Cross-Scale_Fusion_for_Maritime_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Mine-JEPA: In-Domain Self-Supervised Learning for Mine-Like Object Classification in Side-Scan Sonar",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/html/Kwon_Mine-JEPA_In-Domain_Self-Supervised_Learning_for_Mine-Like_Object_Classification_in_Side-Scan_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Optimization-Diverse Transformer Adaptation with Gated Heterogeneous Fusion for Robust Thermal Object Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/html/Tsai_Optimization-Diverse_Transformer_Adaptation_with_Gated_Heterogeneous_Fusion_for_Robust_Thermal_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "BSMAD:Bridging Semantic and Structural Manifolds for Robust Cross-Modality Medical Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/Med-Reasoner/html/Lin_BSMADBridging_Semantic_and_Structural_Manifolds_for_Robust_Cross-Modality_Medical_Anomaly_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "NTIRE 2026 Challenge Report on Anomaly Detection of Face Enhancement for UGC Images",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Addressing Data Scarcity in Depth-Based Human Action Recognition via Zero-Shot Depth Estimation",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PBVS/html/Angyal_Addressing_Data_Scarcity_in_Depth-Based_Human_Action_Recognition_via_Zero-Shot_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "An End-to-End Trainable Multi-Scale CRF Framework for Decision Fusion in Multi-Modal Remote Sensing Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PBVS/html/Chaudhuri_An_End-to-End_Trainable_Multi-Scale_CRF_Framework_for_Decision_Fusion_in_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ACCOR: Attention-Enhanced Complex-Valued Contrastive Learning for Occluded Object Classification Using mmWave Radar IQ Signals",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PBVS/html/Hagele_ACCOR_Attention-Enhanced_Complex-Valued_Contrastive_Learning_for_Occluded_Object_Classification_Using_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SCR-Guided Difficulty-Aware Optimization for Infrared Small Target Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PBVS/html/Sevim_SCR-Guided_Difficulty-Aware_Optimization_for_Infrared_Small_Target_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "FAM-Match: Fractal-Aligned Manifold Matching with Adaptive Routing Framework for Semi-Supervised Medical Image Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Gayen_FAM-Match_Fractal-Aligned_Manifold_Matching_with_Adaptive_Routing_Framework_for_Semi-Supervised_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Hierarchical Uncertainty-Aware Deep Simplex Classification for Open-Set Medical Image Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Khoshbakht_Hierarchical_Uncertainty-Aware_Deep_Simplex_Classification_for_Open-Set_Medical_Image_Recognition_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "EntroMix: Clinically-Aware Self-Paced Generative Augmentation for Imbalanced Medical Image Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Kumar_EntroMix_Clinically-Aware_Self-Paced_Generative_Augmentation_for_Imbalanced_Medical_Image_Classification_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Few-Shot Learning based Multimodal Skin Lesion Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/PHAROS-AIF-MIH/html/Pani_Few-Shot_Learning_based_Multimodal_Skin_Lesion_Classification_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Sports Form Anomaly Detection Using Skeleton-PatchCore",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/html/Shirai_Sports_Form_Anomaly_Detection_Using_Skeleton-PatchCore_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DiagHOI: A Diagnostic Benchmark for Human-Object Interaction Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/html/Wang_DiagHOI_A_Diagnostic_Benchmark_for_Human-Object_Interaction_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Bridging Semantic and Structural Manifolds: Zero-Shot Single-Temporal Anomaly Detection in Remote Sensing",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Lin_Bridging_Semantic_and_Structural_Manifolds_Zero-Shot_Single-Temporal_Anomaly_Detection_in_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "UFMADS: A Unified Framework for Prompt-Guided Medical Anomaly Detection and Segmentation",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Lin_UFMADS_A_Unified_Framework_for_Prompt-Guided_Medical_Anomaly_Detection_and_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SubtleDC: Drift-Guided Coreset Selection for Robust Few-Shot Industrial Anomaly Detection under Fixed Post-Training Quantization",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Shinde_SubtleDC_Drift-Guided_Coreset_Selection_for_Robust_Few-Shot_Industrial_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Camo-M3FD: A New Benchmark Dataset for Cross-Spectral Camouflaged Pedestrian Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Velesaca_Camo-M3FD_A_New_Benchmark_Dataset_for_Cross-Spectral_Camouflaged_Pedestrian_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Anomalies Prefer Curves: A Training-Free Hyperbolic Geometric Prior for Few-Shot Visual Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/SVC/html/Xu_Anomalies_Prefer_Curves_A_Training-Free_Hyperbolic_Geometric_Prior_for_Few-Shot_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "GeoSphere-DETR: Geometry-Aware RT-DETR with Sphere-Consistency Re-scoring for Robust Citrus Orchard Fruit Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/V4A/html/Liu_GeoSphere-DETR_Geometry-Aware_RT-DETR_with_Sphere-Consistency_Re-scoring_for_Robust_Citrus_Orchard_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Wasserstein Flow Networks: Forward-Pass Optimal Transport for Cross-Domain Agricultural Anomaly Segmentation",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/V4A/html/Sar_Wasserstein_Flow_Networks_Forward-Pass_Optimal_Transport_for_Cross-Domain_Agricultural_Anomaly_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PALADIN: Prompt-Aligned Localization and Anomaly Detection with DINOv3",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VAND/html/Basaran_PALADIN_Prompt-Aligned_Localization_and_Anomaly_Detection_with_DINOv3_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Are Anomaly Scores Telling the Whole Story? A Benchmark for Multilevel Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VAND/html/Cao_Are_Anomaly_Scores_Telling_the_Whole_Story_A_Benchmark_for_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "From Surveillance to Mobile Robots: Regime-Aware Video Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VAND/html/Sasaki_From_Surveillance_to_Mobile_Robots_Regime-Aware_Video_Anomaly_Detection_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "RadioCore: Few-Shot Industrial Anomaly Segmentation with Multi-Scale Radio ViT Features",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VISION26/html/Ali_RadioCore_Few-Shot_Industrial_Anomaly_Segmentation_with_Multi-Scale_Radio_ViT_Features_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Anomaly-to-Normal Translation: A Training Paradigm for Feature-Based 3D Point Cloud Anomaly Detection",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VISION26/html/Fichtel_Anomaly-to-Normal_Translation_A_Training_Paradigm_for_Feature-Based_3D_Point_Cloud_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "RAGT-Net: Robust Adversarial Geometric Tension for Box-Supervised Industrial Defect Segmentation",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VISION26/html/He_RAGT-Net_Robust_Adversarial_Geometric_Tension_for_Box-Supervised_Industrial_Defect_Segmentation_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Dataset and Baseline Method for Long-range X-ray Image Enhancement, 3D Reconstruction, and Object Recognition",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/VISION26/html/ONeill_Dataset_and_Baseline_Method_for_Long-range_X-ray_Image_Enhancement_3D_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Activation-Based Concept Extraction for Explainability in Image Classification",
+    "venue": "CVPR 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/XAI4CV/html/Bianchi_Activation-Based_Concept_Extraction_for_Explainability_in_Image_Classification_CVPRW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CoT-PL: Chain-of-Thought Pseudo-Labeling for Open-Vocabulary Object Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3265",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Gen2Balance: Generative Balancing for Long-Tailed Video Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3293",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3350",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Why Can't I Open My Drawer? Mitigating Object-Driven Shortcuts in Zero-Shot Compositional Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3461",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MV2GF: Multi-view Pedestrian Detection with a Visual Geometric Foundation Model",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3498",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VarProtoAD: Variational Prototype-Conditioned Prompting for Zero-Shot Anomaly Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3553",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TACO-Net: Topological Signatures Triumph in 3D Object Classification",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3582",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DAP: Doppler-aware Point Network for Heterogeneous mmWave Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3612",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Rethinking IRSTD: Single-Point Supervision Guided Encoder-only Framework is Enough for Infrared Small Target Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3698",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DART: Deformable Adaptive Reasoning with Temporal Queries for Online Skeleton-Based Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3850",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "InfraNet: Quality-Aware RGB Guidance for Infrared Object Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3873",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CerDETR: Cell-Prior Empowered DETR for Cervical Lesion Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/3977",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "BIP: Bi-level Information Transfer and Completion Prompting for Visual Recognition with Missing Modalities",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4101",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Amplify, Aggregate, and Adjust: VideoMAE-based Holistic-Subtle Aggregation for Micro-Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4219",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Beyond Alignment: A Generative Matching Paradigm via Flow Matching for Zero-Shot Skeleton-Based Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4234",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Saber: Anchoring Semantics to Scale-Aware Kinetic Salience for Zero-Shot Skeleton Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4247",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Path-JEPA: Path Signature Based Predictive Learning for Skeleton Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4270",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DeCo: Zero-Shot Anomaly Generation through Decoupling and Recoupling",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4318",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "UniScale: Arbitrary-Scale Anomaly Generation",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4322",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Modality-Aware Out-of-Distribution Detection for Multi-Modal Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4417",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Beyond Common Sense: Grounding Logical Anomaly Detection in Inspection Criteria",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4468",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Zero-Shot Quantization for Object Detectors using Off-the-Shelf Generative Models",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4509",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DDStereo: Efficient Dual Decoder Transformers for Stereo 3D Road Anomaly Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4686",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CLUE-VAD: Structured Semantic Clues for Understanding Explainable Events in Video Anomaly Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4744",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Group3D: MLLM-Guided Semantic Grouping for Open-Vocabulary 3D Object Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/4759",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Taming Dynamic Clutter: Variance-Driven Adaptive Gain Control for Bio-inspired Small Target Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5061",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "FuDU: A Fuzzy Dual-dimension Uncertainty Framework for Streaming Active Learning in Industrial Defect Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5087",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VICAL: Vicinal Consistency Alignment for Long-Tailed Visual Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5153",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "HLRAD: High-dimensional Latent Representation for Unified Anomaly Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5190",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "HVA-Fusion:Hierarchical Velocity-Aware 4D Radar-LiDAR Fusion for Robust 3D Object Detection",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5272",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Denoising-Enhanced Coarse-to-Fine Infrared Small Target Detection with Attention Prior-Guided Knowledge Distillation",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5434",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Noise-Robust Facial Expression Recognition via Mamba-driven Neighbor Weight Refinement",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5837",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Partial Skeleton Visibility for Action Recognition: A Constrained Field-of-View Approach",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5914",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Remembering Across Blocks: Topology-Conditioned Block-Progressive Memory for Skeleton-Based Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5958",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Defect-aware Hybrid Prompt Optimization for Zero-Shot Multi-type Anomaly Detection and Segmentation",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5970",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Bayesian Uncertainty Attribution-Guided Fine-Tuning for Open-Set Action Recognition",
+    "venue": "ECCV 2026 · 大會海報",
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5989",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TCA: Template-Conditioned Aggregation for Accurate Few-Shot Object Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Zhan_TCA_Template-Conditioned_Aggregation_for_Accurate_Few-Shot_Object_Recognition_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Scale-Aware Fusion and Constant False-Alarm-Rate Regularization for Small-Object Detection in Real-Time DETRs",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Shalev_Scale-Aware_Fusion_and_Constant_False-Alarm-Rate_Regularization_for_Small-Object_Detection_in_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Stabilizing and Aligning Self-Supervised Knowledge for Medical Image Classification",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Bang_Stabilizing_and_Aligning_Self-Supervised_Knowledge_for_Medical_Image_Classification_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Wu_Reflect_for_Free_Symmetry_for_Training-Free_Point_Cloud_3D_Anomaly_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "QCLR: A Plug-in Robustification Module via Quantization for Contrastive Learning in Self-Supervised Skeleton-Based Human Action Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Chen_QCLR_A_Plug-in_Robustification_Module_via_Quantization_for_Contrastive_Learning_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TEPNet for Tri-stage Evidence Preservation in Insulator Defect Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/MohanZeng_TEPNet_for_Tri-stage_Evidence_Preservation_in_Insulator_Defect_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Complex Normality Matters: A Benchmark and Lightweight Detector for Logical and Structural Anomaly Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Nakanishi_Complex_Normality_Matters_A_Benchmark_and_Lightweight_Detector_for_Logical_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Modality-Observable Factorized Text Alignment for RGB-Skeleton Open-Vocabulary Action Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Lee_Modality-Observable_Factorized_Text_Alignment_for_RGB-Skeleton_Open-Vocabulary_Action_Recognition_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "AG-JEPA: Anatomy-Guided Joint-Embedding Predictive Architecture for 3D CT Image Classification",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Wimalasiri_AG-JEPA_Anatomy-Guided_Joint-Embedding_Predictive_Architecture_for_3D_CT_Image_Classification_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Structured Fusion Extensions to Improve the Multi-Modal Cross-Fusion Transformer for Object Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Bouchaala_Structured_Fusion_Extensions_to_Improve_the_Multi-Modal_Cross-Fusion_Transformer_for_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Disagreement-Guided Pseudo-Label Selection for Annotation-Free Camouflaged Object Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Li_Disagreement-Guided_Pseudo-Label_Selection_for_Annotation-Free_Camouflaged_Object_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "FBard: Feature-Level Background Recalibration for Unsupervised Anomaly Detection in Unconstrained Environments",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Hu_FBard_Feature-Level_Background_Recalibration_for_Unsupervised_Anomaly_Detection_in_Unconstrained_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Atlas-Guided Reasoning for Fine-Grained Visual Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Kobayashi_Atlas-Guided_Reasoning_for_Fine-Grained_Visual_Recognition_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Grounded Concepts Meet SAM3 for Training-Free Logical Anomaly Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Gao_Grounded_Concepts_Meet_SAM3_for_Training-Free_Logical_Anomaly_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Motion That Survives the Dark: Illumination-Robust Riesz-Phase Motion for Frozen Foundation-Model Video Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Kim_Motion_That_Survives_the_Dark_Illumination-Robust_Riesz-Phase_Motion_for_Frozen_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "UBMNet: Uncertainty-driven Bidirectional Mamba Network for Infrared Small Target Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Li_UBMNet_Uncertainty-driven_Bidirectional_Mamba_Network_for_Infrared_Small_Target_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Subtoken Vision Transformer for Fine-grained Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Zhu_Subtoken_Vision_Transformer_for_Fine-grained_Recognition_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Weave Mamba Fusion: Global Cross-Scale Interaction for Lightweight Face Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Kim_Weave_Mamba_Fusion_Global_Cross-Scale_Interaction_for_Lightweight_Face_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Higher-Order Structural Relation Learning for Semi-Supervised Pathology Image Classification",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/C_Higher-Order_Structural_Relation_Learning_for_Semi-Supervised_Pathology_Image_Classification_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "From Dataset Spectral Geometry to Network Weights: A Geometry-Aware Initialization for Sigmoidal MLPs in Image Classification",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Chu_From_Dataset_Spectral_Geometry_to_Network_Weights_A_Geometry-Aware_Initialization_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Anonymized but Not Anonymous: Multi-Cue Identity Leakage in Privacy-Preserving Action Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Adaptive Observation Control for Active Visual Recognition",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Li_Adaptive_Observation_Control_for_Active_Visual_Recognition_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning Residual Reliability for 3DGS-based Pose-Agnostic Anomaly Detection",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/O_Learning_Residual_Reliability_for_3DGS-based_Pose-Agnostic_Anomaly_Detection_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Training-free Logical Anomaly Detection via VLM-based Automated Prompting and Patch-Text Alignment",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Jin_Training-free_Logical_Anomaly_Detection_via_VLM-based_Automated_Prompting_and_Patch-Text_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "On the Uncertainty of Night-Time Traffic Object Detection: Annotation or Enhancement, What Matters More?",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Siar_On_the_Uncertainty_of_Night-Time_Traffic_Object_Detection_Annotation_or_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "VFM-3DAD: Language-Free Zero-shot 3D Anomaly Detection via Visual Foundation Models",
+    "venue": "ACCV 2026 · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026/html/Mikami_VFM-3DAD_Language-Free_Zero-shot_3D_Anomaly_Detection_via_Visual_Foundation_Models_ACCV_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Drop the Details, Get the Gist: Dynamic Conceptual Representation for Video Recognition",
+    "venue": "ACCV 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026W/MM4SciReal/html/Yoshiyama_Drop_the_Details_Get_the_Gist_Dynamic_Conceptual_Representation_for_ACCVW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Rare-AD: Unsupervised Soft-Tissue Sarcoma Anomaly Detection via Information-Capacity Weighting and Prototype Memory",
+    "venue": "ACCV 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026W/SmallData-CV/html/Rahmaniar_Rare-AD_Unsupervised_Soft-Tissue_Sarcoma_Anomaly_Detection_via_Information-Capacity_Weighting_and_ACCVW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Towards Fine-Grained Image Recognition from Scratch with Teacher-Guided Data Augmentation",
+    "venue": "ACCV 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026W/SmallData-CV/html/Rios_Towards_Fine-Grained_Image_Recognition_from_Scratch_with_Teacher-Guided_Data_Augmentation_ACCVW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Evaluating Hyperparameter Robustness of Backbone and Pretraining Strategies in Fine-Grained Image Recognition",
+    "venue": "ACCV 2026 Workshops · 論文集",
+    "url": "https://openaccess.thecvf.com/content/ACCV2026W/CV4DC/html/Surya_Evaluating_Hyperparameter_Robustness_of_Backbone_and_Pretraining_Strategies_in_Fine-Grained_ACCVW_2026_paper.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Geometry-Constrained Dynamic Hypergraph Convolutional Network with Contrastive Score Refinement for Skeleton-Based Action Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00012.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00300.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TSkel-Mamba: Temporal Dynamic Modeling via State Space Model for Human Skeleton-based Action Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00471.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Adapting Foundational Image Models to Video Action Recognition Model via Learnable Context Tokens",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00565.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "AliGen: Benchmarking and Advancing Few-Shot Industrial Anomaly Generation under Object-Level Misalignment",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00569.html",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MEIA: Reliability-Aware Multimodal Learning for Joint Emotion, Intention, and Action Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00715.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "BUSTER: Adaptive Sampling for VLM-guided Unsupervised Video Anomaly Detection",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01051.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Dynamic Regularization for Adaptive Conformal Prediction in Deep Image Classifiers",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01065.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Advancing Semiconductor Inspection: A New Dataset and Approach for Robust Anomaly Detection with Large Vision Language Models",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01086.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PPS: Plug-and-Play Saccadic Vision for Fine-Grained Classification",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01221.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Reachability Is Not Generalization: Understanding Verb--Noun Decomposition in Assembly Action Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01595.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Few-Shot Logical Anomaly Detection via Symbolic Constraint Extraction with Grounded Explanations",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01615.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ReCalMatch: Reliability-Calibrated Semantic Guidance for Semi-Supervised Fine-Grained Recognition",
+    "venue": "BMVC 2026 · 論文集",
+    "url": "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01645.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Spatial-temporal Attributes Enhanced Prompt Weighting and Fusion for Video Recognition",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=JSGGhTC9BN",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Do We Really Need Diffusion for Generative Object Detection? A Minimal Prototype Perspective",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=M42HRdwz6B",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Reasoning-based Spatial Prior (RSP): Learning Spatial Priors from Multimodal LLMs for Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Fv4YeGg2aV",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TrAction: Action Recognition with Sparse Trajectories",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=BiWI5m66G8",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Uncertainty-Aware Listwise Reinforcement Fine-Tuning for Fine-Grained Visual Classification",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=CYOjPaQTZA",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "FACETS: Cross-Granularity Vision--Language Modeling for 3D Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=GU2KPq4O7s",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "On the Pitfalls of Instance-Based Dynamic Curricula on Image Classification Benchmarks",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=MF2F6p7JOi",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning a Task-Adaptive Low-Dimensional Semantic Space for Improved Visual Classification",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Yzl6jqkOM4",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "RadarMAE: Injecting Physical Inductive Biases into Masked Autoencoders for Advanced Radar Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=VekzozkJua",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=9p9YEuoqnX",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "HARMONY: Hierarchical Anchor Retrieval on Manifold for Oblivious-source Machinery Acoustic Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=3OMsg8le1w",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "SpanFormer: Multi-Level Adaptive Sparsity for Object Detection in High-Resolution Wide Shots",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=2VF28peAaM",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Internal Evaluation of Unsupervised Anomaly Detection Algorithms with Explanation",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=nph44qznwG",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Generative Object Detection with Co-Training",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=IdUJaSN2pj",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Zj6ihufW1x",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MLLM Makes Strong Backbone for Multi-Modal Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=v1agOOP2QN",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Reinforcement learning enhanced flow matching for reference-based tumor generation on unpaired CT images",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=zSCkPewf7l",
+    "date": "2026",
+    "domains": [
+      "AS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Structure and Semantic-Guided Closed-Loop Medical Image Anomaly Detection via Multi-Agent Collaboration",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=LplVYRTK4x",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Vendi Anomaly Scores for Efficient and Accurate Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=uT5yKtgYS0",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Learning Collision‑Free Dispatch Policies for Route‑Wise Decision‑Dependent Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=s01jPERPlb",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "TACO: Towards Task-Consistent Open-Vocabulary Adaptation in Video Recognition",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=9qHLzDW8KJ",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Stabilizing Few-Shot Object Detection with Language-Conditioned Probabilistic Prototypes",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=pi6vqZBaUT",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "When Do Cosine Prototypes Mislead? A Whitening-Aware Benchmark for Frozen-Feature Image Classification",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=7nyfFNceM0",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "LookWhen? Fast Video Recognition by Learning When, Where, and What to Compute",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=rzaezKzgbP",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Topology-Aware Optimal Transport for Source-Free Test-Time Adaptation in Anomaly Segmentation",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=kG41FPloKc",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Intervention-Guided Image-Free Classifier Expansion for Fine-Grained Recognition",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=xXksVKeYKi",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Disentangling Where and When: Factored Spatio-Temporal Explanations for Video Action Recognition",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=jaIWjThmrT",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "How Far Is Too Far? Object Recognition Declines Monotonically with Semantic Distance",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=xY4SuwZDLZ",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Mobility Helps Learning: Unsupervised Model Adaptation for Object Recognition via Movement",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=I0549xWO9a",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CA-Judge: Teach Large Models to Judge Anomalies via Comparison for Video Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Km1kogguK0",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "AWP: Activation-based Window Pruning for Gigapixel Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=cGbkslrrsi",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "EviAttr-OW: Evidential Attribute Reasoning for Open World Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=UNSLchC9SB",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "LCD$^3$: Layout-Conditioned Diffusion for Dataset Distillation in Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=htxCgIKQGB",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Rethinking Infrared Small Target Detection: A Foundation Driven Efficient Paradigm",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Qn0yKoTwqF",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=KGsOIl5BNC",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=VGzoNiwKMJ",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Query as a Resource: Activity-Cost Guided Remote Sensing Domain-Incremental Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=v4SMwpRLeM",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "CoOVD: Continual Open-Vocabulary Object Detection with Novel Concept Injection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=4of16OWJXb",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "iDETR: Implicit DETR for Tiny Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=afWSKToToO",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weathers",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=TAXQQlBzoz",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Target-Aware Nuisance Shaping for Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=StCJMk2C8F",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Nature3D-AD: Geometry-Aware Feature Learning for Natural-Growth 3D Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=WWUQ1mmWsN",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PRISM: Priority-Guided Scanning in the Wavelet Domain for UAV Maritime Small Object Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=Pwl0o1ErZL",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "The BV4 Benchmark for Unsupervised Anomaly Detection in High-Dimensional Spectral Data Streams",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=P7kl1h3l3q",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Beyond Normal References: Discriminative Few-Shot Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=MZQzx0Papt",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "An Efficient Cross-modal Feature Reconstruction Model for Multimodal Multi-class Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=LQQHB5gOGa",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Layer Precision Reduction for Deep Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=0Ygs7obN42",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "We Need to Rethink Benchmarking in Anomaly Detection",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=x04YwfpsQV",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PoseBridge: Bridging the Skeletonization Gap for Zero-Shot Skeleton-Based Action Recognition",
+    "venue": "NeurIPS 2026 · 錄取名單",
+    "url": "https://openreview.net/forum?id=GqheFyyPQn",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "EVEREST: A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0b6566f471cd601cbfc895962623124e-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "LINK: Learning Instance-level Knowledge from Vision-Language Models for Human-Object Interaction Detection",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/15f6a10899f557ce53fe39939af6f930-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Point-wise Anomaly Detection via Fold-bifurcation ODE",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/19dc8bc893019f7317df1c3bb30bffe2-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Self-Guided Low Light Object Detection Framework",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b00b3331bd0f5fbfdd966ac06338f6d-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "From Static Benchmarks to Dynamic Protocol: Agent-Centric Text Anomaly Detection for Evaluating LLM Reasoning",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2ff46d83d1dcc063e075058b29d55efe-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Entropy Regularizing Activation: Boosting Continuous Control, Large Language Models, and Image Classification with Activation as Entropy Constraints",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/36636f1009939960aa2f9e28d28c8a7d-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Video-STAR: Reinforcing Open-Vocabulary Action Recognition with Tools",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5492ecbce4439401798dcd2c90be94cd-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Part-level Semantic-guided Contrastive Learning for Fine-grained Visual Classification",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/660cf2a1eabe448920a3ab6754555adb-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Random Anchors with Low-rank Decorrelated Learning: A Minimalist Pipeline for Class-Incremental Medical Image Classification",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/68a3919db3858f548dea769f2dbba611-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Retain and Adapt: Auto-Balanced Model Editing for Open-Vocabulary Object Detection under Domain Shifts",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d998a2ae756f71fe3b6fb29bf015a45-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7038033f576a57a1c8469f2c6c280fcc-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PTNET: A PROPOSAL-CENTRIC TRANSFORMER NET- WORK FOR 3D OBJECT DETECTION",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8995993d267236a6bb90bace6ece185f-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "DiVE-k: DIFFERENTIAL VISUAL REASONING FOR FINE-GRAINED IMAGE RECOGNITION",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ada418ae9b6677dcda32d9dca0f7441f-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "CLS"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0916c29bc32d57e2c86a63e8f2df9f2-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "Enhancing Vision Transformers for Object Detection via Context-Aware Token Selection and Packing",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b8b14bd986bb744270290c9f2b410bcd-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "OD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  },
+  {
+    "title": "PIRN: Prototypical-based Intra-modal Reconstruction with Normality Communication for Multi-modal Anomaly Detection.",
+    "venue": "ICLR 2026 · 論文集",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7e7fabd73b3df96c54a320862afcb78-Abstract-Conference.html",
+    "date": "2026",
+    "domains": [
+      "AD"
+    ],
+    "added": "2026-12-13",
+    "type": "會議與專書"
+  }
+]

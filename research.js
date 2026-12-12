@@ -102,9 +102,12 @@ const research = (() => {
         <div class="rank-lines">${entries.map((x,i)=>{
           if(last!==x.value)rank=i+1;
           last=x.value;
-          return `<div class="place ${rank===1?'leading':''}"><b>${rank}</b><span>${esc(x.method)}</span><strong>${x.value}</strong></div>`;
+          return `<div class="place ${rank===1?'leading':''}"><b>${rank}</b><span>${esc(x.method)}<small class="checked-label">${({row:'原表列比對',col:'原表欄比對',visual:'原表圖像核對'})[x.check]||'核對中'}${x.change?' · '+esc(x.change):''}</small></span><strong>${x.value}</strong></div>`;
         }).join('')}</div>
-        <div class="rank-note">${esc(b.evidence)}</div></div>`;
+        <div class="rank-note">${esc(b.evidence)}
+         <details class="proof"><summary>核對來源與版本 · ${esc(b.checked)}</summary>
+         ${link(b.url,b.paper)}<br>本表依列出的模型與設定排序，並列分數採相同名次。數值與來源比對，未重新訓練模型。<br>
+         <code>${esc(b.id)} · SHA-256 ${esc(b.sha256)}</code></details></div></div>`;
     }
     return `<section class="rank-view">${heading}${notice}${controls}${table}${list}${missing.length?`<p class="vnote">另有 ${missing.length} 個舊資料集或任務待補齊可比證據，暫不排序。</p>`:''}</section>`;
   }
@@ -171,8 +174,8 @@ const cached={};
     return cached[year];
   }
   function explore(app,area,route='',query=''){
-    app.innerHTML=`<div class="v-head"><h1>歷年論文</h1><a href="#audit">舊站核對紀錄 ↗</a></div>
-      <p class="vnote">2020–2027 · 跨期刊、會議與預印本。資料由 Crossref、OpenAlex、arXiv 及原始文獻彙整，按 DOI、網址或長標題合併。跨領域可重複標記。自動分類有誤收、漏收的可能，未直接查詢 Scopus。</p>
+    app.innerHTML=`<div class="v-head"><h1>歷年論文</h1><a href="#events">按研討會瀏覽 ↗</a></div>
+      <p class="vnote">2020–2027 · 跨期刊、會議與預印本。資料由 Crossref、OpenAlex、arXiv、大會目錄及原始文獻彙整，按 DOI、網址或長標題合併。跨領域可重複標記。自動分類有誤收、漏收的可能，未直接查詢 Scopus。</p>
       <div class="research-filters">
        <select id="exp-dom" aria-label="研究領域">${opt('','全部領域')+Object.entries(names).map(([k,t])=>opt(k,t)).join('')}</select>
        <select id="exp-rt" aria-label="合成技術">${opt('','全部合成技術')+Object.entries(tech).map(([k,t])=>opt(k,t)).join('')}</select>
@@ -213,15 +216,72 @@ const cached={};
         <div class="publine">${p.g.map(k=>tab(k)).join('')}<span>${esc(p.v)}</span><time>${esc(p.d)}</time>
          ${future(p)?'<b class="pending-note">未來卷期</b>':''}${p.m?`<b>${esc(p.m)}</b>`:''}</div>
         <h3>${link(p.u,p.t)}</h3>
-        <div class="vnote">${p.p==='其他'?'':esc(p.p)+' · '}${esc(p.k)} · ${esc(p.s)} ${(p.r||[]).map(t=>esc(tech[t])).join(' / ')} ${p.alt?link(p.alt,'arXiv'):''}</div>
+        <div class="vnote">${p.p==='其他'?'':esc(p.p)+' · '}${esc(p.k)} · ${p.b?'題名與識別碼比對 · '+esc(p.b):'來源匯入 · '+esc(p.s)} ${(p.c||[]).map(k=>`<a href="#events/${esc(k)}/all/${encodeURIComponent(p.ct?.[k]||p.t)}">${esc(k)} ↗</a>`).join(' ')} ${(p.r||[]).map(t=>esc(tech[t])).join(' / ')} ${p.alt?link(p.alt,'arXiv'):''}</div>
         ${p.a?`<small>${esc(p.a)}</small>`:''}</div></article>`);
     }
     bind(redraw);redraw();
   }
+async function events(app,key,domain,query){
+    const labels={paper:'論文集',accepted:'錄取名單',poster:'大會海報',program:'大會議程',award:'獲獎名單',author:'研究團隊書目'};
+    const status={ok:'已收錄',partial:'部分收錄','not-held':'非舉辦年',future:'尚未公布',unavailable:'尚未取得'};
+    const loadJSON=async path=>{
+      const response=await fetch('events/'+path+'.json',{cache:'no-cache'});
+      if(!response.ok)throw Error(path);
+      return response.json();
+    };
+    app.innerHTML='<div id="event-catalog"><p class="vnote" role="status">讀取會議目錄…</p></div>';
+    const container=$('event-catalog');
+    try{
+      const data=await loadJSON('index');
+      if(container!==$('event-catalog'))return;
+      const venues=Object.keys(data.counts);
+      const c=venues.includes(key)?key:'CVPR';
+      const years=data.coverage.filter(m=>m.c===c).reverse();
+      const row=m=>`<div class="source-year"><strong>${m.y}</strong><span>${link(m.url,status[m.status])} · ${fmt(m.n)} 筆</span><span>${esc(m.note)}</span></div>`;
+      const filter=Object.hasOwn(names,domain)||domain==='all'?domain:'topics';
+      container.innerHTML=`<div class="v-head"><h1>研討會論文</h1><a href="#explore">跨來源搜尋 ↗</a></div>
+        <p class="vnote">2020–2027　收錄 ${fmt(data.total)} 筆，四領域候選 ${fmt(data.topics)} 筆。下方數字為各會議收錄總數。更新於 ${esc(data.updated)}。</p>
+        <nav class="venue-list" aria-label="選擇研討會">${venues.map(k=>`<a data-venue="${k}" href="#events/${k}/${filter}" ${k===c?'aria-current="page"':''}>${esc(k)}<small>${fmt(data.counts[k])}</small></a>`).join('')}</nav>
+        <div class="event-top"><h2>${esc(c)}</h2><span>四領域 ${fmt(data.tagged[c]||0)} 筆</span></div>
+        <details class="event-log"><summary>逐年收錄範圍與來源</summary>${years.map(row).join('')}</details>
+        <div class="research-filters">
+         <select id="ev-topic" aria-label="研究領域">${opt('topics','四領域候選')+opt('all','全會議')+Object.entries(names).map(([k,t])=>opt(k,t)).join('')}</select>
+         <select id="ev-year" aria-label="會議年份">${opt('','全部年份')+years.map(m=>opt(m.y,m.y+' · '+fmt(m.n))).join('')}</select>
+         <select id="ev-type" aria-label="分軌或來源">${opt('','全部分軌與來源')+opt('main','主會')+opt('workshop','工作坊')+opt('track','其他分軌')+Object.entries(labels).map(([k,t])=>opt(k,t)).join('')}</select>
+         <input id="ev-q" value="${esc(query)}" type="search" placeholder="搜尋本會題名、作者、DOI" aria-label="會議論文搜尋">
+        </div>
+        <div class="vnote" id="ev-note"></div>
+        <div id="find-output"><p role="status">載入 ${esc(c)} 篇目…</p></div>`;
+      $('ev-topic').value=filter;
+      const papers=await loadJSON(c);
+      if(container!==$('event-catalog'))return;
+      function redraw(){
+        const topic=$('ev-topic').value,year=$('ev-year').value,kind=$('ev-type').value;
+        const q=$('ev-q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        const current=years.find(m=>String(m.y)===year);
+        const track=p=>p.w?'workshop':['program','author','award'].includes(p.kind)?'':p.track&&p.track!=='Main'?'track':'main';
+        $('ev-note').innerHTML=(current?row(current):'')+(c==='CGW'||c==='CVGIP'?'目前僅收錄部分年份的議程、得獎紀錄或研究團隊書目。這些資料不能單獨證明正式發表或模型成績。':'領域標籤依題名與歷年書目比對，可能有遺漏。切換「全會議」可查其他篇目。');
+        for(const a of container.querySelectorAll('.venue-list a'))a.hash='events/'+a.dataset.venue+'/'+topic;
+        const results=papers.filter(p=>(!year||String(p.y)===year)&&(!kind||kind===p.kind||kind===track(p))&&
+          (topic==='all'||(topic==='topics'?p.g.length:p.g.includes(topic)))&&
+          (!q.length||q.every(k=>[p.t,p.a,p.u,p.doi,p.track].join(' ').toLowerCase().includes(k))));
+        paged(results,p=>`<article class="paper"><div class="paper-core">
+          <div class="publine">${p.g.map(k=>tab(k)).join('')}<span>${esc(c)} ${p.y}${track(p)?' · '+esc(p.w?'工作坊':track(p)==='main'?'主會':p.track):''}</span><span class="${p.kind==='author'?'pending-note':''}">${labels[p.kind]}${p.kind==='author'?' · 待大會確認':''}</span></div>
+          <h3>${link(p.u,p.t)}</h3><small>${esc(p.a)}</small>
+          <div class="source-trace">${link(p.i,p.kind==='author'?'團隊出處':'核對目錄')} ${p.doi?link('https://doi.org/'+p.doi,p.doi):''} ${(p.r||[]).map(k=>tech[k]).join(' / ')} ${esc(p.note)}</div>
+        </div></article>`);
+      }
+      bind(redraw);redraw();
+    }catch{
+      if(container===$('event-catalog'))container.innerHTML='<p role="alert">目錄暫時無法讀取，請重新整理頁面。</p>';
+    }
+  }
+
   function show(app,parts){
     const [view,key='',ds='',idx='']=parts.map(p=>{try{return decodeURIComponent(p)}catch{return ''}});
     const area=Object.hasOwn(names,key)?key:'';
-    if(view==='audit')audit(app,area,ds);
+    if(view==='events')events(app,key,ds,idx);
+    else if(view==='audit')audit(app,area,ds);
     else if(view==='explore')explore(app,area,ds,idx);
     else {
       const k=area||'AD';

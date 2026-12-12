@@ -123,7 +123,7 @@ const library = (() => {
         <h1>電腦視覺文獻庫</h1>
         <p class="lib-desc">追蹤期刊、會議與預印本，依資料集比較模型表現。</p>
         <div id="lib-summary"></div>
-        <div class="hero-actions"><a href="#explore">探索 2020–2027 論文 ↗</a><a href="#rank/AD">比較模型 →</a></div>
+        <div class="hero-actions"><a href="#explore">探索 2020–2027 論文 ↗</a><a href="#rank/AD">比較模型 →</a><a href="#events">研討會 →</a></div>
       </div>${surface()}
     </section>
     <section class="domain-links" aria-label="研究領域與資料集排名">

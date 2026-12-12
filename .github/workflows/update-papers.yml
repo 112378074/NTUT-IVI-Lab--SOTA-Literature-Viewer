@@ -34,32 +34,10 @@ jobs:
           git config user.name "Lin"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Write SMTP config
-        env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
-        run: |
-          if [ -n "$SMTP_PASSWORD" ]; then
-            umask 077
-            {
-              echo "SMTP_HOST=smtp.gmail.com"
-              echo "SMTP_PORT=587"
-              echo "SMTP_USER=$SMTP_USER"
-              echo "SMTP_PASSWORD=$SMTP_PASSWORD"
-              echo "NOTIFY_TO=$NOTIFY_TO"
-            } > scripts/.env
-          else
-            echo "SMTP secrets not set; email step will be skipped."
-          fi
-
-      - name: Run pipeline
-        run: python scripts/update_papers.py
+      # Email is consolidated in the private Tuesday digest.
+      - name: Update site metadata
+        run: python scripts/update_papers.py --no-email
 
       - name: Show log tail
         if: always()
         run: tail -n 40 scripts/update_log.txt || true
-
-      - name: Remove SMTP config
-        if: always()
-        run: rm -f scripts/.env
