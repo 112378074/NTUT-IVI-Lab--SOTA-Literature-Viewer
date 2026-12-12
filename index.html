@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>視覺檢測 SOTA 文獻檢視器</title>
+<title>電腦視覺文獻庫 · NTUT IVI Lab</title>
+<link rel="icon" type="image/svg+xml" href="lab.svg">
 <style>
   /* ----- Light theme (default) ----- */
   :root {
@@ -783,9 +784,33 @@
     .table-scroll { max-height: none; }
   }
 </style>
+<link rel="stylesheet" href="library.css">
 </head>
 <body>
 
+<header class="masthead">
+  <div class="mast-inner">
+    <a href="#" class="lab-brand" aria-label="NTUT IVI Lab 首頁"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+       <path d="M17 1 33 10 17 19 1 10Z" fill="currentColor"/><path d="M2 17 17 25.5 32 17M2 24 17 32.5 32 24" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+       <path d="M17 6 24 10 17 14 10 10Z" fill="var(--panel)"/></svg>NTUT <span>IVI Lab</span></a>
+    <nav aria-label="主選單">
+      <a href="#" data-page="home">研究總覽</a>
+      <a href="#journals" data-page="journals">期刊新文</a>
+      <a href="#saved" data-page="saved">我的收藏 <span id="saved-count"></span></a>
+    </nav>
+    <div class="mast-tools">
+      <label class="quick-search">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="global-search" placeholder="全站搜尋" aria-label="全站搜尋期刊論文、方法、作者，按 Enter 送出">
+        <kbd>/</kbd>
+      </label>
+      <button class="theme-toggle" id="theme-toggle" aria-label="切換深色或淺色主題" title="切換深色或淺色主題">
+        <svg class="icon-dark" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 14A9 9 0 0 1 10 3.4 9 9 0 1 0 20.6 14Z"/></svg>
+        <svg class="icon-light" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.5 2.5m11 11L20 20M4 20l2.5-2.5m11-11L20 4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 <div class="topbar">
   <button class="back-btn" id="back" style="display:none">← 返回</button>
   <h1 id="page-title">視覺檢測 SOTA 文獻檢視器</h1>
@@ -796,15 +821,13 @@
     <option value="cls">Classification</option>
     <option value="as">Anomaly Synthesis</option>
   </select>
-  <input type="search" class="global-search" id="global-search" placeholder="🔍 全域搜尋方法 / 作者…" title="跨四領域搜尋 (Enter)">
   <span class="topbar-spacer"></span>
   <span class="crumb sub" id="crumb"></span>
-  <button class="theme-toggle" id="theme-toggle" title="切換亮/暗色主題">
-    <span class="icon-dark">🌙</span><span class="icon-light">☀️</span>
-  </button>
 </div>
 
 <main id="app"></main>
+<footer class="lab-footer"><span>國立臺北科技大學 · 工業工程與管理研究所 · 自動化檢測實驗室</span><a href="mailto:azaz31855@gmail.com">聯絡實驗室 ↗</a></footer>
+<script src="library.js"></script>
 
 <script>
 /* ====== Embedded data ====== */
@@ -1411,14 +1434,23 @@ function navigate(view, opts = {}) {
     state.query = opts.query || state.query || '';
     hash = 'search/' + encodeURIComponent(state.query);
   } else if (view !== 'home') hash = view;
-  history.replaceState(null, '', hash ? '#' + hash : '#');
+  history.pushState(null, '', hash ? '#' + hash : '#');
+  window.scrollTo(0, 0);
   render();
 }
 
 window.addEventListener('hashchange', parseHash);
 function parseHash() {
   const h = location.hash.replace(/^#/, '');
-  if (!h) { state.view = 'home'; render(); return; }
+  state.query = '';
+  state.dsFilter = '';
+  state.odMetric = null;
+  state.odAllProtocols = false;
+  if (!h || h === 'journals' || h === 'saved') {
+    state.view = h || 'home';
+    render();
+    return;
+  }
   const parts = h.split('/');
   if (['ad','od','cls'].includes(parts[0]) && parts[1]) {
     // Sub-area page:  #ad/<subarea>
@@ -1458,13 +1490,21 @@ function render() {
   const crumb = document.getElementById('crumb');
   const title = document.getElementById('page-title');
   const areaSel = document.getElementById('area-selector');
+  const libraryView = ['home', 'journals', 'saved'].includes(state.view);
+  document.querySelector('.topbar').hidden = libraryView;
+  app.classList.toggle('library-view', libraryView);
+  document.querySelectorAll('[data-page]').forEach(a => {
+    if (a.dataset.page === state.view) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+  document.getElementById('global-search').value = state.view === 'search' ? state.query : '';
 
-  if (state.view === 'home') {
+  if (libraryView) {
     back.style.display = 'none';
     title.textContent = '視覺檢測 SOTA 文獻檢視器';
     crumb.innerHTML = '請選擇研究領域';
     if (areaSel) areaSel.value = '';
-    app.innerHTML = renderHome();
+    library.show(app, state.view);
   } else if (state.view === 'ad') {
     back.style.display = '';
     back.onclick = () => navigate('home');
@@ -1682,86 +1722,6 @@ function renderASMenu() {
       </div>
     </div>
   `;
-}
-
-function renderHome() {
-  const adMethods = new Set(AD_RAW.map(r => r.method)).size;
-  const adTotal = AD_RAW.length;
-  const odMethods = new Set(OD_DATA.all_papers.map(r => r.method)).size;
-  const odTotal = OD_DATA.rows.length;
-
-  return `
-    <section class="hero">
-      <span class="lab-tag">NTUT · IEM · Automated Visual Inspection System Lab</span>
-      <h2>自動化檢測實驗室</h2>
-      <div class="lab-en">National Taipei University of Technology &nbsp;·&nbsp; Institute of Industrial Engineering and Management</div>
-      <p class="lab-desc">本實驗室隸屬於 <b>國立臺北科技大學工業工程與管理研究所</b>，聚焦於工業視覺檢測核心技術，研究主軸涵蓋以下四大領域：</p>
-      <div class="areas">
-        <div class="a-row"><span class="dot" style="background:var(--accent)"></span><span><b>Anomaly Detection (AD)</b> <span class="muted">— 工業視覺異常檢測</span></span></div>
-        <div class="a-row"><span class="dot" style="background:var(--accent-2)"></span><span><b>Object Detection (OD)</b> <span class="muted">— 物件偵測</span></span></div>
-        <div class="a-row"><span class="dot" style="background:var(--ok)"></span><span><b>Classification</b> <span class="muted">— 影像分類</span></span></div>
-        <div class="a-row"><span class="dot" style="background:var(--c-recon)"></span><span><b>Anomaly Synthesis (AS)</b> <span class="muted">— 影像異常合成</span></span></div>
-      </div>
-      <div class="contact">
-        本網站整理上述四個領域的 SOTA 文獻與 Benchmark 結果，每週自動收錄新論文。
-        分數只採用有權威來源的數字（論文結果表或官方 GitHub），查不到來源的論文會標示 <b style="color:var(--warn)">⏳ 待驗證</b> 並留空，不以摘要數字代替。<br>
-        若內容有誤或有任何建議，敬請來信指正：<a href="mailto:azaz31855@gmail.com">azaz31855@gmail.com</a>
-      </div>
-    </section>
-
-    <div class="home-grid">
-      <button class="home-card" data-nav="ad">
-        <span class="tag">Industrial Visual</span>
-        <h2>Anomaly Detection</h2>
-        <div class="desc">工業視覺異常檢測 — 涵蓋 MVTec AD / LOCO / AD 2 / VisA / MPDD / BTAD / MVTec 3D 共 7 個資料集，五大類方法 (Reconstruction / NF / Representation / Data Augmentation / Diffusion)。</div>
-        <div class="stats-line">收錄 <b>${adMethods}</b> 個方法、<b>${adTotal}</b> 筆評測紀錄 · <span class="pend">${AD_RAW.filter(r => /⏳/.test(r.status || '')).length} 筆待驗證</span></div>
-      </button>
-      <button class="home-card od" data-nav="od">
-        <span class="tag">2D Object Detection</span>
-        <h2>Object Detection</h2>
-        <div class="desc">物件偵測 — 涵蓋 General / Real-Time / RGB Salient / Few-Shot 四大類，共 ${OD_DATA.datasets.length} 個資料集 (COCO 系列 / VOC / LVIS / SOD / ODinW 等)。</div>
-        <div class="stats-line">收錄 <b>${odMethods}</b> 個方法、<b>${odTotal}</b> 筆評測紀錄</div>
-      </button>
-      <button class="home-card cls" data-nav="cls">
-        <span class="tag">Image Classification</span>
-        <h2>Classification</h2>
-        <div class="desc">影像分類 — 涵蓋 ImageNet / CIFAR / 細粒度 / 長尾 / 少樣本等 ${CLS_DATA.datasets.length} 個資料集，主流 Backbone (CNN / ViT / ConvNeXt / DINOv2 等)。</div>
-        <div class="stats-line">收錄 <b>${new Set(CLS_DATA.all_papers.map(r => r.method)).size}</b> 個方法、<b>${CLS_DATA.rows.length}</b> 筆評測紀錄</div>
-      </button>
-      <button class="home-card as" data-nav="as">
-        <span class="tag">Defect Synthesis</span>
-        <h2>Anomaly Synthesis</h2>
-        <div class="desc">影像異常合成 — 以 Stable Diffusion、SDXL、FLUX 等生成模型合成工業缺陷影像（AnomalyDiffusion、DualAnoDiff、SeaS、DefectFill…），另收錄 DRAEM、GLASS 等經典合成方法。</div>
-        <div class="stats-line">收錄 <b>${new Set(AS_DATA.all_papers.map(r => r.method)).size}</b> 個方法、<b>${AS_DATA.rows.length}</b> 筆紀錄</div>
-      </button>
-    </div>
-    ${latestPapers()}
-  `;
-}
-
-/* Home: most recently published papers across the four topics. */
-function latestPapers(n = 10) {
-  const norm = d => { const t = String(d || ''); const m = t.match(/^((?:19|20)\d{2})(?:-(\d{1,2}))?/);
-    return m ? m[1] + '-' + String(m[2] || '00').padStart(2, '0') : ''; };
-  const pool = [
-    ...dedupeByMethodAD(AD_RAW).map(r => ({ ...r, dom: 'AD' })),
-    ...OD_DATA.all_papers.map(r => ({ ...r, dom: 'OD' })),
-    ...CLS_DATA.all_papers.map(r => ({ ...r, dom: 'CLS' })),
-    ...AS_DATA.all_papers.map(r => ({ ...r, dom: 'AS' })),
-  ].map(r => ({ ...r, _d: norm(r.date) })).filter(r => r._d && r.method);
-  const seen = new Set();
-  const top = pool.sort((a, b) => a._d < b._d ? 1 : a._d > b._d ? -1 : 0)
-    .filter(r => { const k = r.dom + '|' + shortMethod(r.method).toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
-    .slice(0, n);
-  if (!top.length) return '';
-  const item = r => `
-    <div class="latest-item">
-      <span class="li-dom xdom-${r.dom}">${r.dom}</span>
-      <span class="li-title">${escapeHtml(r.method)}</span>
-      <span class="li-links">${r.link ? `<a class="link-btn" href="${escapeHtml(r.link)}" target="_blank" rel="noopener">論文</a>` : ''}${r.github ? `<a class="link-btn" href="${escapeHtml(r.github)}" target="_blank" rel="noopener">Code</a>` : ''}</span>
-      <span class="li-meta">${escapeHtml(r.venue || '')}${r.venue ? ' · ' : ''}${escapeHtml(r.date || '')}${/⏳/.test(r.status || '') ? ' · <span class="pend">⏳ 待驗證</span>' : ''}</span>
-    </div>`;
-  return `<section class="latest"><h2>最新收錄</h2><div class="latest-list">${top.map(item).join('')}</div></section>`;
 }
 
 function renderADMenu() {
@@ -2580,10 +2540,12 @@ function renderSearch() {
       ${searchExtra(r.method, 'AS')}
     </div>`;
 
-  const total = adMatches.length + odMatches.length + clsMatches.length + asMatches.length;
+  const journals = library.search(q);
+  const total = adMatches.length + odMatches.length + clsMatches.length + asMatches.length + journals.length;
   return `
     <div class="search-page">
-      <div class="search-summary">關鍵字 <b>${escapeHtml(state.query)}</b> · 共 <b>${total}</b> 筆 (AD ${adMatches.length} / OD ${odMatches.length} / CLS ${clsMatches.length} / AS ${asMatches.length})</div>
+      <div class="search-summary">關鍵字 <b>${escapeHtml(state.query)}</b> · 共 <b>${total}</b> 筆 (期刊 ${journals.length} / AD ${adMatches.length} / OD ${odMatches.length} / CLS ${clsMatches.length} / AS ${asMatches.length})</div>
+      ${journals.length ? section('期刊新文', 'var(--pine)', journals, library.row) : ''}
       ${section('Anomaly Detection', 'var(--accent)', adMatches, adRender)}
       ${section('Object Detection', 'var(--accent-2)', odMatches, odRender)}
       ${section('Classification', 'var(--ok)', clsMatches, clsRender)}
@@ -2689,7 +2651,7 @@ function initTopbarControls() {
   const gs = document.getElementById('global-search');
   if (gs) {
     gs.addEventListener('keydown', e => {
-      if (e.key === 'Enter') {
+      if (e.key === 'Enter' && !e.isComposing) {
         const v = gs.value.trim();
         if (v) navigate('search', { query: v });
       } else if (e.key === 'Escape') {
@@ -2701,6 +2663,7 @@ function initTopbarControls() {
 }
 
 initTopbarControls();
+library.init();
 parseHash();
 </script>
 

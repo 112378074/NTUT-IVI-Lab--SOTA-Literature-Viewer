@@ -1,5 +1,23 @@
 # Computer Vision Paper Website
 
+目前的[文獻庫](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/)提供四個領域的資料集排名，另有[期刊新文](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#journals)與瀏覽器本機收藏。搜尋可輸入標題、作者或 DOI。期刊頁可篩選領域、指定期刊、按日期排序及匯出 BibTeX。
+
+### 期刊資料怎麼來
+
+- GitHub Actions 的 `Journal discovery` 預定每天台北時間 06:23 檢查近 30 天的 [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) 和 [OpenAlex](https://help.openalex.org/api/searching/) 公開書目。原有的 arXiv、CVF 及試算表更新流程獨立運行。
+- 每個查詢取至多 100 筆候選，檢查發表日、刊名、標題與可取得的摘要。自動標籤可能交疊，也可能漏收或誤收。按 DOI 或正規化標題合併，保留既有資料與首次收錄日。部分來源失敗會標示，全部失敗時不覆寫檔案。
+- 新文只存於 `journal_data.json`，不據此寫入評測值或改變排名。實驗分數仍需另查論文原表或官方紀錄。個人寄信流程與公開網站分開。
+
+本機使用 Python 3.11。從專案根目錄執行以下命令，瀏覽器開啟 http://127.0.0.1:8000/。
+
+```sh
+python -B -m unittest discover -s scripts -p test_journal_scan.py
+python -B scripts/journal_scan.py --days 30
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+下文保留早期設計規格供參考。異常合成現已可用。
+
 本專案用於建立一個 **2021–2027 年 Computer Vision 論文與方法整理網站**，以階層式方式呈現不同研究領域、子領域、Dataset 與 Dataset ranking。
 
 網站核心邏輯為：
