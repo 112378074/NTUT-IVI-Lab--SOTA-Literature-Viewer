@@ -2,11 +2,19 @@
 
 目前的[文獻庫](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/)提供四個領域的資料集排名，另有[期刊新文](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#journals)與瀏覽器本機收藏。搜尋可輸入標題、作者或 DOI。期刊頁可篩選領域、指定期刊、按日期排序及匯出 BibTeX。
 
+### 歷年論文、排名與核對紀錄
+
+- [歷年論文](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#explore)可依領域、年份、來源與類型交叉篩選。2020–2027 的初始索引來自 Crossref、OpenAlex、arXiv、CVF 和論文原始頁面。依網址、DOI 或正規化長題名合併。搜尋有分頁與筆數限制，專題標籤可能漏收或誤收。未直接查詢 Scopus，出版社篩選依刊名及 DOI 資訊判別。未來卷期置於結果末尾。
+- [異常合成](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#explore/AS)聚焦工業與醫療影像的合成異常，包括剪貼規則、特徵擾動、GAN 和擴散。可有多個標籤。未判明技術的項目與相關評測可在其他類別查閱。
+- [模型排名](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#rank/AD)讀取 `boards.js`。一組對應一份原表的資料集、實驗條件及指標。分數相同時並列，較低較好的指標依升冪排序。排名只代表該組已收錄方法的比較，不能當作全球最高紀錄。
+- [核對紀錄](https://112378074.github.io/NTUT-IVI-Lab--SOTA-Literature-Viewer/#audit)讀取 `evidence.js`。書目、比較文獻、軟體與審查中手稿分開列示。每筆有來源、核對欄位或待查說明。保留原試算表匯入資料作為底稿，頁面只採用有原表依據的數值。相同方法可在多個資料集出現。新增書目不會自動產生評測分數。
+- 新增評測時保留原文連結、頁碼或表號及設定，檢查資料切分、單位、預訓練條件、解析度和指標方向。整合後執行 `python -B -m unittest discover -s scripts`。
+
 ### 期刊資料怎麼來
 
 - GitHub Actions 的 `Journal discovery` 預定每天台北時間 06:23 檢查近 30 天的 [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) 和 [OpenAlex](https://help.openalex.org/api/searching/) 公開書目。原有的 arXiv、CVF 及試算表更新流程獨立運行。
 - 每個查詢取至多 100 筆候選，檢查發表日、刊名、標題與可取得的摘要。自動標籤可能交疊，也可能漏收或誤收。按 DOI 或正規化標題合併，保留既有資料與首次收錄日。部分來源失敗會標示，全部失敗時不覆寫檔案。
-- 新文只存於 `journal_data.json`，不據此寫入評測值或改變排名。實驗分數仍需另查論文原表或官方紀錄。個人寄信流程與公開網站分開。
+- 期刊新文匯入 `journal_data.json`。會議論文與近 14 天 arXiv 預印本另行查詢，由 `merge_recent.py` 併入 `archive/` 年度索引。公開書目與評測分數分開更新。實驗分數仍需另查論文原表或官方紀錄。個人寄信流程與公開網站分開。
 
 本機使用 Python 3.11。從專案根目錄執行以下命令，瀏覽器開啟 http://127.0.0.1:8000/。
 

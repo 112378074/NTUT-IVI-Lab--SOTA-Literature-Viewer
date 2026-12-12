@@ -283,10 +283,13 @@ AS_DATASETS_BY_PATTERNS = [
     ('BTech',               [r'\bbtech\b']),
     ('Synthesis Quality',   [r'\bfid\b', r'kid score', r'synthesis quality', r'fréchet inception']),
 ]
-AS_TOPIC_RE = re.compile(r'anomal|defect', re.IGNORECASE)
+if __package__:
+    from .synthesis import routes
+else:
+    from synthesis import routes
 
 AS_EXCLUSION_KEYWORDS = [
-    'video anomaly', 'time series anomaly', 'medical anomaly',
+    'video anomaly', 'time series anomaly',
     'log anomaly', 'network anomaly', 'speech anomaly',
 ]
 def is_as_excluded(t):
@@ -1549,7 +1552,7 @@ def main():
             if is_as_excluded(text):
                 log(f'  AS - skipped (excluded topic): {e["title"][:80]}')
                 continue
-            if not AS_TOPIC_RE.search(text):
+            if not routes(e['title'], e['summary']):
                 log(f'  AS - skipped (no anomaly/defect topic): {e["title"][:80]}')
                 continue
             ds = detect_dataset(text, AS_DATASETS_BY_PATTERNS)

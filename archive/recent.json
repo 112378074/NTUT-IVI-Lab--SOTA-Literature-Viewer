@@ -1,0 +1,147 @@
+[
+  {
+    "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.16943",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors",
+    "url": "https://arxiv.org/abs/2612.16873",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization",
+    "url": "https://arxiv.org/abs/2612.16332",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
+    "title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
+    "url": "https://arxiv.org/abs/2612.16263",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection",
+    "url": "https://arxiv.org/abs/2612.16211",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.16106",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.16016",
+    "date": "2026-12-10",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+    "url": "https://arxiv.org/abs/2612.15425",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts",
+    "url": "https://arxiv.org/abs/2612.15289",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+    "url": "https://arxiv.org/abs/2612.14961",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "AS"
+    ]
+  },
+  {
+    "title": "Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention",
+    "url": "https://arxiv.org/abs/2612.14713",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
+    "url": "https://arxiv.org/abs/2612.14576",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Mask-Free Defect Image Generation with Defect Prior Distillation",
+    "url": "https://arxiv.org/abs/2612.14528",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "AS"
+    ]
+  },
+  {
+    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+    "url": "https://arxiv.org/abs/2612.14489",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection",
+    "url": "https://arxiv.org/abs/2612.14474",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization",
+    "url": "https://arxiv.org/abs/2612.14147",
+    "date": "2026-12-09",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  }
+]

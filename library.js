@@ -18,7 +18,7 @@ const library = (() => {
   const storageKey = 'ivi.saved.journals.1';
   const bookmarked = new Set();
   let ready=false, failure=false, data={papers:[],sources:[]}, byId=new Map();
-  let filters, records;
+  let filters, records, historyIndex;
   const pageSize = 12;
   const el = id => document.getElementById(id);
   const esc = str => escapeHtml(str);
@@ -53,6 +53,11 @@ const library = (() => {
     });
     el('app').addEventListener('click',handleAction);
     load();
+    fetch('archive/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(idx=>{
+      if(!idx)return;
+      historyIndex=idx;
+      if(el('lib-summary')&&ready)refreshSummary();
+    }).catch(()=>{});
   }
   async function load(){
     try {
@@ -105,14 +110,20 @@ const library = (() => {
     records={AD:dedupeByMethodAD(AD_RAW), OD:OD_DATA.all_papers, CLS:CLS_DATA.all_papers, AS:AS_DATA.all_papers};
     return records;
   }
+  function refreshSummary(){
+    const count=historyIndex?fmt(Object.values(historyIndex.counts).reduce((x,y)=>x+y,0))+' 筆歷年書目':fmt(new Set(data.papers.map(p=>p.venue)).size)+' 本期刊';
+    el('lib-summary').innerHTML=!ready?'載入索引中…':failure?'期刊索引暫時無法讀取':
+      `<span>${icon('book',17)} ${count}</span><span>${icon('calendar',16)} 更新於 ${esc(historyIndex?.updated||data.updated)}</span>`;
+  }
   function cover(){
     const sets=archive();
     return `<section class="lib-cover">
       <div class="intro">
         <p class="kicker">國立臺北科技大學 <span></span> 自動化檢測實驗室</p>
         <h1>電腦視覺文獻庫</h1>
-        <p class="lib-desc">追蹤最新期刊論文，依資料集查閱方法與評測排名。</p>
+        <p class="lib-desc">追蹤期刊、會議與預印本，依資料集比較模型表現。</p>
         <div id="lib-summary"></div>
+        <div class="hero-actions"><a href="#explore">探索 2020–2027 論文 ↗</a><a href="#rank/AD">比較模型 →</a></div>
       </div>${surface()}
     </section>
     <section class="domain-links" aria-label="研究領域與資料集排名">
@@ -141,8 +152,7 @@ const library = (() => {
   function refresh(){
     const home=state.view==='home', saved=state.view==='saved';
     const venues=[...new Set(data.papers.map(p=>p.venue))].sort((a,b)=>a.localeCompare(b,'en'));
-    if(home) el('lib-summary').innerHTML=!ready?'載入期刊索引中…':failure?'期刊索引暫時無法讀取':
-      `<span>${icon('book',17)} ${fmt(venues.length)} 本期刊</span><span>${icon('calendar',16)} 更新於 ${esc(data.updated)}</span>`;
+    if(home)refreshSummary();
     if (el('all-link')) el('all-link').hidden = !!filters.archive;
     const box=el('feed-body');
     if (filters.archive) { box.innerHTML=archiveList(); return; }
@@ -206,7 +216,8 @@ const library = (() => {
     return `<article class="paper" data-doi="${esc(p.doi)}">
       <div class="paper-core">
         <div class="publine">${p.domains.map(k=>`<span class="topic-tag topic-${k}">${topics[k][0]}</span>`).join('')}
-        <span class="venue">${esc(p.venue)}</span><time>${esc(p.date)}</time></div>
+        <span class="venue">${esc(p.venue)}</span><time>${esc(p.date)}</time>
+        ${p.verified_by&&p.checked_title===p.title&&safe(p.record_url)?`<a class="audit-link" href="${safe(p.record_url)}" target="_blank" rel="noopener" title="2026-12-13 · 已比對 DOI 與題名，不代表已核實同行審查或實驗結果">${esc(p.verified_by)} 書目核對 ↗</a>`:''}</div>
         <a class="paper-title" href="${safe(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)} ${icon('open',16)}</a>
         <div class="byline" title="${esc(p.authors.join(', '))}">${esc(authors)}</div>
       </div>

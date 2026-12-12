@@ -21,6 +21,7 @@ import unicodedata
 from urllib.error import HTTPError
 from urllib.parse import quote, unquote, urlencode
 from urllib.request import Request, urlopen
+from synthesis import TERMS, routes
 
 
 TOPICS = ("AD", "OD", "CLS", "AS")
@@ -29,14 +30,15 @@ SEARCHES = (
     "object detection", "image classification", "fine grained visual classification",
     "anomaly synthesis", "defect generation", "anomaly generation", "defect synthesis",
     "defect image generation", "synthetic anomalies", "3D anomaly detection",
+    "lesion synthesis", "synthetic lesions", "tumor synthesis", "defect image synthesis",
+    "pseudo anomalies", "feature level anomaly synthesis",
 )
 OPENALEX_TERMS = (
     ("visual anomaly detection", "industrial anomaly detection", "anomaly localization",
      "anomaly segmentation", "surface defect detection", "industrial defect detection"),
     ("object detection", "object detector", "detecting objects"),
     ("image classification", "visual classification", "image recognition", "classifying images"),
-    ("anomaly synthesis", "anomaly generation", "defect synthesis", "defect generation",
-     "synthetic defects", "synthetic anomalies", "defect image generation", "generating anomalies"),
+    TERMS + ("defect generation", "generating anomalies"),
 )
 
 
@@ -123,8 +125,7 @@ def classify(title, abstract=""):
                   r"\b(?:classifying|classification of) (?:\w+ ){0,2}images\b", t)
             or (re.search(r"\bvisual (classification|recognition)\b", t) and CV_METHOD.search(context))):
         tags.append("CLS")
-    if visual and (SYNTHESIS.search(t) or ("AD" in tags and (
-            SYNTHESIS.search(summary) or re.search(r"\b(synthetic|rendered) images?\b", t)))):
+    if routes(title, abstract):
         tags.append("AS")
     return tags
 
@@ -139,7 +140,7 @@ def crossref_date(row):
     return None
 
 
-def metadata(row, source, start, today):
+def metadata(row, source, start, today, conference=False):
     if source == "Crossref":
         title = clean(row["title"][0])
         venue = clean(row["container-title"][0])
@@ -160,14 +161,15 @@ def metadata(row, source, start, today):
         abstract = clean(" ".join(token for _, token in sorted(
             (pos, token) for token, positions in index.items() for pos in positions if pos < 600
         )))
-    if not (title and venue and doi and day and start <= day <= today) or PROCEEDINGS.search(words(venue)):
+    if not (title and venue and doi and day and start <= day <= today) or (not conference and PROCEEDINGS.search(words(venue))):
         return None
     tags = classify(title, abstract)
     if not tags:
         return None
     return dict(title=title, doi=doi, url="https://doi.org/" + quote(doi, safe="/:;()"),
                 venue=venue, date=day.isoformat(), domains=tags,
-                authors=[a for a in authors if a], source=source, added=today.isoformat())
+                authors=[a for a in authors if a], source=source, added=today.isoformat(),
+                routes=routes(title,abstract) if 'AS' in tags else [])
 
 
 def requests_for(source, start, today):
@@ -200,8 +202,11 @@ def fetch_json(url):
         return json.loads(body)
 
 
-def harvest(source, start, today, fetch=fetch_json, pause=time.sleep):
+def harvest(source, start, today, fetch=fetch_json, pause=time.sleep, conference=False):
     urls = list(requests_for(source, start, today))
+    if conference:
+        urls = [url.replace("journal-article", "proceedings-article") for url in urls
+                if "created-date" in url]
     records, errors = [], []
     completed = candidates = consecutive_failures = 0
     for n, url in enumerate(urls):
@@ -237,7 +242,7 @@ def harvest(source, start, today, fetch=fetch_json, pause=time.sleep):
         candidates += len(items)
         for row in items:
             try:
-                record = metadata(row, source, start, today)
+                record = metadata(row, source, start, today, conference=conference)
             except (ValueError, TypeError, KeyError, AttributeError, IndexError, OverflowError):
                 # A malformed or incomplete record should not abort a whole query.
                 continue
@@ -251,6 +256,10 @@ def harvest(source, start, today, fetch=fetch_json, pause=time.sleep):
 
 def combine(previous, item):
     best = previous if previous["source"] == "Crossref" else item
+    if previous.get("verified_by") and (previous.get("checked_title"), previous["doi"]) == (best["title"], best["doi"]):
+        best = dict(best, **{k: previous[k] for k in ("verified_by", "record_url", "checked_title")})
+        if previous["doi"] in ("10.55041/ijsrem69802", "10.5281/zenodo.24726989"):
+            best["venue"] = previous["venue"]
     return dict(best, added=min(previous["added"], item["added"]),
                 domains=[t for t in TOPICS if t in previous["domains"] or t in item["domains"]],
                 authors=best["authors"] or item["authors"] or previous["authors"])
@@ -311,8 +320,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--days", type=int, default=14, help="inclusive publication window (default: 14)")
     parser.add_argument("--output", type=Path, default=Path("journal_data.json"))
+    parser.add_argument("--proceedings", type=Path, help="Optional temporary conference file")
     args = parser.parse_args()
     if not 1 <= args.days <= 365:
         parser.error("--days must be between 1 and 365")
     today = datetime.now(timezone(timedelta(hours=8))).date()
-    sys.exit(scan(args.output, args.days, today))
+    status = scan(args.output, args.days, today)
+    if args.proceedings:
+        summary, rows = harvest("Crossref", today - timedelta(days=args.days-1), today, conference=True)
+        print("Proceedings", json.dumps(summary))
+        if summary["status"] != "failed":
+            args.proceedings.write_text(json.dumps(merge(rows), ensure_ascii=False), encoding="utf8")
+    sys.exit(status)
