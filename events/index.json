@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "total": 90162,
   "topics": 3731,
   "counts": {
@@ -224,7 +224,7 @@
       "y": 2024,
       "url": "https://www.ecva.net/papers.php",
       "status": "partial",
-      "note": "ECVA 主會目錄 2,387 筆。Springer 工作坊論文集經 Crossref 核對 570 筆，僅列已確認章節。",
+      "note": "本次資料不全，保留前次目錄。ECVA 主會目錄 2,387 筆。Springer 工作坊論文集經 Crossref 核對 570 筆，僅列已確認章節。",
       "n": 2957,
       "topics": 211
     },
@@ -260,7 +260,7 @@
       "y": 2020,
       "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
       "status": "partial",
-      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "note": "本次資料不全，保留前次目錄。研究團隊公開書目，未取得完整官方論文集",
       "n": 3,
       "topics": 1
     },
@@ -278,7 +278,7 @@
       "y": 2022,
       "url": "https://ippr.org.tw/wp-content/uploads/2022/09/CVGIP2022-%E7%8D%B2%E7%8D%8E%E5%90%8D%E5%96%AE.pdf",
       "status": "partial",
-      "note": "IPPR 獲獎名單與研究團隊公開書目",
+      "note": "本次資料不全，保留前次目錄。IPPR 獲獎名單與研究團隊公開書目",
       "n": 13,
       "topics": 2
     },
@@ -305,7 +305,7 @@
       "y": 2025,
       "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
       "status": "partial",
-      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "note": "本次資料不全，保留前次目錄。研究團隊公開書目，未取得完整官方論文集",
       "n": 4,
       "topics": 3
     },
