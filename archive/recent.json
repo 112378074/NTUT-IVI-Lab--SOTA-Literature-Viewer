@@ -1,5 +1,69 @@
 [
   {
+    "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+    "url": "https://arxiv.org/abs/2612.18876",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.18621",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "UniVAD: A Unified Framework for Detecting Unseen Anomalies with Visual Test-Time Prompts",
+    "url": "https://arxiv.org/abs/2612.18327",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification",
+    "url": "https://arxiv.org/abs/2612.18322",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.18297",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
+    "title": "CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection",
+    "url": "https://arxiv.org/abs/2612.18055",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+    "url": "https://arxiv.org/abs/2612.18029",
+    "date": "2026-12-11",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
     "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
     "url": "https://arxiv.org/abs/2612.16943",
     "date": "2026-12-10",

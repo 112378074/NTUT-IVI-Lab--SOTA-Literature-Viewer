@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "sources": [
     {
       "name": "Crossref",
@@ -7,22 +7,72 @@
       "queries": 38,
       "planned": 38,
       "candidates": 3800,
-      "matched": 266,
+      "matched": 269,
       "errors": []
     },
     {
       "name": "OpenAlex",
-      "status": "failed",
-      "queries": 0,
+      "status": "ok",
+      "queries": 4,
       "planned": 4,
-      "candidates": 0,
-      "matched": 0,
-      "errors": [
-        "query 1: 429, long Retry-After"
-      ]
+      "candidates": 336,
+      "matched": 243,
+      "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "Digital-image-based Defect Detection In GFRP Plates Using KLT/PyrLK Point Tracking And Gradient-based Strain-like Indicators",
+      "doi": "10.37394/232014.2026.22.22",
+      "url": "https://doi.org/10.37394/232014.2026.22.22",
+      "venue": "WSEAS Transactions on Signal Processing",
+      "date": "2026-12-14",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Augustyniak Jakub",
+        "Griškevičius Paulius",
+        "Perkowski Dariusz Mariusz"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
+      "title": "Acne Image Classification Comparative Analysis of Using Convolutional Neural Networks and Vision Transformers",
+      "doi": "10.65718/inspirehealth.2026.2014",
+      "url": "https://doi.org/10.65718/inspirehealth.2026.2014",
+      "venue": "Inspire Health Journal",
+      "date": "2026-12-13",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Jone Eng Tan",
+        "Ghazanfar Latif"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
+      "title": "ENHANCING NOISE ROBUSTNESS IN FACIAL IMAGE CLASSIFICATION THROUGH FEATURE FUSION",
+      "doi": "10.5281/zenodo.25113811",
+      "url": "https://doi.org/10.5281/zenodo.25113811",
+      "venue": "SAMARALI TA’LIM VA BARQAROR INNOVATSIYALAR JURNALI",
+      "date": "2026-12-12",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Qurbanboyev Jasur",
+        "Mirzayev Nomaz"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
+    },
     {
       "title": "Investigating the Impact of Noise Models on MRI Cancer Image Classification Using Neural Networks",
       "doi": "10.25195/ijci.v52i2.811",
@@ -60,6 +110,27 @@
       "routes": []
     },
     {
+      "title": "P2FNet: A dual-path fusion network for medical image classification with explainability analysis",
+      "doi": "10.1016/j.bspc.2026.112052",
+      "url": "https://doi.org/10.1016/j.bspc.2026.112052",
+      "venue": "Biomedical Signal Processing and Control",
+      "date": "2026-12-12",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Md. Mahid Arfan Rahat",
+        "Mithila Arman",
+        "Abid Haider",
+        "Isha Das",
+        "Md. Imamul Islam",
+        "Md Tanvir Islam"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "AHP-PSO: adaptive hybrid particle swarm optimization for real-time cross-domain object detection",
       "doi": "10.7717/peerj-cs.4158",
       "url": "https://doi.org/10.7717/peerj-cs.4158",
@@ -79,6 +150,26 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.7717/peerj-cs.4158",
       "checked_title": "AHP-PSO: adaptive hybrid particle swarm optimization for real-time cross-domain object detection"
+    },
+    {
+      "title": "Object Detection and Recognition Using Yolov9 for Video Analysis",
+      "doi": "10.64388/ire1726809",
+      "url": "https://doi.org/10.64388/ire1726809",
+      "venue": "Iconic Research and Engineering Journals",
+      "date": "2026-12-11",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Zakee Ahmed Momin",
+        "Mokshnath Satav",
+        "Shivtej Khilare",
+        "Siddhesh Pisal",
+        "Brijendra Gupta"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "PAM-Mamba: Polarimetric-Prior Aligned Multi-Scale Mamba Network for PolSAR Image Classification",
@@ -161,6 +252,25 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/drones10120925",
       "checked_title": "Compact 3D Object Detection in UAV LiDAR Using Multichannel Geometric Rasters"
+    },
+    {
+      "title": "RF-DETR for Metal Surface Defect Detection with Comparative Evaluation and Failure Analysis",
+      "doi": "10.20473/ajim.v7i4.99153",
+      "url": "https://doi.org/10.20473/ajim.v7i4.99153",
+      "venue": "Airlangga Journal of Innovation Management",
+      "date": "2026-12-11",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Hafiza Aprilia",
+        "Andre Suwardana Adiwijaya",
+        "Damora Rhakasywi",
+        "Julin Arum Asih Nur Sarinindiyanti"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "3D Object Detection via Dual-Path Voxel Feature Encoding and Dynamic Multi-Scale Feature Aggregation",
@@ -252,6 +362,25 @@
       "checked_title": "Diamond attention network for parameter-efficient image classification"
     },
     {
+      "title": "Angle-aware conformal certification for oriented object detection in optical aerial imagery",
+      "doi": "10.1016/j.patcog.2026.115454",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115454",
+      "venue": "Pattern Recognition",
+      "date": "2026-12-11",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Zeyu Fu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-12",
+      "routes": [],
+      "verified_by": "Crossref",
+      "record_url": "https://api.crossref.org/works/10.1016/j.patcog.2026.115454",
+      "checked_title": "Angle-aware conformal certification for oriented object detection in optical aerial imagery"
+    },
+    {
       "title": "Analyzing fairness of an X-ray image classification model",
       "doi": "10.1016/j.compbiomed.2026.112117",
       "url": "https://doi.org/10.1016/j.compbiomed.2026.112117",
@@ -267,6 +396,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.compbiomed.2026.112117",
       "checked_title": "Analyzing fairness of an X-ray image classification model"
@@ -441,6 +571,29 @@
       "checked_title": "AG-YOLO: Stage-specific lightweight object detection in infrared unmanned aerial vehicle imagery"
     },
     {
+      "title": "RL ‐ CLIP : Parallel Semantic–Appearance Feature Fusion for Small‐Sample Regional Food Image Classification",
+      "doi": "10.1111/exsy.70530",
+      "url": "https://doi.org/10.1111/exsy.70530",
+      "venue": "Expert Systems",
+      "date": "2026-12-10",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Zhi Xu",
+        "Xianying Xu",
+        "Xuhui Huang",
+        "Ugur Erkan",
+        "Abdurrahim Toktas",
+        "Santo Banerjee",
+        "Ahmed A. Abd El‐Latif",
+        "Suo Gao"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection",
       "doi": "10.1109/tpami.2026.3759443",
       "url": "https://doi.org/10.1109/tpami.2026.3759443",
@@ -460,6 +613,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1109/tpami.2026.3759443",
       "checked_title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection"
@@ -482,6 +636,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1088/2040-8986/aeccf8",
       "checked_title": "Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification"
@@ -526,6 +681,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.knosys.2026.117454",
       "checked_title": "GMLC: Integrating global Mamba and local sparse convolution for 3D object detection"
@@ -545,6 +701,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.bspc.2026.112041",
       "checked_title": "Cervix-CTF: An efficient CNN-transformer fusion framework for cervical cell image classification"
@@ -566,6 +723,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.aei.2026.105571",
       "checked_title": "Multi-task visual question answering based on Group Relative Policy Optimization for industrial anomaly detection with application on vehicle stamped parts"
@@ -820,9 +978,34 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1038/s41598-026-83130-0",
       "checked_title": "Confidence calibration of one-shot object detectors using base class temperature transfer"
+    },
+    {
+      "title": "PLM-AD: Point-language model driven multi-class 3D anomaly detection",
+      "doi": "10.1016/j.knosys.2026.117476",
+      "url": "https://doi.org/10.1016/j.knosys.2026.117476",
+      "venue": "Knowledge-Based Systems",
+      "date": "2026-12-09",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Xuelin Chen",
+        "Jiaxiang Wang",
+        "Jiewei Zheng",
+        "Yue Huang",
+        "Xinghao Ding",
+        "Xiaotong Tu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-12",
+      "routes": [],
+      "verified_by": "Crossref",
+      "record_url": "https://api.crossref.org/works/10.1016/j.knosys.2026.117476",
+      "checked_title": "PLM-AD: Point-language model driven multi-class 3D anomaly detection"
     },
     {
       "title": "Towards efficient depth supervision for monocular 3D object detection",
@@ -846,6 +1029,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.jvcir.2026.105044",
       "checked_title": "Towards efficient depth supervision for monocular 3D object detection"
@@ -1014,6 +1198,28 @@
       "checked_title": "Industrial anomaly detection via hierarchical distillation"
     },
     {
+      "title": "DAFA-Net: Degradation-aware dynamic feature aggregation for underwater object detection",
+      "doi": "10.1016/j.ins.2026.124568",
+      "url": "https://doi.org/10.1016/j.ins.2026.124568",
+      "venue": "Information Sciences",
+      "date": "2026-12-08",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Songlin Jin",
+        "Ran Liu",
+        "Yifan Feng",
+        "Ying Zheng",
+        "Wenyi Zhao",
+        "Zheng Liang",
+        "Weidong Zhang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-12",
+      "routes": []
+    },
+    {
       "title": "Environment-Aware Heterogeneous Expert Fusion for visible–infrared object detection",
       "doi": "10.1016/j.infrared.2026.107055",
       "url": "https://doi.org/10.1016/j.infrared.2026.107055",
@@ -1029,6 +1235,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.infrared.2026.107055",
       "checked_title": "Environment-Aware Heterogeneous Expert Fusion for visible–infrared object detection"
@@ -1049,6 +1256,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116651",
       "checked_title": "Curriculum noise augmented relational reasoning for long-tailed sonar image recognition"
@@ -1130,6 +1338,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/rs18234234",
       "checked_title": "YOLO-SOD: A Small-Object Detector for UAV Aerial Imagery"
@@ -1173,6 +1382,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/math14234517",
       "checked_title": "Shared Subspace Sketching for Communication-Efficient Private Federated Image Recognition"
@@ -1220,6 +1430,30 @@
       "checked_title": "A Lightweight and Resource-Efficient UAV Multi-Object Tracking Framework with Small-Object Detection and Motion Compensation"
     },
     {
+      "title": "Data Augmentation for Titanium Rod Surface Defects Using a GAN with Pretrained Weight Transfer",
+      "doi": "10.3390/a19121083",
+      "url": "https://doi.org/10.3390/a19121083",
+      "venue": "Algorithms",
+      "date": "2026-12-07",
+      "domains": [
+        "AS"
+      ],
+      "authors": [
+        "Liang Li",
+        "Hucheng Pu",
+        "Yin Zhang",
+        "Zeyu Ji",
+        "Zhao Liu",
+        "Chunlei Li",
+        "Weiliang Zhang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": [
+        "gan"
+      ]
+    },
+    {
       "title": "An efficient textile defect detection network based on semantic information and shared convolutions",
       "doi": "10.1177/00405175261506852",
       "url": "https://doi.org/10.1177/00405175261506852",
@@ -1259,6 +1493,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1109/jbhi.2026.3760824",
       "checked_title": "SCNODE: Single Blood Cell Image Recognition via a Hybrid Neural ODE Approach"
@@ -1318,6 +1553,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.optlastec.2026.117384",
       "checked_title": "MTHD: Mamba-Transformer hierarchical for Multispectral object detection"
@@ -1341,6 +1577,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135926",
       "checked_title": "SSVP: Synergistic semantic-visual prompting for industrial zero-shot anomaly detection"
@@ -1472,6 +1709,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1007/s10044-026-01825-6",
       "checked_title": "Deep AutoEncoder fuzzy inclusive monotone multi-view correlation analysis for image recognition"
@@ -1561,6 +1799,28 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/s26237718",
       "checked_title": "A Data-Centric Benchmark for Tiny Object Detection in Ultra-High-Resolution Imagery"
+    },
+    {
+      "title": "Object- and Frame-Level Degradation of Camera-Based Object Detection Along a Continuous Severity Axis of Real Fog: The AMVA-Fog Paired Dataset",
+      "doi": "10.3390/s26237716",
+      "url": "https://doi.org/10.3390/s26237716",
+      "venue": "Sensors",
+      "date": "2026-12-06",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Juan David Núñez-López",
+        "Alejandro Toro-Ossaba",
+        "Julio Antonio Caballero-Mora",
+        "Andrés Guillermo Molano-Jiménez",
+        "Eduardo Gamaliel Hernández-Martínez",
+        "Juan C. Tejada",
+        "Isis Bonet"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Multi-Perspective Feature Merging for Strip Steel Surface Defect Detection",
@@ -1662,6 +1922,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.measurement.2026.124185",
       "checked_title": "Few-shot tiny object defect detection for printed circuit board with mask-guided memory-augmented GAN and partial attention-enhanced YOLO"
@@ -1689,7 +1950,8 @@
       "venue": "Sensors",
       "date": "2026-12-05",
       "domains": [
-        "AD"
+        "AD",
+        "AS"
       ],
       "authors": [
         "Laura Romeo",
@@ -1700,7 +1962,9 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
-      "routes": [],
+      "routes": [
+        "gan"
+      ],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/s26237698",
       "checked_title": "Context-Aware Unsupervised Data Partitioning and Topological Anomaly Detection for UGVs in Unstructured Lunar Environments"
@@ -1768,6 +2032,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.knosys.2026.117493",
       "checked_title": "Adaptive multi-scale dynamic filtering network for few-shot hyperspectral image classification"
@@ -1790,6 +2055,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116881",
       "checked_title": "Multi-resolution attention residual network for hyperspectral image classification"
@@ -1809,6 +2075,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116867",
       "checked_title": "A hybrid deep learning framework for high-accuracy twelve-lead electrocardiogram image classification"
@@ -1830,6 +2097,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.asoc.2026.117034",
       "checked_title": "Decoupling CNN parameters into concept components for interpretable image classification"
@@ -1849,6 +2117,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.asoc.2026.116983",
       "checked_title": "ContrastiveMamba: A contrastive state space model for hyperspectral image classification"
@@ -2042,9 +2311,28 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135910",
       "checked_title": "Structure-aware and scale-aligned DETR for small object detection"
+    },
+    {
+      "title": "Maritime drone small-object detection: Global-spatial fusion and semantic refinement",
+      "doi": "10.1016/j.dsp.2026.106643",
+      "url": "https://doi.org/10.1016/j.dsp.2026.106643",
+      "venue": "Digital Signal Processing",
+      "date": "2026-12-04",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yanmei Yi",
+        "Taotao Bai",
+        "Yumin Dong"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Multi-band Frequency-domain Supervision Network for camouflaged object detection",
@@ -2064,6 +2352,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.cviu.2026.105044",
       "checked_title": "Multi-band Frequency-domain Supervision Network for camouflaged object detection"
@@ -2193,6 +2482,27 @@
       ]
     },
     {
+      "title": "An Illumination-Robust Two-Stage Framework for Information-Entropy-Based Optical Fiber End-Face Defect Detection",
+      "doi": "10.3390/e28121343",
+      "url": "https://doi.org/10.3390/e28121343",
+      "venue": "Entropy",
+      "date": "2026-12-03",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Xiaoxuan Chen",
+        "Jinti Wu",
+        "Quan Xu",
+        "Longbing Yang",
+        "Chenang Zeng",
+        "Wei Wu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "A Comprehensive Comparative Study of CNN Architectures for Breast Histopathology Image Classification",
       "doi": "10.3390/diagnostics16234115",
       "url": "https://doi.org/10.3390/diagnostics16234115",
@@ -2318,6 +2628,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.imavis.2026.106291",
       "checked_title": "LRMSNet: A Lightweight Reparameterized Multi-Scale Network for object detection in UAV imagery"
@@ -2339,6 +2650,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.eswa.2026.135372",
       "checked_title": "Prototype-guided spectral-spatial collaborative Mamba network for hyperspectral image classification"
@@ -2361,6 +2673,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.eswa.2026.135316",
       "checked_title": "Spatial-semantic and frequency-structural collaborative-driven industrial surface defect detection"
@@ -2384,6 +2697,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1007/s42452-026-09983-2",
       "checked_title": "Evidential deep learning for ambiguity-aware PCB defect recognition with out-of-distribution detection"
@@ -2598,6 +2912,24 @@
       "checked_title": "DLAM: deformable local attention module for fast object detection in degraded conditions"
     },
     {
+      "title": "Occlusion-Aware Geometric Visible Center Supervision for Stereo 3D Object Detection",
+      "doi": "10.7467/ksae.2026.34.12.1483",
+      "url": "https://doi.org/10.7467/ksae.2026.34.12.1483",
+      "venue": "Transaction of the Korean Society of Automotive Engineers",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Tao Peng",
+        "Jinsu An",
+        "Byeong Woo Kim"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "An Optimization Strategy For Personalized English Teaching In Higher Education Based On Image Recognition And Fuzzy Algorithms",
       "doi": "10.6180/jase.202702_37.043",
       "url": "https://doi.org/10.6180/jase.202702_37.043",
@@ -2611,6 +2943,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "OpenAlex",
       "record_url": "https://api.openalex.org/works/https://doi.org/10.6180/jase.202702_37.043",
       "checked_title": "An Optimization Strategy For Personalized English Teaching In Higher Education Based On Image Recognition And Fuzzy Algorithms"
@@ -2630,6 +2963,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.56975/ijedr.v14i4.310800",
       "checked_title": "Handwritten Digit Image Classification Using a Convolutional Neural Network"
@@ -2651,6 +2985,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.55041/ijsrem69802",
       "checked_title": "Assistive Artificial Intelligence Technology: The Role of Image Classification Algorithms and a Comparative Performance Analysis"
@@ -2674,6 +3009,24 @@
       "routes": [
         "other"
       ]
+    },
+    {
+      "title": "Multiscale Collaboration and Cascaded Refinement Network for Camouflaged Object Detection",
+      "doi": "10.3778/j.issn.1673-9418.2605095",
+      "url": "https://doi.org/10.3778/j.issn.1673-9418.2605095",
+      "venue": "Jisuanji kexue yu tansuo",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "TIAN Tian",
+        "LIU Liping",
+        "SUN Xuehong"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Accuracy–Efficiency Trade-Offs in Embedded Steel-Surface Defect Detection",
@@ -2770,6 +3123,27 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/app162311916",
       "checked_title": "An Improved Lightweight YOLOv11n Model for Accurate Object Detection in Low-Light Conditions"
+    },
+    {
+      "title": "Lightweight Multi-Scale Object Detection Method for Edge Devices Based on YOLOv8",
+      "doi": "10.19678/j.issn.1000-3428.0252340",
+      "url": "https://doi.org/10.19678/j.issn.1000-3428.0252340",
+      "venue": "Jisuanji gongcheng",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "HAO Jinlong",
+        "ZHANG Zhen",
+        "LI Xiuhua",
+        "ZENG Hushuang",
+        "Hepeng Huang",
+        "CAI Chunmao"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "DQ-HFNN: Dual-qubit hierarchical fuzzy neural network for image classification",
@@ -2890,6 +3264,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.11128/sne.36.tn.10791",
       "checked_title": "Integration of Vision-Based Lane and Object Detection for a Real Testvehicle"
@@ -2994,6 +3369,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.swevo.2026.102628",
       "checked_title": "A new multi-tree genetic programming approach to feature construction for hyperspectral image classification"
@@ -3072,6 +3448,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.patter.2026.101736",
       "checked_title": "CubeSat image classification: Deployable solutions from a data science hackathon"
@@ -3095,27 +3472,31 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.patrec.2026.11.044",
       "checked_title": "Spatial-spectral relation-aware outlier detection for noise-robust hyperspectral image classification"
     },
     {
-      "title": "Angle-aware conformal certification for oriented object detection in optical aerial imagery",
-      "doi": "10.1016/j.patcog.2026.115454",
-      "url": "https://doi.org/10.1016/j.patcog.2026.115454",
+      "title": "Heterogeneous structural representation learning with global positional awareness for hyperspectral image classification",
+      "doi": "10.1016/j.patcog.2026.115538",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115538",
       "venue": "Pattern Recognition",
       "date": "2026-12-01",
       "domains": [
-        "OD"
+        "CLS"
       ],
       "authors": [
-        "Zeyu Fu"
+        "Xiaoqing Wan",
+        "Hui Liu",
+        "Genping Zhao",
+        "Kun Hu",
+        "Zhize Li",
+        "Dongtao Mo"
       ],
       "source": "OpenAlex",
-      "added": "2026-12-12",
-      "verified_by": "Crossref",
-      "record_url": "https://api.crossref.org/works/10.1016/j.patcog.2026.115454",
-      "checked_title": "Angle-aware conformal certification for oriented object detection in optical aerial imagery"
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "DA3Net: Dual-Axis Aggregation Attention Network for Efficient Object Detection",
@@ -3133,6 +3514,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neunet.2026.110028",
       "checked_title": "DA3Net: Dual-Axis Aggregation Attention Network for Efficient Object Detection"
@@ -3156,56 +3538,29 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135840",
       "checked_title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection"
     },
     {
-      "title": "PLM-AD: Point-language model driven multi-class 3D anomaly detection",
-      "doi": "10.1016/j.knosys.2026.117476",
-      "url": "https://doi.org/10.1016/j.knosys.2026.117476",
+      "title": "Bridging spectral analysis and spatial reasoning for camouflaged object detection with edge guidance",
+      "doi": "10.1016/j.knosys.2026.117411",
+      "url": "https://doi.org/10.1016/j.knosys.2026.117411",
       "venue": "Knowledge-Based Systems",
-      "date": "2026-12-01",
-      "domains": [
-        "AD"
-      ],
-      "authors": [
-        "Xuelin Chen",
-        "Jiaxiang Wang",
-        "Jiewei Zheng",
-        "Yue Huang",
-        "Xinghao Ding",
-        "Xiaotong Tu"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-12",
-      "verified_by": "Crossref",
-      "record_url": "https://api.crossref.org/works/10.1016/j.knosys.2026.117476",
-      "checked_title": "PLM-AD: Point-language model driven multi-class 3D anomaly detection"
-    },
-    {
-      "title": "DAFA-net: Degradation-aware dynamic feature aggregation for underwater object detection",
-      "doi": "10.1016/j.ins.2026.124568",
-      "url": "https://doi.org/10.1016/j.ins.2026.124568",
-      "venue": "Information Sciences",
       "date": "2026-12-01",
       "domains": [
         "OD"
       ],
       "authors": [
-        "Songlin Jin",
-        "Ran Liu",
-        "Yifan Feng",
-        "Ying Zheng",
-        "Wenyi Zhao",
-        "Zheng Liang",
-        "Weidong Zhang"
+        "Hao Qian",
+        "Ziqi Wang",
+        "Zhengyu Liu",
+        "Xia Yuan"
       ],
       "source": "OpenAlex",
-      "added": "2026-12-12",
-      "verified_by": "Crossref",
-      "record_url": "https://api.crossref.org/works/10.1016/j.ins.2026.124568",
-      "checked_title": "DAFA-net: Degradation-aware dynamic feature aggregation for underwater object detection"
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Global-local evidence aggregation with background suppression for multi-label sonar image classification",
@@ -3229,6 +3584,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116870",
       "checked_title": "Global-local evidence aggregation with background suppression for multi-label sonar image classification"
@@ -3252,6 +3608,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.dsp.2026.106677",
       "checked_title": "LEC-DETR: Lightweight Enhanced Cross-layer Transformer Object Detector for Sonar Images"
@@ -3271,6 +3628,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.dsp.2026.106674",
       "checked_title": "Bayes-SSR: Bayesian Semantic-Structural Reasoning for Few-Shot Industrial Anomaly Detection"
@@ -3294,6 +3652,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.cviu.2026.105037",
       "checked_title": "SGCR: Stability-Gated Cross-Level Recalibration of hierarchical features for medical image recognition"
@@ -3316,6 +3675,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.asoc.2026.117044",
       "checked_title": "A study on an improved image classification algorithm for crop pests and diseases based on the adam optimizer"
@@ -3339,6 +3699,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.array.2026.101642",
       "checked_title": "Enhancing Industrial Corrosion Detection with Object Detection on Edge Hardware"
@@ -3405,6 +3766,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1007/s11554-026-02012-w",
       "checked_title": "SFA-YOLO: a lightweight small object detector with asymmetric computational reallocation for UAV vision"
@@ -3450,6 +3812,23 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1002/art.70410",
       "checked_title": "Preliminary report of deep learning approaches to vascular ultrasound image classification in giant cell arteritis"
+    },
+    {
+      "title": "An Energy-Efficient Raspberry Pi Cluster for Skin Cancer Image Classification",
+      "doi": "10.9717/kmms.2026.29.11.2049",
+      "url": "https://doi.org/10.9717/kmms.2026.29.11.2049",
+      "venue": "Journal of Korea Multimedia Society",
+      "date": "2026-11-30",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Minseok Jang",
+        "Kwangjae Sung"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Memory-Centric Infrared Video Object Detection",
@@ -3571,6 +3950,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "DataCite",
       "record_url": "https://api.datacite.org/dois/10.5281/zenodo.24726989",
       "checked_title": "VGG19-CLOTHING IMAGE CLASSIFICATION"
@@ -3683,6 +4063,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/bioengineering13121467",
       "checked_title": "A Comparative Study of CNN and Transformer-Based Object Detectors for Focal Liver Lesion Detection in CT Images"
@@ -3789,6 +4170,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.18494/sam6655",
       "checked_title": "Integrating Visual Classification and Voice Control into Pick-and-place Robotic Arm"
@@ -3808,6 +4190,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1541/ieejeiss.146.1100",
       "checked_title": "Visualization of Decision Rationale for Image Classification Models Based on Color Space and Wavelet Domain"
@@ -3931,6 +4314,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1061/jccee5.cpeng-8081",
       "checked_title": "Human–AI Collaborative Thermal Anomaly Detection: Active Learning Frameworks for Adaptive Infrared Diagnostics"
@@ -3981,6 +4365,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116871",
       "checked_title": "Lightweight and high-performance object detector model for high-density interconnect printed circuit board surface defect detection"
@@ -4003,6 +4388,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.aitf.2026.100066",
       "checked_title": "Deep learning-based prediction of surface temperature for Leidenfrost phenomena by image recognition"
@@ -4082,6 +4468,35 @@
       "source": "Crossref",
       "added": "2026-12-13",
       "routes": []
+    },
+    {
+      "title": "Defect‐Selective Reconstruction Governs Radiation‐Induced Degradation Pathways in Perovskite Single Crystals",
+      "doi": "10.1002/adfm.80005",
+      "url": "https://doi.org/10.1002/adfm.80005",
+      "venue": "Advanced Functional Materials",
+      "date": "2026-11-30",
+      "domains": [
+        "AS"
+      ],
+      "authors": [
+        "Lei Li",
+        "Haibin Li",
+        "Ziyang Wang",
+        "Zhongyi Lin",
+        "Tanhao Zhang",
+        "Jing Wang",
+        "Haochen Wang",
+        "Lingbo Xu",
+        "Yanjun Fang",
+        "Peng Dong",
+        "Deren Yang",
+        "Zhenyi Ni"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": [
+        "other"
+      ]
     },
     {
       "title": "RPF: Effective Pseudo-Point Fusion for Roadside Infrastructure 3D Object Detection",
@@ -4278,6 +4693,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.oceaneng.2026.129847",
       "checked_title": "CMUD-Net: An efficient underwater object detector with reparameterized multi-branch convolution and gated long-short range fusion"
@@ -4302,6 +4718,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.eswa.2026.135300",
       "checked_title": "Fuzzy-enhanced and wavelet attention network for Mars hyperspectral image classification"
@@ -4494,6 +4911,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1142/s0219691326500463",
       "checked_title": "DFFNet: A Wavelet-Based Spatial–Frequency Fusion Network for Degraded Surveillance Image Recognition"
@@ -4516,6 +4934,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1109/tnnls.2026.3755288",
       "checked_title": "Unified Uncertainty-Weighted Fusion Network for HSI-X Image Classification"
@@ -4541,6 +4960,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1109/tmi.2026.3757717",
       "checked_title": "Confidence-Aware Mixup for Universal Semi-Supervised Medical Image Classification"
@@ -4604,6 +5024,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1038/s41598-026-61372-2",
       "checked_title": "Comparing attention, CNNs, and SSMs for multi-domain image recognition"
@@ -4651,6 +5072,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neunet.2026.109959",
       "checked_title": "FCSNet: A feature cross shrinkage network for camouflaged object detection"
@@ -4845,6 +5267,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.ins.2026.124511",
       "checked_title": "MK-CLIP: Memory-augmented and knowledge-guided CLIP for industrial anomaly detection"
@@ -4866,6 +5289,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.eswa.2026.135179",
       "checked_title": "Meta-prompt optimization based on differential evolution and its application in zero-shot visual classification"
@@ -4886,6 +5310,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.bspc.2026.111906",
       "checked_title": "DE-CLIP: Description-enhanced CLIP for zero-shot dermatology image classification"
@@ -4912,6 +5337,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.bspc.2026.111872",
       "checked_title": "Normalization-free frequency-aware transformer for robust medical image classification"
@@ -4935,6 +5361,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.array.2026.101497",
       "checked_title": "An edge deployable multimodal knowledge distillation framework for medical image classification"
@@ -5023,6 +5450,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1186/s13104-026-08145-2",
       "checked_title": "Benchmarking specialized object detectors and large multimodal models for pediatric hereditary multiple exostoses: a technical validation"
@@ -5129,6 +5557,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.sigpro.2026.111042",
       "checked_title": "SNAHNet: A semantic noise-augmented hybrid network for camouflaged object detection"
@@ -5150,6 +5579,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135779",
       "checked_title": "Holmes-VAL: Explainable video anomaly localization with large language models"
@@ -5173,6 +5603,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.eswa.2026.135235",
       "checked_title": "Region reliability-guided mixture-of-experts network for multispectral object detection"
@@ -5211,6 +5642,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.4018/ijismd.428521",
       "checked_title": "A Conceptual Modeling Framework for Heritage Restoration: Integrating Image Recognition and Expert Knowledge"
@@ -5292,6 +5724,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.3390/app162311623",
       "checked_title": "An Exploratory Technical Benchmark of Object Detectors and Explainability Methods for Malignancy-Prioritized Skin Lesion Analysis"
@@ -5429,8 +5862,9 @@
         "Jiehong Lin",
         "Peiyan Li"
       ],
-      "source": "OpenAlex",
+      "source": "Crossref",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1038/s41598-026-81672-x",
       "checked_title": "Polyedge driven and frequency domain awareness for small object detection in remote sensing images"
@@ -5470,6 +5904,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135761",
       "checked_title": "Hierarchical query pyramid: Scale-adaptive query optimization for transformer object detectors"
@@ -5492,6 +5927,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.asoc.2026.116938",
       "checked_title": "From frequency to positional modeling: A prior-constrained spatial-guided network for hyperspectral image classification"
@@ -5514,6 +5950,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1007/s44443-026-01519-3",
       "checked_title": "Lightweight open-set reliability calibration for frozen open-vocabulary object detectors"
@@ -5536,6 +5973,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1007/s13042-026-03403-y",
       "checked_title": "HCR-Det: an efficient small-object detector for UAV aerial imagery"
@@ -5666,6 +6104,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1142/s0218001426500552",
       "checked_title": "AVID-DR: Active-View Selection and Cross-Scale Instance-Aware Anomaly Detection with Diffusion Reconstruction"
@@ -5793,9 +6232,28 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135743",
       "checked_title": "HyperDINO: Towards limited data hyperspectral image classification by parameter-efficient transfer learning"
+    },
+    {
+      "title": "A multi-scale edge and attention-enhanced algorithm for remote sensing object detection",
+      "doi": "10.1016/j.image.2026.117794",
+      "url": "https://doi.org/10.1016/j.image.2026.117794",
+      "venue": "Signal Processing Image Communication",
+      "date": "2026-11-23",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yuting Ma",
+        "Guoyong Zhen",
+        "Chengqun Chu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
     },
     {
       "title": "Global feature-augmented small object detection",
@@ -5816,6 +6274,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.asoc.2026.116937",
       "checked_title": "Global feature-augmented small object detection"
@@ -5995,6 +6454,28 @@
       "checked_title": "A lightweight defect grading detection method for quick-frozen dumplings based on improved YOLOv11n"
     },
     {
+      "title": "VIFDNet: Viewpoint-invariant feature disentanglement network for robust aerial object detection",
+      "doi": "10.1016/j.knosys.2026.117403",
+      "url": "https://doi.org/10.1016/j.knosys.2026.117403",
+      "venue": "Knowledge-Based Systems",
+      "date": "2026-11-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Qiyang Zhang",
+        "Wenyu Ji",
+        "Zhuang Miao",
+        "Xiaoyu Lu",
+        "Jiabao Wang",
+        "Yang Li",
+        "Zhidan Ran"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "DACINet: Dual Attentional Cross-modal Interaction Network for RGB-D rail surface defect detection",
       "doi": "10.1016/j.aei.2026.105471",
       "url": "https://doi.org/10.1016/j.aei.2026.105471",
@@ -6013,6 +6494,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.aei.2026.105471",
       "checked_title": "DACINet: Dual Attentional Cross-modal Interaction Network for RGB-D rail surface defect detection"
@@ -6229,6 +6711,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.inffus.2026.104990",
       "checked_title": "EPIC: Evolving prototype integration chain for zero-shot object detection"
@@ -6248,6 +6731,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.engappai.2026.116685",
       "checked_title": "Statistics-guided two-stage long-tailed sonar image recognition"
@@ -6287,6 +6771,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.55633/s3me/reue057.2026",
       "checked_title": "Plant and mushroom image recognition applications: an aid or a risk for emergency physicians?"
@@ -6573,6 +7058,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1061/jmcee7.mteng-24005",
       "checked_title": "CFL-YOLO: A Steel Surface Defect-Detection Algorithm Based on YOLO11 for Civil Engineering Applications"
@@ -6593,6 +7079,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135619",
       "checked_title": "Counterfactual diffusion and geometry-aware prototype transport for class-imbalanced dermoscopic image classification"
@@ -6706,6 +7193,25 @@
       "checked_title": "Rail Surface Defect Detection with Multi-Scale Detection Heads and Receptive Field Enhancement"
     },
     {
+      "title": "QPAFusion: Query-Guided Radar Refinement and Prior-Guided Adaptive Fusion for Marine Object Detection",
+      "doi": "10.3390/rs18223965",
+      "url": "https://doi.org/10.3390/rs18223965",
+      "venue": "Remote Sensing",
+      "date": "2026-11-18",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Wentao Yang",
+        "Yihan Li",
+        "Jinhe Su",
+        "Zongyue Wang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-14",
+      "routes": []
+    },
+    {
       "title": "An Innovative Walrus Optimization-Based Extended Yolov9 Model for Object Detection",
       "doi": "10.1142/s0218194026500956",
       "url": "https://doi.org/10.1142/s0218194026500956",
@@ -6812,6 +7318,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.patrec.2026.11.022",
       "checked_title": "Semantic-level grouping-aware cross-domain few-shot object detector"
@@ -6833,6 +7340,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.infrared.2026.107008",
       "checked_title": "Multi-strategy Crayfish Optimization Algorithm-based band selection for hyperspectral image classification"
@@ -7135,6 +7643,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.patcog.2026.115350",
       "checked_title": "Exploiting stability–plasticity asymmetry in pretrained detectors for incremental object detection"
@@ -7438,6 +7947,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135692",
       "checked_title": "Prior guided progressive fusion for visible–infrared object detection"
@@ -7458,6 +7968,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135665",
       "checked_title": "OrienGen: Orientation and size-aware image generation for object detection in remote sensing"
@@ -7482,6 +7993,7 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-12",
+      "routes": [],
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.measurement.2026.123945",
       "checked_title": "LAA-D-FINE: A surface defect detection method for shaft-hole parts based on large-kernel context consolidation and anti-aliased feature fusion"
