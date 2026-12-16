@@ -1,5 +1,60 @@
 [
   {
+    "title": "Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection",
+    "url": "https://arxiv.org/abs/2612.24651",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition",
+    "url": "https://arxiv.org/abs/2612.24290",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images",
+    "url": "https://arxiv.org/abs/2612.24041",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection",
+    "url": "https://arxiv.org/abs/2612.23887",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Multi-Source Adaptive Fusion for Improving the Explainability of Object Detection Models: A Multi-Criteria Framework for YOLOv8",
+    "url": "https://arxiv.org/abs/2612.23862",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.23687",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
     "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
     "url": "https://arxiv.org/abs/2612.22626",
     "date": "2026-12-14",
