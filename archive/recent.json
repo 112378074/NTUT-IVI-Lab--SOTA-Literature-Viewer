@@ -1,5 +1,14 @@
 [
   {
+    "title": "Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification",
+    "url": "https://arxiv.org/abs/2612.25528",
+    "date": "2026-12-15",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
     "title": "Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection",
     "url": "https://arxiv.org/abs/2612.24651",
     "date": "2026-12-15",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sources": [
     {
       "name": "Crossref",
@@ -15,12 +15,74 @@
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 346,
-      "matched": 249,
+      "candidates": 342,
+      "matched": 248,
       "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "A Compact Hierarchical Context and Quality-Aware Network for Steel Surface Defect Detection",
+      "doi": "10.3390/app162412468",
+      "url": "https://doi.org/10.3390/app162412468",
+      "venue": "Applied Sciences",
+      "date": "2026-12-16",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Chengfei Li",
+        "Yifan Wang",
+        "Zhitian Dong",
+        "Wenhui Jiang",
+        "Li Chen",
+        "Yongkai Wu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
+    },
+    {
+      "title": "A Hierarchical Long-Tail Calibrated Object Detection Method for Fine-Grained Agricultural Pest Recognition (HLC-DETR)",
+      "doi": "10.3390/agriculture16242778",
+      "url": "https://doi.org/10.3390/agriculture16242778",
+      "venue": "Agriculture",
+      "date": "2026-12-16",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Qianxu Lin",
+        "Juan Liu",
+        "Hao Liu",
+        "Weijie Jiao",
+        "Wenxuan Xue",
+        "Jingsi Guo",
+        "Jie Hu",
+        "Fuzhong Li"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
+    },
+    {
+      "title": "Machine learning approaches for cellular and tissue image classification",
+      "doi": "10.1093/bib/bbag694",
+      "url": "https://doi.org/10.1093/bib/bbag694",
+      "venue": "Briefings in Bioinformatics",
+      "date": "2026-12-16",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Francesco Nasta",
+        "Jens C Schwamborn",
+        "Enrico Glaab"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
+    },
     {
       "title": "CRSA-YOLO: a multi-scale feature optimization and adaptive localization method for industrial metal surface defect detection",
       "doi": "10.1088/2631-8695/aecd3d",
@@ -65,6 +127,26 @@
       "routes": []
     },
     {
+      "title": "IAFNet: interference-aware adaptive fusion network for maritime visible-infrared object detection",
+      "doi": "10.1088/1361-6501/aecfa5",
+      "url": "https://doi.org/10.1088/1361-6501/aecfa5",
+      "venue": "Measurement Science and Technology",
+      "date": "2026-12-16",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Shuaishuai Guo",
+        "Defeng Wu",
+        "Qijun Liu",
+        "Dongjie Wu",
+        "Wanli Tu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
+    },
+    {
       "title": "FFRM-YOLO: frequency-decoupled feature refinement for metal surface defect detection",
       "doi": "10.1038/s41598-026-84016-x",
       "url": "https://doi.org/10.1038/s41598-026-84016-x",
@@ -101,6 +183,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-16",
+      "routes": []
+    },
+    {
+      "title": "Solar Panel Defect Detection and Analysis Using YOLO v9c Algorithm",
+      "doi": "10.1007/s40009-026-02471-6",
+      "url": "https://doi.org/10.1007/s40009-026-02471-6",
+      "venue": "National Academy Science Letters",
+      "date": "2026-12-16",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "D. Vennila",
+        "R. Priyadarshini",
+        "G. VijhayLakshme",
+        "A. Sandhya"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
       "routes": []
     },
     {
@@ -286,6 +387,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-16",
+      "routes": []
+    },
+    {
+      "title": "Automatic Anomaly Detection in Thermal Images of Automotive Engines Using Computer Vision",
+      "doi": "10.35219/mms.2026.4.20",
+      "url": "https://doi.org/10.35219/mms.2026.4.20",
+      "venue": "The Annals of “Dunarea de Jos” University of Galati. Fascicle IX, Metallurgy and Materials Science",
+      "date": "2026-12-15",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Florin-Bogdan MARIN",
+        "Gheorghe GURĂU",
+        "Mihaela MARIN",
+        "Carmela GURĂU"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
       "routes": []
     },
     {
@@ -1519,6 +1639,24 @@
       "checked_title": "DFT-DETR: Deep feature fusion-based traffic object detection for UAV aerial imagery"
     },
     {
+      "title": "WF-Net: a heterogeneous dual-branch deep network with cross-branch attention token fusion for waste image classification",
+      "doi": "10.1007/s11227-026-09023-1",
+      "url": "https://doi.org/10.1007/s11227-026-09023-1",
+      "venue": "The Journal of Supercomputing",
+      "date": "2026-12-10",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Mehmet Burukanli",
+        "Davut Ari",
+        "Songul Karakus"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
+    },
+    {
       "title": "Edge AI for Real-Time Industrial Defect Detection",
       "doi": "10.48175/ijarsct-41636",
       "url": "https://doi.org/10.48175/ijarsct-41636",
@@ -1919,6 +2057,29 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.17148/ijarcce.2026.151254",
       "checked_title": "Early Detection of Oral Cancer Using Deep Learning Techniques for Intelligent Medical Image Classification"
+    },
+    {
+      "title": "Liquid Neural Networks with ODE-driven state evolution for dynamic UAV small-object detection",
+      "doi": "10.1371/journal.pone.0364136",
+      "url": "https://doi.org/10.1371/journal.pone.0364136",
+      "venue": "PLOS One",
+      "date": "2026-12-08",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yong Yang",
+        "Tianci Wan",
+        "Ling Guo",
+        "Zhilin Li",
+        "Yin Feng",
+        "Jinze Zhang",
+        "Haojun Hou",
+        "Yixian Qian"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
     },
     {
       "title": "Multilevel spectral-spatial feature fusion for robust hyperspectral image classification",
@@ -6077,6 +6238,25 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.17148/ijireeice.2026.141130",
       "checked_title": "AI-Based Automated PCB Defect Detection and Sorting Using Edge Machine Vision"
+    },
+    {
+      "title": "SOM-YOLO: topology-aware object detection for remote sensing via differentiable self-organizing maps",
+      "doi": "10.1038/s41598-026-73569-6",
+      "url": "https://doi.org/10.1038/s41598-026-73569-6",
+      "venue": "Scientific Reports",
+      "date": "2026-11-26",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Mahinar M. Reda",
+        "Noureldin Laban",
+        "Dina El Sayad",
+        "Hala M. Ebied"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-17",
+      "routes": []
     },
     {
       "title": "MK-CLIP: Memory-augmented and knowledge-guided CLIP for industrial anomaly detection",
