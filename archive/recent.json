@@ -1,5 +1,41 @@
 [
   {
+    "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
+    "url": "https://arxiv.org/abs/2612.26062",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection",
+    "url": "https://arxiv.org/abs/2612.26023",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography",
+    "url": "https://arxiv.org/abs/2612.25942",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection",
+    "url": "https://arxiv.org/abs/2612.25908",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification",
     "url": "https://arxiv.org/abs/2612.25528",
     "date": "2026-12-15",
