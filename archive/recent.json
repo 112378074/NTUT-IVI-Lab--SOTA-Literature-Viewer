@@ -1,5 +1,68 @@
 [
   {
+    "title": "SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos",
+    "url": "https://arxiv.org/abs/2612.28988",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "When Segmentation Shapes Explanation: A Preliminary Study of LIME Reliability in Administrative Document Image Classification",
+    "url": "https://arxiv.org/abs/2612.28747",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking",
+    "url": "https://arxiv.org/abs/2612.28607",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection",
+    "url": "https://arxiv.org/abs/2612.28143",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection",
+    "url": "https://arxiv.org/abs/2612.28114",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.28083",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+    "url": "https://arxiv.org/abs/2612.27992",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
     "url": "https://arxiv.org/abs/2612.26062",
     "date": "2026-12-16",

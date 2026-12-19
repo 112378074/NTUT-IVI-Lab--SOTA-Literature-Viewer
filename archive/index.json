@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "counts": {
     "2020": 4389,
     "2021": 5737,
@@ -7,33 +7,33 @@
     "2023": 9534,
     "2024": 11950,
     "2025": 13854,
-    "2026": 15028,
+    "2026": 15056,
     "2027": 455
   },
   "domains": {
-    "CLS": 21895,
-    "AD": 11691,
-    "OD": 34886,
+    "CLS": 21904,
+    "AD": 11696,
+    "OD": 34900,
     "AS": 646
   },
   "providers": {
-    "其他": 16787,
+    "其他": 16797,
     "IEEE": 23428,
-    "arXiv": 4688,
-    "MDPI": 4498,
-    "Springer": 8891,
-    "Frontiers": 263,
+    "arXiv": 4695,
+    "MDPI": 4505,
+    "Springer": 8892,
+    "Frontiers": 264,
     "ACM": 1456,
     "Taylor & Francis": 535,
-    "Nature Portfolio": 683,
-    "Wiley": 371,
+    "Nature Portfolio": 684,
+    "Wiley": 372,
     "Elsevier": 6899
   },
   "sources": {
-    "Crossref": 61946,
-    "arXiv": 4423,
+    "Crossref": 61966,
+    "arXiv": 4430,
     "原始文獻": 227,
-    "OpenAlex": 608,
+    "OpenAlex": 609,
     "論文集": 1140,
     "錄取名單": 119,
     "大會海報": 36
