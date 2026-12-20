@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "total": 90162,
   "topics": 3731,
   "counts": {
@@ -224,7 +224,7 @@
       "y": 2024,
       "url": "https://www.ecva.net/papers.php",
       "status": "partial",
-      "note": "本次資料不全，保留前次目錄。ECVA 主會目錄 2,387 筆。Springer 工作坊論文集經 Crossref 核對 570 筆，僅列已確認章節。",
+      "note": "ECVA 主會目錄 2,387 筆。Springer 工作坊論文集經 Crossref 核對 570 筆，僅列已確認章節。",
       "n": 2957,
       "topics": 211
     },
@@ -296,7 +296,7 @@
       "y": 2024,
       "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
       "status": "partial",
-      "note": "研究團隊公開書目，未取得完整官方論文集",
+      "note": "本次資料不全，保留前次目錄。研究團隊公開書目，未取得完整官方論文集",
       "n": 1,
       "topics": 1
     },
@@ -457,8 +457,8 @@
       "c": "ACCV",
       "y": 2026,
       "url": "https://openaccess.thecvf.com/ACCV2026?day=all",
-      "status": "ok",
-      "note": "CVF 主會 373 篇、工作坊 91 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 373 篇、工作坊 91 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
       "n": 464,
       "topics": 42
     },
@@ -601,8 +601,8 @@
       "c": "NeurIPS",
       "y": 2026,
       "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-      "status": "ok",
-      "note": "官方錄取議程，核對題名、作者與論文網址。依錄取軌別去重，排除期刊展示及活動。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。官方錄取議程，核對題名、作者與論文網址。依錄取軌別去重，排除期刊展示及活動。",
       "n": 9002,
       "topics": 77
     },
