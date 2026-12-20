@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": [
     {
       "name": "Crossref",
@@ -7,7 +7,7 @@
       "queries": 38,
       "planned": 38,
       "candidates": 3800,
-      "matched": 277,
+      "matched": 272,
       "errors": []
     },
     {
@@ -16,11 +16,67 @@
       "queries": 4,
       "planned": 4,
       "candidates": 345,
-      "matched": 253,
+      "matched": 255,
       "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
+      "doi": "10.20965/jrm.2026.p1605",
+      "url": "https://doi.org/10.20965/jrm.2026.p1605",
+      "venue": "Journal of Robotics and Mechatronics",
+      "date": "2026-12-20",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Runqiu Bao",
+        "Qi An",
+        "Atsushi Yamashita"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-20",
+      "routes": []
+    },
+    {
+      "title": "A Comparative Study of Object Detection Architectures for Courier Brand Logo Recognition",
+      "doi": "10.54569/aair.2086145",
+      "url": "https://doi.org/10.54569/aair.2086145",
+      "venue": "Advances in Artificial Intelligence Research",
+      "date": "2026-12-19",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Fatma Nur Korkmaz",
+        "Bekir Berker Türker",
+        "Ahmet Tuğrul Bayrak",
+        "Mustafa Sertaç Türkel",
+        "Nur Yağmur Tuncer"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-20",
+      "routes": []
+    },
+    {
+      "title": "Suraksha Net: An AI-Intelligent Crowd Management, Anomaly Detection and Emergency Response System",
+      "doi": "10.48175/ijarsct-41969",
+      "url": "https://doi.org/10.48175/ijarsct-41969",
+      "venue": "International Journal of Advanced Research in Science Communication and Technology",
+      "date": "2026-12-19",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Tanmay Digambar Pawar, Onkar Uttam Sonawane",
+        "Rutuja Bhaupatil Thorat, Ashwini Jitendra Chavan",
+        "Prof. Narode. P. P"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-20",
+      "routes": []
+    },
     {
       "title": "A Rule-Based Hierarchical Expert Framework for Real-Time Medical Packaging Label Defect Detection",
       "doi": "10.58915/ijaris.v2i2.3407",
@@ -62,6 +118,22 @@
       "routes": []
     },
     {
+      "title": "SATELLITE IMAGE CLASSIFICATION FOR LAND USE AND LAND COVER MAPPING",
+      "doi": "10.5281/zenodo.25368109",
+      "url": "https://doi.org/10.5281/zenodo.25368109",
+      "venue": "JDEBM",
+      "date": "2026-12-18",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Journal of Digital Engineering and Business Management"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-20",
+      "routes": []
+    },
+    {
       "title": "BEV-3DNet: Radar-Informed Spatial Perception and Rendering for Accurate 3D Object Detection",
       "doi": "10.3390/s26248032",
       "url": "https://doi.org/10.3390/s26248032",
@@ -77,6 +149,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-19",
+      "routes": []
+    },
+    {
+      "title": "Binocular Detection of Surface Defects and Improved ROI-Constrained Stereo Orientation of Litopenaeus vannamei for Quality Evaluation",
+      "doi": "10.3390/fishes11120758",
+      "url": "https://doi.org/10.3390/fishes11120758",
+      "venue": "Fishes",
+      "date": "2026-12-18",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Guangze Xi",
+        "Xuan Peng",
+        "Jianping Zhou",
+        "Yan Xu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-20",
       "routes": []
     },
     {
@@ -418,6 +509,25 @@
       "routes": []
     },
     {
+      "title": "DFFNet: A wavelet-based spatial–frequency fusion network for degraded surveillance image recognition",
+      "doi": "10.1142/s0219691326500463",
+      "url": "https://doi.org/10.1142/s0219691326500463",
+      "venue": "International Journal of Wavelets Multiresolution and Information Processing",
+      "date": "2026-12-17",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "强芳芳",
+        "Tingting Hu",
+        "Shengying Yang",
+        "Congqing He"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-12",
+      "routes": []
+    },
+    {
       "title": "Enhanced Semi‐Supervised Hyperspectral Image Classification Using Matrix Double Decomposition and Label Propagation",
       "doi": "10.1111/phor.70080",
       "url": "https://doi.org/10.1111/phor.70080",
@@ -432,6 +542,22 @@
       ],
       "source": "Crossref",
       "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "Point‐of‐Care Ultrasound in Critical Care: From Image Recognition to Bedside Decision‐Making",
+      "doi": "10.1002/jcu.70511",
+      "url": "https://doi.org/10.1002/jcu.70511",
+      "venue": "Journal of Clinical Ultrasound",
+      "date": "2026-12-17",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Nathan Artom"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-20",
       "routes": []
     },
     {
@@ -637,6 +763,41 @@
       "routes": []
     },
     {
+      "title": "A deep learning and image recognition-based method for evaluating dance movement quality",
+      "doi": "10.1016/j.sasc.2026.200708",
+      "url": "https://doi.org/10.1016/j.sasc.2026.200708",
+      "venue": "Systems and Soft Computing",
+      "date": "2026-12-16",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Lei Qiao"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "Transformer-based EEG visual classification: Cross-subject generalization and contrastive learning strategies",
+      "doi": "10.1016/j.mlwa.2026.101093",
+      "url": "https://doi.org/10.1016/j.mlwa.2026.101093",
+      "venue": "Machine Learning with Applications",
+      "date": "2026-12-16",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "María Cañero-López",
+        "Iván Martín-Fernández",
+        "Manuel Gil-Martín",
+        "Rubén San-Segundo"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-18",
+      "routes": []
+    },
+    {
       "title": "Spectral–spatial distillation for lightweight SAR object detection",
       "doi": "10.1016/j.isprsjprs.2026.12.008",
       "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.008",
@@ -650,6 +811,25 @@
         "Wenjia Xu",
         "Guangzuo Li",
         "Yirong Wu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "Lightweight UAV-view object detection based on category fine-tuning",
+      "doi": "10.1016/j.eswa.2026.135520",
+      "url": "https://doi.org/10.1016/j.eswa.2026.135520",
+      "venue": "Expert Systems with Applications",
+      "date": "2026-12-16",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Jianfeng Song",
+        "Ruobin Wang",
+        "Zhang Yihang",
+        "Li Song"
       ],
       "source": "OpenAlex",
       "added": "2026-12-18",
@@ -5152,6 +5332,31 @@
       "checked_title": "A new multi-tree genetic programming approach to feature construction for hyperspectral image classification"
     },
     {
+      "title": "OII-SynDefect: A synthetic dental implant surface defect detection benchmark",
+      "doi": "10.1016/j.surfcoat.2026.134223",
+      "url": "https://doi.org/10.1016/j.surfcoat.2026.134223",
+      "venue": "Surface and Coatings Technology",
+      "date": "2026-12-01",
+      "domains": [
+        "AD",
+        "AS"
+      ],
+      "authors": [
+        "Xiaoming Kang",
+        "Hai Liao",
+        "Chenghan Cai",
+        "Jianhui Peng",
+        "Min Wang",
+        "Hongwei Quan",
+        "Zeiyu Wang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-20",
+      "routes": [
+        "other"
+      ]
+    },
+    {
       "title": "PolSAR images classification based on scattering-aware attention and polarization-guided contrastive learning",
       "doi": "10.1016/j.sigpro.2026.111073",
       "url": "https://doi.org/10.1016/j.sigpro.2026.111073",
@@ -5170,22 +5375,6 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-16",
-      "routes": []
-    },
-    {
-      "title": "A Deep Learning and Image Recognition-Based Method for Evaluating Dance Movement Quality",
-      "doi": "10.1016/j.sasc.2026.200708",
-      "url": "https://doi.org/10.1016/j.sasc.2026.200708",
-      "venue": "Systems and Soft Computing",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "Lei Qiao"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-18",
       "routes": []
     },
     {
@@ -5312,6 +5501,25 @@
       "routes": []
     },
     {
+      "title": "Direct noise prediction for industrial anomaly detection via diffusion-inspired training",
+      "doi": "10.1016/j.neucom.2026.136052",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136052",
+      "venue": "Neurocomputing",
+      "date": "2026-12-01",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Ujae Choi",
+        "Heechul Lim",
+        "Haeyun Lee",
+        "Kang-Wook Chon"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-20",
+      "routes": []
+    },
+    {
       "title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection",
       "doi": "10.1016/j.neucom.2026.135840",
       "url": "https://doi.org/10.1016/j.neucom.2026.135840",
@@ -5334,25 +5542,6 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135840",
       "checked_title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection"
-    },
-    {
-      "title": "Transformer-Based EEG Visual Classification: Cross-Subject Generalization and Contrastive Learning Strategies",
-      "doi": "10.1016/j.mlwa.2026.101093",
-      "url": "https://doi.org/10.1016/j.mlwa.2026.101093",
-      "venue": "Machine Learning with Applications",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "María Cañero-López",
-        "Iván Martín-Fernández",
-        "Manuel Gil-Martín",
-        "Rubén San-Segundo"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-18",
-      "routes": []
     },
     {
       "title": "DSSF-Mamba: A dynamic spectral–spatial fusion Mamba model for hyperspectral image classification",
@@ -5393,25 +5582,6 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-14",
-      "routes": []
-    },
-    {
-      "title": "Lightweight UAV-view Object Detection Based on Category Fine-Tuning",
-      "doi": "10.1016/j.eswa.2026.135520",
-      "url": "https://doi.org/10.1016/j.eswa.2026.135520",
-      "venue": "Expert Systems with Applications",
-      "date": "2026-12-01",
-      "domains": [
-        "OD"
-      ],
-      "authors": [
-        "Jianfeng Song",
-        "Ruobin Wang",
-        "Zhang Yihang",
-        "Li Song"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-18",
       "routes": []
     },
     {
@@ -6689,28 +6859,6 @@
       "routes": [
         "other"
       ]
-    },
-    {
-      "title": "DFFNet: A Wavelet-Based Spatial–Frequency Fusion Network for Degraded Surveillance Image Recognition",
-      "doi": "10.1142/s0219691326500463",
-      "url": "https://doi.org/10.1142/s0219691326500463",
-      "venue": "International Journal of Wavelets Multiresolution and Information Processing",
-      "date": "2026-11-27",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "强芳芳",
-        "Tingting Hu",
-        "Shengying Yang",
-        "Congqing He"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-12",
-      "routes": [],
-      "verified_by": "Crossref",
-      "record_url": "https://api.crossref.org/works/10.1142/s0219691326500463",
-      "checked_title": "DFFNet: A Wavelet-Based Spatial–Frequency Fusion Network for Degraded Surveillance Image Recognition"
     },
     {
       "title": "Unified Uncertainty-Weighted Fusion Network for HSI-X Image Classification",
