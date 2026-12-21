@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sources": [
     {
       "name": "Crossref",
       "status": "ok",
       "queries": 38,
       "planned": 38,
-      "candidates": 3800,
-      "matched": 272,
+      "candidates": 3797,
+      "matched": 271,
       "errors": []
     },
     {
@@ -16,7 +16,7 @@
       "queries": 4,
       "planned": 4,
       "candidates": 345,
-      "matched": 255,
+      "matched": 253,
       "errors": []
     }
   ],
@@ -37,6 +37,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-20",
+      "routes": []
+    },
+    {
+      "title": "Evaluation of textile defect detection method based on improved YOLOv8",
+      "doi": "10.1080/00405000.2026.2780343",
+      "url": "https://doi.org/10.1080/00405000.2026.2780343",
+      "venue": "The Journal of The Textile Institute",
+      "date": "2026-12-20",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Yatao Li",
+        "Zhenghao Zhong",
+        "Jiahang Jiang",
+        "Liuhuan Tan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-21",
       "routes": []
     },
     {
@@ -1008,6 +1027,24 @@
       "routes": []
     },
     {
+      "title": "Defect Detection Model for Cap Inner Seals based on Improved YOLO26n",
+      "doi": "10.6919/icje.202612_12(12).0026",
+      "url": "https://doi.org/10.6919/icje.202612_12(12).0026",
+      "venue": "International Core Journal of Engineering",
+      "date": "2026-12-15",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Jiahao Yang",
+        "Li Mo",
+        "Shenwu Ni"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "routes": []
+    },
+    {
       "title": "Classification of Art Images Using Machine Learning: A Five-Class Evaluation with Handcrafted Visual Features",
       "doi": "10.68092/ijbict.01.01.14",
       "url": "https://doi.org/10.68092/ijbict.01.01.14",
@@ -1209,6 +1246,27 @@
         "Qingyang Wang",
         "Shun An",
         "Longjin Wang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-16",
+      "routes": []
+    },
+    {
+      "title": "PolSAR images classification based on scattering-aware attention and polarization-guided contrastive learning",
+      "doi": "10.1016/j.sigpro.2026.111073",
+      "url": "https://doi.org/10.1016/j.sigpro.2026.111073",
+      "venue": "Signal Processing",
+      "date": "2026-12-15",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Wenjie Li",
+        "Ronghua Shang",
+        "Mingwei Hu",
+        "Yi Qu",
+        "Jie Feng",
+        "Songhua Xu"
       ],
       "source": "OpenAlex",
       "added": "2026-12-16",
@@ -1556,6 +1614,25 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-14",
+      "routes": []
+    },
+    {
+      "title": "Comparing Pretrained CNN Architectures, Fine-Tuning, and Data Splits for Multiclass Waste Image Classification",
+      "doi": "10.59562/jessi.v7i4.14699",
+      "url": "https://doi.org/10.59562/jessi.v7i4.14699",
+      "venue": "Journal of Embedded Systems, Security and Intelligent Systems",
+      "date": "2026-12-12",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Yuwan Jumaryadi",
+        "Umniy Salamah",
+        "Febryo Ponco Sulistyo",
+        "Agustiawan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-21",
       "routes": []
     },
     {
@@ -4724,7 +4801,7 @@
         "OD"
       ],
       "authors": [
-        "chao Wang",
+        "Chao Wang",
         "Diyong Wang",
         "siyu Tan",
         "wanpeng Zhang"
@@ -5357,27 +5434,6 @@
       ]
     },
     {
-      "title": "PolSAR images classification based on scattering-aware attention and polarization-guided contrastive learning",
-      "doi": "10.1016/j.sigpro.2026.111073",
-      "url": "https://doi.org/10.1016/j.sigpro.2026.111073",
-      "venue": "Signal Processing",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "Wenjie Li",
-        "Ronghua Shang",
-        "Mingwei Hu",
-        "Yi Qu",
-        "Jie Feng",
-        "Songhua Xu"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-16",
-      "routes": []
-    },
-    {
       "title": "CubeSat image classification: Deployable solutions from a data science hackathon",
       "doi": "10.1016/j.patter.2026.101736",
       "url": "https://doi.org/10.1016/j.patter.2026.101736",
@@ -5520,6 +5576,45 @@
       "routes": []
     },
     {
+      "title": "STEAR: A two-stage edge-adaptive purification framework for robust object detection",
+      "doi": "10.1016/j.neucom.2026.136051",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136051",
+      "venue": "Neurocomputing",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Gang Min Kim",
+        "Jeonghyun Sim",
+        "Huy Kang Kim"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "routes": []
+    },
+    {
+      "title": "DiCODeFusion: Diversity-informed clustering for object detector fusion",
+      "doi": "10.1016/j.neucom.2026.136038",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136038",
+      "venue": "Neurocomputing",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Rubens de Castro Pereira",
+        "Ricardo da Silva Torres",
+        "Chao Zhang",
+        "Díbio Leandro Borges",
+        "Murillo Lobo",
+        "Hélio Pedrini"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "routes": []
+    },
+    {
       "title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection",
       "doi": "10.1016/j.neucom.2026.135840",
       "url": "https://doi.org/10.1016/j.neucom.2026.135840",
@@ -5634,6 +5729,28 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.cviu.2026.105037",
       "checked_title": "SGCR: Stability-Gated Cross-Level Recalibration of hierarchical features for medical image recognition"
+    },
+    {
+      "title": "Adaptive frequency–spatial cooperative perception network for underwater salient object detection",
+      "doi": "10.1016/j.asoc.2026.117140",
+      "url": "https://doi.org/10.1016/j.asoc.2026.117140",
+      "venue": "Applied Soft Computing",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Lingbing Meng",
+        "Jinbao Li",
+        "Yueyue Liu",
+        "Mengping Dong",
+        "Xuehan Shi",
+        "Guiqiang Zhang",
+        "Yan Liu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "routes": []
     },
     {
       "title": "QAL3D: quality-aware learning in heterogeneous collaborative 3D object detection",
