@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sources": [
     {
       "name": "Crossref",
       "status": "ok",
       "queries": 38,
       "planned": 38,
-      "candidates": 3797,
-      "matched": 271,
+      "candidates": 3800,
+      "matched": 274,
       "errors": []
     },
     {
@@ -15,12 +15,169 @@
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 345,
-      "matched": 253,
+      "candidates": 347,
+      "matched": 255,
       "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "Reconstruction-Space Graph Regularization and Dual-Stage Residual Adaptation for Hyperspectral Anomaly Detection",
+      "doi": "10.3390/rs18244438",
+      "url": "https://doi.org/10.3390/rs18244438",
+      "venue": "Remote Sensing",
+      "date": "2026-12-21",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Shangdong Zheng",
+        "Kun Yu",
+        "Fei Ye",
+        "Peng Zheng"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Annotation-free object detection from physical-world exploration and observation",
+      "doi": "10.3389/frai.2026.1956435",
+      "url": "https://doi.org/10.3389/frai.2026.1956435",
+      "venue": "Frontiers in Artificial Intelligence",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Ziling Wu",
+        "Praminda Caleb-Solly",
+        "Armaghan Moemeni"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Language-guided referring image segmentation for Mini LED defect detection under microscopic imaging",
+      "doi": "10.1364/ol.618952",
+      "url": "https://doi.org/10.1364/ol.618952",
+      "venue": "Optics Letters",
+      "date": "2026-12-21",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Zongze Wu",
+        "Yufan Liu",
+        "Yaqi Liu",
+        "Yueyue Li",
+        "Lei Zhou",
+        "Wei Wang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Selective Industrial Anomaly Detection under Domain Shift: A Failure Map of Calibration Resolution and Feature Support",
+      "doi": "10.1088/2631-8695/aed13a",
+      "url": "https://doi.org/10.1088/2631-8695/aed13a",
+      "venue": "Engineering Research Express",
+      "date": "2026-12-21",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "DANQING MA"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "DGA-DETR: dynamic global awareness detection transformer for remote sensing object detection",
+      "doi": "10.1080/01431161.2026.2778799",
+      "url": "https://doi.org/10.1080/01431161.2026.2778799",
+      "venue": "International Journal of Remote Sensing",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yan Chen",
+        "Hao Xu",
+        "Xiaofeng Wang",
+        "Jinhong Wang",
+        "Chen Zhang",
+        "Lixiang Xu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Meta-pseudo-label-based object detection with large-angle rotation for remote sensing image",
+      "doi": "10.1038/s41598-026-84446-7",
+      "url": "https://doi.org/10.1038/s41598-026-84446-7",
+      "venue": "Scientific Reports",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Fengqian Pang",
+        "Liyuan Ma",
+        "Jingsheng Zeng",
+        "Chenghan Jia",
+        "Sinuo Huang",
+        "Yunjian He"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Visual Classification Of Amyloid Accumulation Subtypes On PET Scans",
+      "doi": "10.1002/alz71972_012655",
+      "url": "https://doi.org/10.1002/alz71972_012655",
+      "venue": "Alzheimer's & Dementia",
+      "date": "2026-12-21",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Camille Steenhout",
+        "Cecilia Boccalini",
+        "Gregory Mathoux",
+        "Débora Peretti",
+        "Giovanni B. Frisoni",
+        "Valentina Garibotto"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Learning-State-Adaptive Knowledge Distillation with Teacher Reliability Guidance for Image Classification",
+      "doi": "10.3390/a19121143",
+      "url": "https://doi.org/10.3390/a19121143",
+      "venue": "Algorithms",
+      "date": "2026-12-20",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Jingyi Wang",
+        "Yujie Zhao",
+        "Wenjie Wu",
+        "Jing Shen",
+        "Yanyi Liu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
     {
       "title": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
       "doi": "10.20965/jrm.2026.p1605",
@@ -531,7 +688,7 @@
       "title": "DFFNet: A wavelet-based spatial–frequency fusion network for degraded surveillance image recognition",
       "doi": "10.1142/s0219691326500463",
       "url": "https://doi.org/10.1142/s0219691326500463",
-      "venue": "International Journal of Wavelets Multiresolution and Information Processing",
+      "venue": "International Journal of Wavelets, Multiresolution and Information Processing",
       "date": "2026-12-17",
       "domains": [
         "CLS"
@@ -1119,6 +1276,27 @@
       "routes": []
     },
     {
+      "title": "Lightweight Infrared and Visible Image Fusion with Multi-Candidate Adaptive Guidance for Object Detection",
+      "doi": "10.3390/electronics15245901",
+      "url": "https://doi.org/10.3390/electronics15245901",
+      "venue": "Electronics",
+      "date": "2026-12-15",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Chang Chang",
+        "Changlei Feng",
+        "Fan Zhang",
+        "Feng Ni",
+        "Rui Wang",
+        "Yuxuan Zhou"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
+      "routes": []
+    },
+    {
       "title": "Adversarial Robustness of Capsule Networks for Medical Image Classification",
       "doi": "10.3390/bioengineering13121562",
       "url": "https://doi.org/10.3390/bioengineering13121562",
@@ -1439,6 +1617,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-16",
+      "routes": []
+    },
+    {
+      "title": "Hybrid data augmentation using principal component analysis in object detection on satellite SAR imagery",
+      "doi": "10.24425/mms.2026.1007",
+      "url": "https://doi.org/10.24425/mms.2026.1007",
+      "venue": "Metrology and Measurement Systems",
+      "date": "2026-12-14",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Jacek Jakubowski",
+        "Jolanta Chmielińska",
+        "Kinga Karwowska",
+        "Damian Wierzbicki"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-22",
       "routes": []
     },
     {
@@ -5612,6 +5809,23 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-21",
+      "routes": []
+    },
+    {
+      "title": "SAYOv12: A Shuffle Attention-Enhanced YOLOv12 Model for Object Detection in Autonomous Driving Environments",
+      "doi": "10.1016/j.neucom.2026.136034",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136034",
+      "venue": "Neurocomputing",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "E Gokila",
+        "G Karpagarajesh"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-22",
       "routes": []
     },
     {

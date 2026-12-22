@@ -1,5 +1,95 @@
 [
   {
+    "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+    "url": "https://arxiv.org/abs/2612.32063",
+    "date": "2026-12-19",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection",
+    "url": "https://arxiv.org/abs/2612.31905",
+    "date": "2026-12-19",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "RAD-V2: Is Task-Specific Training Necessary for Any-Shot Multimodal 2D/3D Anomaly Detection?",
+    "url": "https://arxiv.org/abs/2612.31859",
+    "date": "2026-12-19",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "What Persists Across Directions? Shared Temporal Modeling for Event-Based Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.31763",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Foveated Radar-Camera Fusion for Long-Range Object Detection",
+    "url": "https://arxiv.org/abs/2612.31747",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "PART++: A Physics-Aware Spatiotemporal Radar Transformer for Class-Agnostic Moving-Object Detection",
+    "url": "https://arxiv.org/abs/2612.31450",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Controllable Synthetic Data for Data-Efficient Object Detection",
+    "url": "https://arxiv.org/abs/2612.30551",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "RetainEdit: Learning Where and What Frequency to Reuse in Retinal Lesion Editing",
+    "url": "https://arxiv.org/abs/2612.30249",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "AS"
+    ]
+  },
+  {
+    "title": "Spectral Perturbation based Active Learning for Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.29998",
+    "date": "2026-12-18",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Registration-Based Detection of Craniectomy Defects and Patient-Specific Cranioplasty Implant Design from Pre- and Post-operative CT",
+    "url": "https://arxiv.org/abs/2612.29728",
+    "date": "2026-12-17",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos",
     "url": "https://arxiv.org/abs/2612.28988",
     "date": "2026-12-17",
@@ -63,6 +153,24 @@
     ]
   },
   {
+    "title": "Anomaly detection using a lite PatchCore for mobile robotic industrial application",
+    "url": "https://arxiv.org/abs/2612.32391",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "QDTer: A quantized distilled ternary decomposition for onboard object detection on Nano-UAVs",
+    "url": "https://arxiv.org/abs/2612.32390",
+    "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
     "url": "https://arxiv.org/abs/2612.26062",
     "date": "2026-12-16",
@@ -93,6 +201,15 @@
     "title": "Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection",
     "url": "https://arxiv.org/abs/2612.25908",
     "date": "2026-12-16",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling",
+    "url": "https://arxiv.org/abs/2612.31071",
+    "date": "2026-12-15",
     "venue": "arXiv",
     "domains": [
       "OD"
