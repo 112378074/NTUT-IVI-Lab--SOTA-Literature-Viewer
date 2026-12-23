@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sources": [
     {
       "name": "Crossref",
       "status": "ok",
       "queries": 38,
       "planned": 38,
-      "candidates": 3800,
-      "matched": 274,
+      "candidates": 3796,
+      "matched": 273,
       "errors": []
     },
     {
@@ -15,12 +15,313 @@
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 347,
-      "matched": 255,
+      "candidates": 343,
+      "matched": 254,
       "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "Privacy-Preserving Federated Learning with Data-Efficient Vision Transformers for Microscopic Fungal Image Classification",
+      "doi": "10.66395/globeis.24",
+      "url": "https://doi.org/10.66395/globeis.24",
+      "venue": "International Journal of Global Information Systems",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Arzu Sevinç",
+        "Hüseyin Kutlu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Skin disease image classification using a multi-model deep learning ensemble with internal and external validation",
+      "doi": "10.65206/pajes.1930582",
+      "url": "https://doi.org/10.65206/pajes.1930582",
+      "venue": "Pamukkale Üniversitesi Mühendislik Bilimleri Dergisi",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Anday Duru"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Optimizing Solar Panel Performance using Deep Learning Techniques for Anomaly Detection and Defect Classification",
+      "doi": "10.5614/itbj.ict.res.appl.2027.21.1.8",
+      "url": "https://doi.org/10.5614/itbj.ict.res.appl.2027.21.1.8",
+      "venue": "Journal of ICT Research and Applications",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Pushpa Singh",
+        "Praveen Kumar Rai",
+        "Pankaj Kumar",
+        "Payal Garg",
+        "Sweety Nagar"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Computer Vision and AI-Based PCB Defect Detection Using Gerber Design Data",
+      "doi": "10.51584/ijrias.2026.11120044",
+      "url": "https://doi.org/10.51584/ijrias.2026.11120044",
+      "venue": "International Journal of Research and Innovation in Applied Science",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Aditya Warekar",
+        "Aniket Gawande",
+        "Ayush Sarodey",
+        "Deep Zade",
+        "Janvi Shende",
+        "Juned Sheikh",
+        "Sanket Kasturiwala"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Intelligent Robotic Vision Systems for Automated Surface Defect Inspection in Advanced Manufacturing",
+      "doi": "10.47191/etj/v11i12.21",
+      "url": "https://doi.org/10.47191/etj/v11i12.21",
+      "venue": "Engineering and Technology Journal",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Reyan Hridoy Bhuiyan",
+        "Tenzing Choeyang",
+        "Umme Habiba Aesha"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "C-OSDAD: Corrected One-Step Denoising Diffusion Model for Multi-Class Industrial Anomaly Detection",
+      "doi": "10.3390/electronics0004762121",
+      "url": "https://doi.org/10.3390/electronics0004762121",
+      "venue": "Electronics",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Zhiqiang Feng",
+        "Ce Li",
+        "Zongshun Wang",
+        "Limei Xiao",
+        "Xupeng Li"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "ALSR-YOLO: An Underwater Object Detection Algorithm Fusing Soft Gating and Cross-Scale Reparameterization",
+      "doi": "10.3390/electronics0004696617",
+      "url": "https://doi.org/10.3390/electronics0004696617",
+      "venue": "Electronics",
+      "date": "2026-12-22",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Jiajun Wang",
+        "Jia Wei"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Impact of neural network format and quantization on object detection speed",
+      "doi": "10.31649/1681-7893-2026-52-2-136-143",
+      "url": "https://doi.org/10.31649/1681-7893-2026-52-2-136-143",
+      "venue": "Optoelectronic Information-Power Technologies",
+      "date": "2026-12-22",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "A.A. Sokolov",
+        "Ya.V. Nosova",
+        "M.Yu. Tymkovych"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Golden Ratio-Based Weighted Soft Voting of Vision Transformers for Pneumonia Image Classification",
+      "doi": "10.29109/gujsc.2058578",
+      "url": "https://doi.org/10.29109/gujsc.2058578",
+      "venue": "Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Damla Kürşat",
+        "Furkan Talo",
+        "Mucahit Karaduman",
+        "Muhammed Yıldırım",
+        "Mahmut Kaya"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Hctmnet: a unified hybrid network for reliable colorectal cancer image classification",
+      "doi": "10.1186/s12880-026-03164-8",
+      "url": "https://doi.org/10.1186/s12880-026-03164-8",
+      "venue": "BMC Medical Imaging",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Liqi Mei",
+        "Wenbo Wu",
+        "Na Su",
+        "Yin Nin",
+        "Youjian Yu",
+        "Tianyi Xia"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "WUD-Net: A Wavelet- and Uncertainty-Driven Network for Musculoskeletal Image Classification",
+      "doi": "10.1177/09287329261517886",
+      "url": "https://doi.org/10.1177/09287329261517886",
+      "venue": "Technology and Health Care",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Wenchao Zhang",
+        "Xianwen Yan",
+        "Ran Chen",
+        "Longfei Li",
+        "Lei Yao",
+        "Zhe Liu",
+        "Dapeng Li",
+        "Hua Xie"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Monocular Camera-Based Multi-Scale 3D Object Detection by Transferring Sample-Aware Knowledge",
+      "doi": "10.1145/3875650",
+      "url": "https://doi.org/10.1145/3875650",
+      "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+      "date": "2026-12-22",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Se-Gwon cheon",
+        "Seung-Hwan Bae"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "EMSF-DETR: an efficient lightweight multi-scale spatial fusion method for underwater object detection",
+      "doi": "10.1038/s41598-026-82757-3",
+      "url": "https://doi.org/10.1038/s41598-026-82757-3",
+      "venue": "Scientific Reports",
+      "date": "2026-12-22",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Shaobin Cai",
+        "Hao Jin"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Lightweight attention-enhanced semantic segmentation for real-time industrial surface defect inspection",
+      "doi": "10.1007/s42452-026-10167-1",
+      "url": "https://doi.org/10.1007/s42452-026-10167-1",
+      "venue": "Discover Applied Sciences",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Jiade Liang",
+        "Xueying Liang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Learning adaptive gated fusion of convolutional and transformer features for generalizable medical image classification",
+      "doi": "10.1007/s10791-026-11003-1",
+      "url": "https://doi.org/10.1007/s10791-026-11003-1",
+      "venue": "Discover Computing",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Palvi Gupta",
+        "Himani Tyagi",
+        "Nidhi Gupta"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "SCI-OBS: RELIABLE OBJECT DETECTION FOR MONITORING COASTAL RECREATION",
+      "doi": "10.9753/icce.v39.management.124",
+      "url": "https://doi.org/10.9753/icce.v39.management.124",
+      "venue": "Coastal Engineering Proceedings",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Michael Reinwald",
+        "Mercedes Stringer",
+        "Ketron Mitchell-Wynne",
+        "Zane D'Amico",
+        "Ben Freeston"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
+      "routes": []
+    },
     {
       "title": "Reconstruction-Space Graph Regularization and Dual-Stage Residual Adaptation for Hyperspectral Anomaly Detection",
       "doi": "10.3390/rs18244438",
@@ -135,6 +436,51 @@
       ],
       "source": "Crossref",
       "added": "2026-12-22",
+      "routes": []
+    },
+    {
+      "title": "Sobel-guided residual modulation and directional-prior aggregation for hyperspectral image classification",
+      "doi": "10.1016/j.optlastec.2026.117500",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117500",
+      "venue": "Optics & Laser Technology",
+      "date": "2026-12-21",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Ziqi Sun",
+        "Xiaoqing Wan",
+        "Rong Zeng",
+        "Dongtao Mo",
+        "Zhize Li"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Single‐Shot Multi‐Depth Coaxial‐Object Detection and Ranging via Axial Phase Quantization",
+      "doi": "10.1002/lpor.72387",
+      "url": "https://doi.org/10.1002/lpor.72387",
+      "venue": "Laser & Photonics Reviews",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Jifan Cai",
+        "Mingfeng Xu",
+        "Ruizhe Jin",
+        "Shuangcheng Chen",
+        "Yiqun Zhang",
+        "Yinghui Guo",
+        "Fei Zhang",
+        "Mingbo Pu",
+        "Nan Chi",
+        "Xiangang Luo"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
       "routes": []
     },
     {
@@ -974,6 +1320,28 @@
       "routes": []
     },
     {
+      "title": "DSSF-Mamba: A dynamic spectral–spatial fusion Mamba model for hyperspectral image classification",
+      "doi": "10.1016/j.knosys.2026.117505",
+      "url": "https://doi.org/10.1016/j.knosys.2026.117505",
+      "venue": "Knowledge-Based Systems",
+      "date": "2026-12-16",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Hongran Li",
+        "Ruixi Wang",
+        "Ruihan Ma",
+        "Zhaoman Zhong",
+        "Zixuan Du",
+        "Nuo Cheng",
+        "Mengjie Shi"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-18",
+      "routes": []
+    },
+    {
       "title": "Spectral–spatial distillation for lightweight SAR object detection",
       "doi": "10.1016/j.isprsjprs.2026.12.008",
       "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.008",
@@ -1231,6 +1599,26 @@
       ],
       "source": "Crossref",
       "added": "2026-12-16",
+      "routes": []
+    },
+    {
+      "title": "A New Three-Stage Real-Time Tire Defect Detection System Based on YOLOv8",
+      "doi": "10.37917/ijeee.22.2.4",
+      "url": "https://doi.org/10.37917/ijeee.22.2.4",
+      "venue": "Iraqi Journal for Electrical and Electronic Engineering",
+      "date": "2026-12-15",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Mustafa Yahya Hassan",
+        "Ali Hamza Najim",
+        "Kareem Ali Al-Sharhanee",
+        "Worod Adris Shutnan",
+        "Mustafa Noaman Kadhim"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-23",
       "routes": []
     },
     {
@@ -2528,6 +2916,46 @@
       "checked_title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection"
     },
     {
+      "title": "FCH-Mamba: Frequency-Aware and Cluster-Guided Heterogeneous Mamba for Hyperspectral Image Classification",
+      "doi": "10.1109/tgrs.2026.3762536",
+      "url": "https://doi.org/10.1109/tgrs.2026.3762536",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "date": "2026-12-10",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Le Sun",
+        "Jiaxin Li",
+        "Qiaolin Ye",
+        "Wei Liu",
+        "Zebin Wu",
+        "Liyong Fu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "UDETR: Underwater Object Detection Using Detection Transformer",
+      "doi": "10.1109/lsp.2026.3762599",
+      "url": "https://doi.org/10.1109/lsp.2026.3762599",
+      "venue": "IEEE Signal Processing Letters",
+      "date": "2026-12-10",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Alok Kumar Tiwari",
+        "Gaurav Sharma",
+        "Manisha Pattanaik",
+        "Sri Niwas Singh"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
       "title": "Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification",
       "doi": "10.1088/2040-8986/aeccf8",
       "url": "https://doi.org/10.1088/2040-8986/aeccf8",
@@ -3521,6 +3949,28 @@
       "checked_title": "An efficient textile defect detection network based on semantic information and shared convolutions"
     },
     {
+      "title": "Multilabel Aerial Image Classification via Pseudostochastic Top- K Ranking",
+      "doi": "10.1109/tgrs.2026.3761343",
+      "url": "https://doi.org/10.1109/tgrs.2026.3761343",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "date": "2026-12-07",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Haoran Huang",
+        "Yiwei Zhou",
+        "Zhanpeng Zhang",
+        "Xiaodong Zheng",
+        "Yaowen Cheng",
+        "Haoyang Li",
+        "Yishu Liu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
       "title": "CL-DMAD: A Contrastive Learning-Enhanced Framework for Dual-Modal Anomaly Detection in Thermal Infrared and Visible Hyperspectral Images",
       "doi": "10.1109/tgrs.2026.3760830",
       "url": "https://doi.org/10.1109/tgrs.2026.3760830",
@@ -3557,6 +4007,27 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "Weighted Structured Spectral Adaptation Projection Mapper for Detector-Compatible Hyperspectral Object Detection",
+      "doi": "10.1109/jstars.2026.3760804",
+      "url": "https://doi.org/10.1109/jstars.2026.3760804",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "date": "2026-12-07",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Shuaijun Wang",
+        "Hongyuan Zhang",
+        "Jiayu Wu",
+        "Yimin Yang",
+        "Shili Lu",
+        "Fuqiang Yuan"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
       "routes": []
     },
     {
@@ -5791,6 +6262,27 @@
       "routes": []
     },
     {
+      "title": "D-Mono3D: Depth-guided monocular 3D object detection",
+      "doi": "10.1016/j.neucom.2026.136039",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136039",
+      "venue": "Neurocomputing",
+      "date": "2026-12-01",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Xiaoyu Dong",
+        "Yuliang Zhou",
+        "Rui Zhao",
+        "Yajing Zheng",
+        "Ying Lyu",
+        "Fang Xu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-23",
+      "routes": []
+    },
+    {
       "title": "DiCODeFusion: Diversity-informed clustering for object detector fusion",
       "doi": "10.1016/j.neucom.2026.136038",
       "url": "https://doi.org/10.1016/j.neucom.2026.136038",
@@ -5851,28 +6343,6 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.neucom.2026.135840",
       "checked_title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection"
-    },
-    {
-      "title": "DSSF-Mamba: A dynamic spectral–spatial fusion Mamba model for hyperspectral image classification",
-      "doi": "10.1016/j.knosys.2026.117505",
-      "url": "https://doi.org/10.1016/j.knosys.2026.117505",
-      "venue": "Knowledge-Based Systems",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "Hongran Li",
-        "Ruixi Wang",
-        "Ruihan Ma",
-        "Zhaoman Zhong",
-        "Zixuan Du",
-        "Nuo Cheng",
-        "Mengjie Shi"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-18",
-      "routes": []
     },
     {
       "title": "Bridging spectral analysis and spatial reasoning for camouflaged object detection with edge guidance",

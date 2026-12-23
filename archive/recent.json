@@ -1,5 +1,141 @@
 [
   {
+    "title": "LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.35470",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification",
+    "url": "https://arxiv.org/abs/2612.35165",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning",
+    "url": "https://arxiv.org/abs/2612.34218",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection",
+    "url": "https://arxiv.org/abs/2612.34213",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.34086",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "From Variation to Violation: Learning 3D Anomaly Shapes from Normal Surfaces",
+    "url": "https://arxiv.org/abs/2612.34061",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
+    "title": "AR-PFlowAD: Anchor-Guided Residual Modeling via Parallel Flows for 3D Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.33952",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "LCD$^3$: Layout-Conditioned Diffusion for Dataset Distillation in Object Detection",
+    "url": "https://arxiv.org/abs/2612.33631",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection",
+    "url": "https://arxiv.org/abs/2612.33297",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Linguistic Continual Learning for Video Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.33103",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.33025",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "A Dataset for Surface Defect Segmentation in Optical Communication Devices",
+    "url": "https://arxiv.org/abs/2612.32935",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Frequency and Structure Analysis of Black-Box Adversarial Perturbations for Object Detection",
+    "url": "https://arxiv.org/abs/2612.32919",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Appearance and Structure-aligned Image Generation For Domain Adaptive Object Detection",
+    "url": "https://arxiv.org/abs/2612.32887",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "AMGF3D: Adaptive Multi-scale Gated Fusion for Robust Indoor RGB-D 3D Object Detection",
+    "url": "https://arxiv.org/abs/2612.32854",
+    "date": "2026-12-20",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "Reframing GUI Grounding as Intent-Level Object Detection",
     "url": "https://arxiv.org/abs/2612.32063",
     "date": "2026-12-19",
@@ -277,6 +413,15 @@
     "domains": [
       "AD",
       "AS"
+    ]
+  },
+  {
+    "title": "Potato-Glow: Utilizing Glow for Vision-Based Anomaly Detection in an Industrial Context: A Comparative Benchmarking Approach",
+    "url": "https://arxiv.org/abs/2612.32793",
+    "date": "2026-12-14",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
     ]
   },
   {
