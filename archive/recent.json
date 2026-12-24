@@ -1,5 +1,60 @@
 [
   {
+    "title": "Ordering Matters: Domain Sequence Outweighs Methods Choice in Continual Object Detection",
+    "url": "https://arxiv.org/abs/2612.37957",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "FAQC-DETR:Foreground Prior-Guided Asymmetric Query Competition for Maritime Small Object Detection",
+    "url": "https://arxiv.org/abs/2612.36696",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "More transparency on transparent image classification models",
+    "url": "https://arxiv.org/abs/2612.36682",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+    "url": "https://arxiv.org/abs/2612.36624",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.36502",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
+    "title": "ManiOOV: Dual-Sided Manifold Learning for Few-Shot Out-of-Vocabulary Object Detection",
+    "url": "https://arxiv.org/abs/2612.36264",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection",
     "url": "https://arxiv.org/abs/2612.35470",
     "date": "2026-12-21",
