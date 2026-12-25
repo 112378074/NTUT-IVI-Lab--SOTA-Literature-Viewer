@@ -1,5 +1,41 @@
 [
   {
+    "title": "AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection",
+    "url": "https://arxiv.org/abs/2612.39426",
+    "date": "2026-12-23",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+    "url": "https://arxiv.org/abs/2612.38891",
+    "date": "2026-12-23",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+    "url": "https://arxiv.org/abs/2612.38336",
+    "date": "2026-12-23",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Anomaly Detection in Industrial Settings: Are Autoencoders Still Enough?",
+    "url": "https://arxiv.org/abs/2612.38447",
+    "date": "2026-12-22",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "Ordering Matters: Domain Sequence Outweighs Methods Choice in Continual Object Detection",
     "url": "https://arxiv.org/abs/2612.37957",
     "date": "2026-12-22",

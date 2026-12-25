@@ -1,26 +1,177 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     {
       "name": "Crossref",
       "status": "ok",
       "queries": 38,
       "planned": 38,
-      "candidates": 3795,
-      "matched": 275,
+      "candidates": 3800,
+      "matched": 277,
       "errors": []
     },
     {
       "name": "OpenAlex",
-      "status": "ok",
-      "queries": 4,
+      "status": "failed",
+      "queries": 0,
       "planned": 4,
-      "candidates": 347,
-      "matched": 254,
-      "errors": []
+      "candidates": 0,
+      "matched": 0,
+      "errors": [
+        "query 1: 429, long Retry-After"
+      ]
     }
   ],
   "papers": [
+    {
+      "title": "Self-Regulated Pre-Training Methods for Limited Label Image Classification",
+      "doi": "10.18586/msufbd.1943449",
+      "url": "https://doi.org/10.18586/msufbd.1943449",
+      "venue": "Muş Alparslan Üniversitesi Fen Bilimleri Dergisi",
+      "date": "2026-12-25",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Muhammed Telçeken",
+        "Hakan Saltan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "Quantum-inspired class-incremental object detection on retail shelves",
+      "doi": "10.3724/ope.20263423.3764",
+      "url": "https://doi.org/10.3724/ope.20263423.3764",
+      "venue": "Optics and Precision Engineering",
+      "date": "2026-12-24",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Zhigang CAO",
+        "Libo LIU",
+        "Qian LIU",
+        "Zhen DENG"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "An Improved RT-DETR-Based Algorithm for Concrete Bridge Defect Detection",
+      "doi": "10.3390/s0004674320",
+      "url": "https://doi.org/10.3390/s0004674320",
+      "venue": "Sensors",
+      "date": "2026-12-24",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Hongbin Zhang",
+        "Wutao Li",
+        "Yan Gao",
+        "Jiqing Zhong",
+        "Na Wu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "QCRD: Quantization-Calibrated Regional Distillation for Low-Bit Dense Object Detection",
+      "doi": "10.3390/rs0004724356",
+      "url": "https://doi.org/10.3390/rs0004724356",
+      "venue": "Remote Sensing",
+      "date": "2026-12-24",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Bo Pang",
+        "Tao Liu",
+        "Qi Gao",
+        "Shuangyan He",
+        "Yanzhen Gu",
+        "Peiliang Li"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "Semantic Consistency-Guided Self-Training for Semi-Supervised Hyperspectral Image Classification",
+      "doi": "10.3390/rs0004697603",
+      "url": "https://doi.org/10.3390/rs0004697603",
+      "venue": "Remote Sensing",
+      "date": "2026-12-24",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Hongye Xie",
+        "Dunbin Shen",
+        "Hongyu Wang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "A Lightweight Detector for Strawberry Maturity and Defect Detection in Postharvest Sorting",
+      "doi": "10.3390/agronomy0004738224",
+      "url": "https://doi.org/10.3390/agronomy0004738224",
+      "venue": "Agronomy",
+      "date": "2026-12-24",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Xu Dong",
+        "Kangle Bian",
+        "Zhichong Wang",
+        "Zehe Wang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "GDA-DETR: Global-Detail Semantic Alignment for Photovoltaic Cell Defect Detection",
+      "doi": "10.1088/2631-8695/aed32f",
+      "url": "https://doi.org/10.1088/2631-8695/aed32f",
+      "venue": "Engineering Research Express",
+      "date": "2026-12-24",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Shanshan Wang",
+        "Yanhui Zhou"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "SSMRCA-MHSS: a multi-head spectral–spatial state-space framework for hyperspectral image classification",
+      "doi": "10.1080/19479832.2026.2780682",
+      "url": "https://doi.org/10.1080/19479832.2026.2780682",
+      "venue": "International Journal of Image and Data Fusion",
+      "date": "2026-12-24",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Sneha Ramchandra Burnase",
+        "Poonam N. Sonar",
+        "Udhav V. Bhosle"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
     {
       "title": "DCE-YOLO: An Optimized Algorithm for Underwater Object Detection Based on YOLOv12",
       "doi": "10.63313/jcsft.9118",
@@ -39,6 +190,63 @@
       ],
       "source": "Crossref",
       "added": "2026-12-24",
+      "routes": []
+    },
+    {
+      "title": "OER-Mono3D: Observability-Guided Evidence Routing for Reliable Monocular 3D Object Detection",
+      "doi": "10.3390/s0004723982",
+      "url": "https://doi.org/10.3390/s0004723982",
+      "venue": "Sensors",
+      "date": "2026-12-23",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Lihao Tang",
+        "Jin Sun"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "Comparative Study of YOLOv8s-Based Porosity Defect Detection in Radiographic Testing Images",
+      "doi": "10.3390/s0004695343",
+      "url": "https://doi.org/10.3390/s0004695343",
+      "venue": "Sensors",
+      "date": "2026-12-23",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Shinhyo Kim",
+        "Seunghun Lim",
+        "Jinkyu Park"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "STDA: Stable Teacher–Student Domain Adaptation for UAV Object Detection Under Varying Imaging Conditions",
+      "doi": "10.3390/electronics0004694550",
+      "url": "https://doi.org/10.3390/electronics0004694550",
+      "venue": "Electronics",
+      "date": "2026-12-23",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Zuying Wang",
+        "Xubin Feng",
+        "Xingyu Lu",
+        "Gui Cheng",
+        "Jiming Yang",
+        "Meilin Xie",
+        "Chenxi Zhu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-25",
       "routes": []
     },
     {
