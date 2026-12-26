@@ -1,5 +1,68 @@
 [
   {
+    "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
+    "url": "https://arxiv.org/abs/2612.41171",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Contextualized Hypotheses for Real-Time Online Video Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.41140",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Reference-guided Video Camouflaged Object Detection",
+    "url": "https://arxiv.org/abs/2612.40792",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery",
+    "url": "https://arxiv.org/abs/2612.40617",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection",
+    "url": "https://arxiv.org/abs/2612.40333",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.40326",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.40301",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection",
     "url": "https://arxiv.org/abs/2612.39426",
     "date": "2026-12-23",
