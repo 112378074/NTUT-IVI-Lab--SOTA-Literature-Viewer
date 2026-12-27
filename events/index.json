@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "total": 90162,
   "topics": 3731,
   "counts": {
@@ -43,8 +43,8 @@
       "c": "CVPR",
       "y": 2020,
       "url": "https://openaccess.thecvf.com/CVPR2020.py",
-      "status": "ok",
-      "note": "CVF 主會 1,466 筆，工作坊 522 筆（40 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 1,466 筆，工作坊 522 筆（40 份目錄）。",
       "n": 1988,
       "topics": 171
     },
@@ -52,8 +52,8 @@
       "c": "CVPR",
       "y": 2021,
       "url": "https://openaccess.thecvf.com/CVPR2021",
-      "status": "ok",
-      "note": "CVF 主會 1,660 筆，工作坊 517 筆（43 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 1,660 筆，工作坊 517 筆（43 份目錄）。",
       "n": 2177,
       "topics": 192
     },
@@ -61,8 +61,8 @@
       "c": "CVPR",
       "y": 2022,
       "url": "https://openaccess.thecvf.com/CVPR2022",
-      "status": "ok",
-      "note": "CVF 主會 2,074 筆，工作坊 561 筆（40 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,074 筆，工作坊 561 筆（40 份目錄）。",
       "n": 2635,
       "topics": 233
     },
@@ -70,8 +70,8 @@
       "c": "CVPR",
       "y": 2023,
       "url": "https://openaccess.thecvf.com/CVPR2023",
-      "status": "ok",
-      "note": "CVF 主會 2,353 筆，工作坊 697 筆（60 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,353 筆，工作坊 697 筆（60 份目錄）。",
       "n": 3050,
       "topics": 265
     },
@@ -79,8 +79,8 @@
       "c": "CVPR",
       "y": 2024,
       "url": "https://openaccess.thecvf.com/CVPR2024",
-      "status": "ok",
-      "note": "CVF 主會 2,716 筆，工作坊 855 筆（78 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,716 筆，工作坊 855 筆（78 份目錄）。",
       "n": 3571,
       "topics": 223
     },
@@ -88,8 +88,8 @@
       "c": "CVPR",
       "y": 2025,
       "url": "https://openaccess.thecvf.com/CVPR2025",
-      "status": "ok",
-      "note": "CVF 主會 2,871 筆，工作坊 660 筆（56 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,871 筆，工作坊 660 筆（56 份目錄）。",
       "n": 3531,
       "topics": 175
     },
@@ -97,8 +97,8 @@
       "c": "CVPR",
       "y": 2026,
       "url": "https://openaccess.thecvf.com/CVPR2026",
-      "status": "ok",
-      "note": "CVF 主會 4,042 筆，另列 Findings 941 筆，工作坊 1,168 筆（97 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 4,042 筆，另列 Findings 941 筆，工作坊 1,168 筆（97 份目錄）。",
       "n": 6151,
       "topics": 298
     },
@@ -124,8 +124,8 @@
       "c": "ICCV",
       "y": 2021,
       "url": "https://openaccess.thecvf.com/ICCV2021",
-      "status": "ok",
-      "note": "CVF 主會 1,612 筆，工作坊 465 筆（57 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 1,612 筆，工作坊 465 筆（57 份目錄）。",
       "n": 2077,
       "topics": 180
     },
@@ -142,8 +142,8 @@
       "c": "ICCV",
       "y": 2023,
       "url": "https://openaccess.thecvf.com/ICCV2023",
-      "status": "ok",
-      "note": "CVF 主會 2,156 筆，工作坊 497 筆（35 份目錄）。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,156 筆，工作坊 497 筆（35 份目錄）。",
       "n": 2653,
       "topics": 205
     },
@@ -161,7 +161,7 @@
       "y": 2025,
       "url": "https://openaccess.thecvf.com/ICCV2025",
       "status": "partial",
-      "note": "CVF 主會 2,701 筆，工作坊 771 筆（88 份目錄），2 個分頁未取得篇目。",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 2,701 筆，工作坊 771 筆（88 份目錄），2 個分頁未取得篇目。",
       "n": 3472,
       "topics": 182
     },
@@ -269,7 +269,7 @@
       "y": 2021,
       "url": "https://ippr.org.tw/wp-content/uploads/2022/04/CVGIP2021-%E7%8D%B2%E7%8D%8E%E5%90%8D%E5%96%AE.pdf",
       "status": "partial",
-      "note": "IPPR 獲獎名單與研究團隊公開書目",
+      "note": "本次資料不全，保留前次目錄。IPPR 獲獎名單與研究團隊公開書目",
       "n": 9,
       "topics": 2
     },
@@ -296,7 +296,7 @@
       "y": 2024,
       "url": "https://ippr.org.tw/cvgip/cvgip_previousinformation/",
       "status": "partial",
-      "note": "本次資料不全，保留前次目錄。研究團隊公開書目，未取得完整官方論文集",
+      "note": "研究團隊公開書目，未取得完整官方論文集",
       "n": 1,
       "topics": 1
     },
@@ -332,7 +332,7 @@
       "y": 2020,
       "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
       "status": "partial",
-      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "note": "本次資料不全，保留前次目錄。台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
       "n": 4,
       "topics": 0
     },
@@ -341,7 +341,7 @@
       "y": 2021,
       "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
       "status": "partial",
-      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "note": "本次資料不全，保留前次目錄。台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
       "n": 3,
       "topics": 0
     },
@@ -350,7 +350,7 @@
       "y": 2022,
       "url": "https://cgm.cs.ntust.edu.tw/Activity/lab/pub.html",
       "status": "partial",
-      "note": "台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
+      "note": "本次資料不全，保留前次目錄。台科大 CGM Lab 實驗室書目。尚未取得完整會議論文集。",
       "n": 3,
       "topics": 0
     },
@@ -403,8 +403,8 @@
       "c": "ACCV",
       "y": 2020,
       "url": "https://openaccess.thecvf.com/ACCV2020?day=all",
-      "status": "ok",
-      "note": "CVF 主會 254 篇、工作坊 13 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 254 篇、工作坊 13 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
       "n": 267,
       "topics": 28
     },
@@ -421,8 +421,8 @@
       "c": "ACCV",
       "y": 2022,
       "url": "https://openaccess.thecvf.com/ACCV2022?day=all",
-      "status": "ok",
-      "note": "CVF 主會 277 篇、工作坊 25 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 277 篇、工作坊 25 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
       "n": 302,
       "topics": 42
     },
@@ -439,8 +439,8 @@
       "c": "ACCV",
       "y": 2024,
       "url": "https://openaccess.thecvf.com/ACCV2024?day=all",
-      "status": "ok",
-      "note": "CVF 主會 269 篇、工作坊 46 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
+      "status": "partial",
+      "note": "本次資料不全，保留前次目錄。CVF 主會 269 篇、工作坊 46 篇，逐筆比對題名、作者及 PDF 和論文頁識別碼。",
       "n": 315,
       "topics": 35
     },
