@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sources": [
     {
       "name": "Crossref",
@@ -15,12 +15,71 @@
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 346,
-      "matched": 256,
+      "candidates": 343,
+      "matched": 257,
       "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "Small Object Detection for Autonomous Driving: Challenges, Methods and Future Directions",
+      "doi": "10.1111/exsy.70545",
+      "url": "https://doi.org/10.1111/exsy.70545",
+      "venue": "Expert Systems",
+      "date": "2026-12-26",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yuwei Chen",
+        "Chaoyu Dai",
+        "Yixin Yang",
+        "Mingxin Zhong",
+        "Jinjiao Zhu",
+        "Xincheng Cao",
+        "Feng Long"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-27",
+      "routes": []
+    },
+    {
+      "title": "RLDet: a lightweight framework for remote sensing object detection",
+      "doi": "10.1080/17538947.2026.2783914",
+      "url": "https://doi.org/10.1080/17538947.2026.2783914",
+      "venue": "International Journal of Digital Earth",
+      "date": "2026-12-26",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Song Chen",
+        "Hai Liao",
+        "Yang Wen",
+        "Yan Liang",
+        "Fan Min"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-27",
+      "routes": []
+    },
+    {
+      "title": "An efficient YOLO11–based approach for surface defect detection in ceramic tiles",
+      "doi": "10.1002/mawe.70212",
+      "url": "https://doi.org/10.1002/mawe.70212",
+      "venue": "Materialwissenschaft und Werkstofftechnik",
+      "date": "2026-12-26",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "M. Mansoury",
+        "M. Zolfy Lighvan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-27",
+      "routes": []
+    },
     {
       "title": "Class Imbalance Handling for Community Waste Image Classification Using VGG16, and MobileNetV2",
       "doi": "10.63158/journalisi.v8i6.1901",
@@ -304,6 +363,24 @@
       ],
       "source": "Crossref",
       "added": "2026-12-24",
+      "routes": []
+    },
+    {
+      "title": "OPTIMIZATION OF DIGITAL HOLOGRAPHY WITH DEEP LEARNING FOR NON-DESTRUCTIVE DEFECT DETECTION IN PHOTOVOLTAIC CELLS",
+      "doi": "10.55766/sujst14105",
+      "url": "https://doi.org/10.55766/sujst14105",
+      "venue": "Suranaree Journal of Science and Technology",
+      "date": "2026-12-23",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Abdullahi Bako",
+        "Suebtarkul Suchat",
+        "Prathan Buranasiri"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-27",
       "routes": []
     },
     {
@@ -671,6 +748,26 @@
       ],
       "source": "Crossref",
       "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "An improved YOLOv12 automotive spot weld defect detection method integrating MHSA and focal-NWD loss",
+      "doi": "10.3389/fmech.2026.2028984",
+      "url": "https://doi.org/10.3389/fmech.2026.2028984",
+      "venue": "Frontiers in Mechanical Engineering",
+      "date": "2026-12-22",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Zhongbo Zhai",
+        "Yanjie Wang",
+        "Weixiao Zhao",
+        "Zihao Yuan",
+        "Yiheng Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-27",
       "routes": []
     },
     {
@@ -1258,6 +1355,28 @@
         "Díbio Leandro Borges",
         "Murillo Lobo",
         "Hélio Pedrini"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "routes": []
+    },
+    {
+      "title": "Adaptive frequency–spatial cooperative perception network for underwater salient object detection",
+      "doi": "10.1016/j.asoc.2026.117140",
+      "url": "https://doi.org/10.1016/j.asoc.2026.117140",
+      "venue": "Applied Soft Computing",
+      "date": "2026-12-19",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Lingbing Meng",
+        "Jinbao Li",
+        "Yueyue Liu",
+        "Mengping Dong",
+        "Xuehan Shi",
+        "Guiqiang Zhang",
+        "Yan Liu"
       ],
       "source": "OpenAlex",
       "added": "2026-12-21",
@@ -5977,6 +6096,27 @@
       "checked_title": "PSO-based augmentation search and transfer learning for lung CT image classification: an empirical study"
     },
     {
+      "title": "A Structure-Aware and Adaptive Sparse Alignment Network for Agricultural Hyperspectral Image Classification",
+      "doi": "10.1109/jstars.2026.3760241",
+      "url": "https://doi.org/10.1109/jstars.2026.3760241",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "date": "2026-12-03",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Zhaoxiang Cao",
+        "Yuchun Huang",
+        "Shuang Li",
+        "Yibo Zhou",
+        "Shengyuan Zhang",
+        "Zihao Zhang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-27",
+      "routes": []
+    },
+    {
       "title": "A multi-scale attention framework for weed image classification in sustainable agriculture",
       "doi": "10.1038/s41598-026-82109-1",
       "url": "https://doi.org/10.1038/s41598-026-82109-1",
@@ -7107,6 +7247,27 @@
       "checked_title": "Beneficial information maximization and disentanglement for unsupervised domain adaptive object detection"
     },
     {
+      "title": "CSG-DETR: A lightweight RT-DETR-based model for bridge surface defect detection in complex environments",
+      "doi": "10.1016/j.measurement.2026.124451",
+      "url": "https://doi.org/10.1016/j.measurement.2026.124451",
+      "venue": "Measurement",
+      "date": "2026-12-01",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Jing Xu",
+        "Chuanwei Zhang",
+        "Jiale Zhang",
+        "Zixuan Zhou",
+        "Tianle Zhang",
+        "Huanqiang Wang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-27",
+      "routes": []
+    },
+    {
       "title": "Physically aware nonfusion multimodal learning for robust hyperspectral image classification",
       "doi": "10.1016/j.knosys.2026.117497",
       "url": "https://doi.org/10.1016/j.knosys.2026.117497",
@@ -7259,28 +7420,6 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.cviu.2026.105037",
       "checked_title": "SGCR: Stability-Gated Cross-Level Recalibration of hierarchical features for medical image recognition"
-    },
-    {
-      "title": "Adaptive frequency–spatial cooperative perception network for underwater salient object detection",
-      "doi": "10.1016/j.asoc.2026.117140",
-      "url": "https://doi.org/10.1016/j.asoc.2026.117140",
-      "venue": "Applied Soft Computing",
-      "date": "2026-12-01",
-      "domains": [
-        "OD"
-      ],
-      "authors": [
-        "Lingbing Meng",
-        "Jinbao Li",
-        "Yueyue Liu",
-        "Mengping Dong",
-        "Xuehan Shi",
-        "Guiqiang Zhang",
-        "Yan Liu"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-21",
-      "routes": []
     },
     {
       "title": "QAL3D: quality-aware learning in heterogeneous collaborative 3D object detection",
