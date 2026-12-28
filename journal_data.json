@@ -1,22 +1,24 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": [
     {
       "name": "Crossref",
-      "status": "ok",
-      "queries": 38,
+      "status": "partial",
+      "queries": 37,
       "planned": 38,
-      "candidates": 3800,
-      "matched": 275,
-      "errors": []
+      "candidates": 3700,
+      "matched": 272,
+      "errors": [
+        "query 20: TimeoutError"
+      ]
     },
     {
       "name": "OpenAlex",
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 343,
-      "matched": 257,
+      "candidates": 338,
+      "matched": 255,
       "errors": []
     }
   ],
@@ -61,6 +63,27 @@
       ],
       "source": "Crossref",
       "added": "2026-12-27",
+      "routes": []
+    },
+    {
+      "title": "PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection",
+      "doi": "10.1016/j.isprsjprs.2026.12.034",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.034",
+      "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "date": "2026-12-26",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Xinling Yao",
+        "Jia Hao",
+        "Geng Tong",
+        "Yunyi Bian",
+        "Wenrong Si",
+        "Yiting Yu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-28",
       "routes": []
     },
     {
@@ -602,6 +625,29 @@
       "routes": []
     },
     {
+      "title": "LiteDAFlow: Lightweight dual-attention normalizing flow with cross-scale fusion for industrial anomaly detection",
+      "doi": "10.1016/j.eswa.2026.135588",
+      "url": "https://doi.org/10.1016/j.eswa.2026.135588",
+      "venue": "Expert Systems with Applications",
+      "date": "2026-12-23",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Hehe Zhu",
+        "Jun Ren",
+        "Geming Chen",
+        "Yuyang Lu",
+        "Dongya Li",
+        "Yang Zhang",
+        "Jin Jiang",
+        "Yu Liu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-24",
+      "routes": []
+    },
+    {
       "title": "Privacy-Preserving Federated Learning with Data-Efficient Vision Transformers for Microscopic Fungal Image Classification",
       "doi": "10.66395/globeis.24",
       "url": "https://doi.org/10.66395/globeis.24",
@@ -922,6 +968,24 @@
       ],
       "source": "Crossref",
       "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Differentiable adaptive neighbor sampling using graph neural networks for hyperspectral image classification",
+      "doi": "10.1016/j.neucom.2026.136095",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136095",
+      "venue": "Neurocomputing",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Refka Hanachi",
+        "Akrem Sellami",
+        "Wissem Inoubli"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-24",
       "routes": []
     },
     {
@@ -6663,6 +6727,25 @@
       "routes": []
     },
     {
+      "title": "EVOLUTION OF WAFER DEFECT DETECTION IN PHOTOLITHOGRAPHY: FROM CONVENTIONAL IMAGE PROCESSING TO DEEP LEARNING",
+      "doi": "10.35631/ijirev.827001",
+      "url": "https://doi.org/10.35631/ijirev.827001",
+      "venue": "International Journal of Innovation and Industrial Revolution",
+      "date": "2026-12-01",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Noraiza Aqilah Abdul Aziz",
+        "Zakaria Hussain",
+        "Muhammad Khusairi Osman",
+        "Saiful Zaimy Yahaya"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-28",
+      "routes": []
+    },
+    {
       "title": "Accuracy–Efficiency Trade-Offs in Embedded Steel-Surface Defect Detection",
       "doi": "10.3390/jimaging12120613",
       "url": "https://doi.org/10.3390/jimaging12120613",
@@ -7169,24 +7252,6 @@
       "routes": []
     },
     {
-      "title": "Differentiable adaptive neighbor sampling using graph neural networks for hyperspectral image classification",
-      "doi": "10.1016/j.neucom.2026.136095",
-      "url": "https://doi.org/10.1016/j.neucom.2026.136095",
-      "venue": "Neurocomputing",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "Refka Hanachi",
-        "Akrem Sellami",
-        "Wissem Inoubli"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-24",
-      "routes": []
-    },
-    {
       "title": "Uncertainty-aware multi-scale attention deformable CNN for trustworthy medical image classification",
       "doi": "10.1016/j.neucom.2026.136053",
       "url": "https://doi.org/10.1016/j.neucom.2026.136053",
@@ -7268,6 +7333,26 @@
       "routes": []
     },
     {
+      "title": "Dual-granularity prototype regression for image classification",
+      "doi": "10.1016/j.knosys.2026.117574",
+      "url": "https://doi.org/10.1016/j.knosys.2026.117574",
+      "venue": "Knowledge-Based Systems",
+      "date": "2026-12-01",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Yaochen Huang",
+        "Zhijie Qiu",
+        "Jiaxiang Zhou",
+        "Zhihui Lai",
+        "Heng Kong"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-28",
+      "routes": []
+    },
+    {
       "title": "Physically aware nonfusion multimodal learning for robust hyperspectral image classification",
       "doi": "10.1016/j.knosys.2026.117497",
       "url": "https://doi.org/10.1016/j.knosys.2026.117497",
@@ -7304,29 +7389,6 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-14",
-      "routes": []
-    },
-    {
-      "title": "LiteDAFlow: Lightweight Dual-Attention Normalizing Flow with Cross-Scale Fusion for Industrial Anomaly Detection",
-      "doi": "10.1016/j.eswa.2026.135588",
-      "url": "https://doi.org/10.1016/j.eswa.2026.135588",
-      "venue": "Expert Systems with Applications",
-      "date": "2026-12-01",
-      "domains": [
-        "AD"
-      ],
-      "authors": [
-        "Hehe Zhu",
-        "Jun Ren",
-        "Geming Chen",
-        "Yuyang Lu",
-        "Dongya Li",
-        "Yang Zhang",
-        "Jin Jiang",
-        "Yu Liu"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-24",
       "routes": []
     },
     {
