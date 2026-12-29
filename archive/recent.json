@@ -1,5 +1,95 @@
 [
   {
+    "title": "Beyond Known-Class Prompts: Sparse Factor Objectness for Open-World Object Detection",
+    "url": "https://arxiv.org/abs/2612.42671",
+    "date": "2026-12-26",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "AgenticVCE: Explaining Black-Box Image Classifiers through Sequential Visual Counterfactual Explanations",
+    "url": "https://arxiv.org/abs/2612.42641",
+    "date": "2026-12-26",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "RaTrack2: Revisiting Moving Object Detection and Tracking with 4D Radar Point Cloud",
+    "url": "https://arxiv.org/abs/2612.42403",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "MetaCAM++ for Learned Aggregation of Class Activation Maps in Fetal Ultrasound and Natural Image Classification: Algorithm Development and Validation",
+    "url": "https://arxiv.org/abs/2612.42353",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "Hyperparameter and Compression Optimization to Find Lightweight Multi-Task Models with a Classical Computer Vision Front End for Edge AI Defect Detection in Industrial Kit Assemblies",
+    "url": "https://arxiv.org/abs/2612.42336",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection",
+    "url": "https://arxiv.org/abs/2612.42308",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+    "url": "https://arxiv.org/abs/2612.41717",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Agree to Trust, Disagree to Diffuse: Few-Shot Industrial Anomaly Detection Based on Multi-View Consensus Equilibrium",
+    "url": "https://arxiv.org/abs/2612.41677",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection",
+    "url": "https://arxiv.org/abs/2612.41675",
+    "date": "2026-12-25",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Reducing Annotation Requirements in PCB Defect Detection Through Semi-Supervised Learning",
+    "url": "https://arxiv.org/abs/2612.41538",
+    "date": "2026-12-24",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
     "url": "https://arxiv.org/abs/2612.41171",
     "date": "2026-12-24",

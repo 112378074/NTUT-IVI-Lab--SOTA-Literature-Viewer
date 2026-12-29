@@ -1,28 +1,149 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sources": [
     {
       "name": "Crossref",
-      "status": "partial",
-      "queries": 37,
+      "status": "ok",
+      "queries": 38,
       "planned": 38,
-      "candidates": 3700,
-      "matched": 272,
-      "errors": [
-        "query 20: TimeoutError"
-      ]
+      "candidates": 3800,
+      "matched": 271,
+      "errors": []
     },
     {
       "name": "OpenAlex",
-      "status": "ok",
-      "queries": 4,
+      "status": "partial",
+      "queries": 3,
       "planned": 4,
-      "candidates": 338,
-      "matched": 255,
-      "errors": []
+      "candidates": 239,
+      "matched": 161,
+      "errors": [
+        "query 3: 429"
+      ]
     }
   ],
   "papers": [
+    {
+      "title": "Secure Object Detection for Autonomous Vehicles",
+      "doi": "10.64388/ire1727411",
+      "url": "https://doi.org/10.64388/ire1727411",
+      "venue": "Iconic Research and Engineering Journals",
+      "date": "2026-12-28",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Akshaya",
+        "Monisha R",
+        "Keerthi B",
+        "Praveen S R"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "Real-Time Object Detection and Position-Aware Voice Guidance for Visually Impaired People",
+      "doi": "10.55041/ijcope.v2i12.055",
+      "url": "https://doi.org/10.55041/ijcope.v2i12.055",
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "date": "2026-12-28",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Akash H. M.",
+        "Nithya N.",
+        "Shivaprasad G. N.",
+        "Harshavardhan B. N",
+        "Prof. Shruthi M V"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "A Hybrid Machine Learning Framework for Real-time Steel Surface Defect Detection Using Embedded Sensors",
+      "doi": "10.18494/sam6663",
+      "url": "https://doi.org/10.18494/sam6663",
+      "venue": "Sensors and Materials",
+      "date": "2026-12-28",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Long Wu",
+        "Kun-Chieh Wang",
+        "Xiao Huang",
+        "Jian-Zhou Pan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "ViT-ConnPatch: Training-Free Industrial Visual Anomaly Detection with Normal-Calibrated Connected-Component Scanning",
+      "doi": "10.3390/s0004700857",
+      "url": "https://doi.org/10.3390/s0004700857",
+      "venue": "Sensors",
+      "date": "2026-12-27",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Zhiyan Zhong",
+        "Jiming Li",
+        "Ye Wang",
+        "Junmin Hu",
+        "Hongxin Wang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "Dual-Branch Learning for Open-Set Power Equipment Anomaly Detection",
+      "doi": "10.3390/en0004715498",
+      "url": "https://doi.org/10.3390/en0004715498",
+      "venue": "Energies",
+      "date": "2026-12-27",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Mengyu Li",
+        "Minghui Li",
+        "Jincun Zhang",
+        "Jin Liu",
+        "Tingrui Mao",
+        "Mingjin Wang",
+        "Baidong Li",
+        "Xiaojin Gong"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "AI-Based Real-Time PCB Defect Detection Using YOLOv5s-GhostConv",
+      "doi": "10.17148/ijireeice.2026.141220",
+      "url": "https://doi.org/10.17148/ijireeice.2026.141220",
+      "venue": "IJIREEICE",
+      "date": "2026-12-26",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "BN Dhanalakshmi",
+        "Bhargavi B",
+        "Dl Gokul",
+        "Vishal M",
+        "Vijayalakshmi D"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
     {
       "title": "Small Object Detection for Autonomous Driving: Challenges, Methods and Future Directions",
       "doi": "10.1111/exsy.70545",
@@ -122,6 +243,51 @@
       "routes": []
     },
     {
+      "title": "ECF-YOLO: Edge-Complementary Fusion for Aerial Small-Object Detection",
+      "doi": "10.3390/s0004704961",
+      "url": "https://doi.org/10.3390/s0004704961",
+      "venue": "Sensors",
+      "date": "2026-12-25",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Liang Huang",
+        "Shuo Li",
+        "Xianfeng Zhang",
+        "Bing Luo",
+        "Yunwei Guo",
+        "Yingjie Song",
+        "He Yang",
+        "Letian Zhang",
+        "Yize Liu"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "YOLO-PRW: Small Object Detection in UAV Imagery",
+      "doi": "10.3390/a0004759755",
+      "url": "https://doi.org/10.3390/a0004759755",
+      "venue": "Algorithms",
+      "date": "2026-12-25",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Fan Xu",
+        "Shuo Wang",
+        "Jingqing Xu",
+        "Liang Cui",
+        "Anhang Liu",
+        "Xiaodong Zhou"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
       "title": "Self-Regulated Pre-Training Methods for Limited Label Image Classification",
       "doi": "10.18586/msufbd.1943449",
       "url": "https://doi.org/10.18586/msufbd.1943449",
@@ -136,6 +302,40 @@
       ],
       "source": "Crossref",
       "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "Automated nanomaterial defect detection using computer vision and deep learning",
+      "doi": "10.12989/anr.2026.21.6.08",
+      "url": "https://doi.org/10.12989/anr.2026.21.6.08",
+      "venue": "Advances in Nano Research",
+      "date": "2026-12-25",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Qiyuan Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "Deep Learning based Image Classification for Automated Defect Detection",
+      "doi": "10.70917/ijcisim-2026-6233",
+      "url": "https://doi.org/10.70917/ijcisim-2026-6233",
+      "venue": "International Journal of Computer Information Systems and Industrial Management Applications",
+      "date": "2026-12-24",
+      "domains": [
+        "AD",
+        "CLS"
+      ],
+      "authors": [
+        "Thiruvenkata Babuji Baskaran",
+        "Prabakaran Annamalai"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
       "routes": []
     },
     {
@@ -289,6 +489,26 @@
       ],
       "source": "Crossref",
       "added": "2026-12-25",
+      "routes": []
+    },
+    {
+      "title": "Cashew Kernel Defect Detection Using Lightweight YOLO Models in a Conveyor-Based Vision System",
+      "doi": "10.22146/agritech.120908",
+      "url": "https://doi.org/10.22146/agritech.120908",
+      "venue": "agriTECH",
+      "date": "2026-12-24",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Muhammad Fajar Aulia",
+        "Fakhrul Irfan Khalil",
+        "Muhammad Syukri Sadimantara",
+        "Muhammad Akbar Andi Arief",
+        "Hary Kurniawan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
       "routes": []
     },
     {
@@ -1041,6 +1261,26 @@
       ],
       "source": "Crossref",
       "added": "2026-12-23",
+      "routes": []
+    },
+    {
+      "title": "Sistem Cerdas Pengawasan Fasilitas Laboratorium Terintegrasi Bot Telegram Menggunakan Metode Object Detection dan Object Tracking Berbasis CCTV",
+      "doi": "10.36499/psnst.v16i1.17683",
+      "url": "https://doi.org/10.36499/psnst.v16i1.17683",
+      "venue": "Prosiding Sains Nasional dan Teknologi",
+      "date": "2026-12-21",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Anang Siswanto",
+        "Ashadi Kurniawan",
+        "Saktya Hutami Pinastika",
+        "Karisma Nur Rizqi",
+        "Muhammad Afrisal Yusril Arzaqi"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
       "routes": []
     },
     {
@@ -1859,6 +2099,23 @@
       "routes": []
     },
     {
+      "title": "COST-AWARE IMAGE SEGMENT FORMATION FOR EFFICIENT VIDEO OBJECT DETECTION",
+      "doi": "10.32347/st.2026.6.1203",
+      "url": "https://doi.org/10.32347/st.2026.6.1203",
+      "venue": "Smart technologies: Industrial and Civil Engineering",
+      "date": "2026-12-17",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yaroslav Hozak",
+        "Sergiy Paliy"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-29",
+      "routes": []
+    },
+    {
       "title": "An Object Detection Benchmark of a Novel Byzantine Iconography Dataset",
       "doi": "10.1145/3842383",
       "url": "https://doi.org/10.1145/3842383",
@@ -2009,6 +2266,22 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "Optimizing Object Detection in Embedded Systems for Mobile Robotics Using MPSoC FPGA Devices",
+      "doi": "10.14313/par_262/41",
+      "url": "https://doi.org/10.14313/par_262/41",
+      "venue": "Pomiary, Automatyka, Robotyka",
+      "date": "2026-12-16",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Michał Daniłowicz"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-29",
       "routes": []
     },
     {
