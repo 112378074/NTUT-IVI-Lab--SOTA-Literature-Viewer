@@ -1,28 +1,329 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": [
     {
       "name": "Crossref",
       "status": "ok",
       "queries": 38,
       "planned": 38,
-      "candidates": 3800,
-      "matched": 271,
+      "candidates": 3781,
+      "matched": 267,
       "errors": []
     },
     {
       "name": "OpenAlex",
-      "status": "partial",
-      "queries": 3,
+      "status": "ok",
+      "queries": 4,
       "planned": 4,
-      "candidates": 239,
-      "matched": 161,
-      "errors": [
-        "query 3: 429"
-      ]
+      "candidates": 331,
+      "matched": 252,
+      "errors": []
     }
   ],
   "papers": [
+    {
+      "title": "EDGE-BASED MULTIMODAL FUSION MODEL FOR OBJECT AND ANOMALY DETECTION IN ADVERSE ENVIRONMENTAL CONDITIONS",
+      "doi": "10.70102/afts.2026.1837.159",
+      "url": "https://doi.org/10.70102/afts.2026.1837.159",
+      "venue": "Archives for Technical Sciences",
+      "date": "2026-12-30",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Spruha More",
+        "Sachin Bhoite"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Explainable Machine Learning-Based Medical Image Classification Using Handcrafted Texture and Statistical Features",
+      "doi": "10.66710/ijersem.v2i12.3",
+      "url": "https://doi.org/10.66710/ijersem.v2i12.3",
+      "venue": "International Journal of Emerging Research in Science, Engineering, and Management",
+      "date": "2026-12-30",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Cheekati Saiteja",
+        "P Kasthuraiah"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Optimizing Convolutional Neural Network for Surface Defect Detection on Solar Panels in Smart Farming Applications",
+      "doi": "10.62527/joiv.10.6-2.4490",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.4490",
+      "venue": "JOIV : International Journal on Informatics Visualization",
+      "date": "2026-12-30",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Ninuk Wiliani",
+        "- Andiani",
+        "- Yaddarabullah",
+        "Adi Wahyu Pribadi",
+        "Dipa Teruna Awaloedin",
+        "Titik Khawa",
+        "Suzaimah Ramli"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Leveraging Yolov7 for Enhanced Object Detection in Retail Environments",
+      "doi": "10.62527/joiv.10.6-2.3140",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.3140",
+      "venue": "JOIV : International Journal on Informatics Visualization",
+      "date": "2026-12-30",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "M.Najhan M.Shawal",
+        "Aziah Khamis"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Anomaly Detection and Threat Classification for Connected Hospital Equipment Using Machine Learning",
+      "doi": "10.58346/jowua.2026.i4.525",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.525",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "date": "2026-12-30",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Swati Khanna",
+        "Mohammad Mizanur Rahman",
+        "Nisha Pandey",
+        "Dr. Ravindra S. Patil",
+        "Manvinder Brar",
+        "Vaishali Sunilsingh Bayas",
+        "Shweta Bandhekar",
+        "K. France"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Privacy-Preserving Medical Image Classification for Collaborative Diagnosis of Skin Cancer",
+      "doi": "10.58346/jowua.2026.i4.407",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.407",
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "date": "2026-12-30",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "K. Madhura",
+        "Tapas Mahato",
+        "Amruta Tejaskumar Mokashi",
+        "Debasish Ray",
+        "Dr. Tripti Sharma",
+        "Dr. Kalpana Jadhav",
+        "Dr. Rashmi Hullalli",
+        "Yazdani Hasan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Advanced Video Anomaly Detection Using an Attentional Multi-Residual-Unet++ Network",
+      "doi": "10.58346/jowua.2026.i4.196",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.196",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "date": "2026-12-30",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "P. Lakshmiramana",
+        "Dr.K. Anandhan"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Enhancing Security and Scalability in Visual Sensor Networks: A Trust-Aware Distributed Framework for Event-Triggered Tracking and Anomaly Detection",
+      "doi": "10.58346/jowua.2026.i4.145",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.145",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "date": "2026-12-30",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Sandhya Rani Nallola",
+        "Dr. Ramani Kasarapu",
+        "A. Vadivel"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Automated Sickle Cell Identification and Analysis Using CNN-Based Image Classification",
+      "doi": "10.83881/aces.v1-i4-10",
+      "url": "https://doi.org/10.83881/aces.v1-i4-10",
+      "venue": "Advances in Computer Engineering and Science",
+      "date": "2026-12-29",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Dr.Raghavendrachar S",
+        "Sanjana Jagannatha",
+        "Shreya S Upadhya",
+        "Shrusti L"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Object Detection-Assisted Image Semantic Segmentation",
+      "doi": "10.62051/ijcsit.v8n9.03",
+      "url": "https://doi.org/10.62051/ijcsit.v8n9.03",
+      "venue": "International Journal of Computer Science and Information Technology",
+      "date": "2026-12-29",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Sicong Ma"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "PLD-DETR for Transmission-Line Defect Detection in UAV Imagery",
+      "doi": "10.3390/electronics0004751562",
+      "url": "https://doi.org/10.3390/electronics0004751562",
+      "venue": "Electronics",
+      "date": "2026-12-29",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Yiwen Ren",
+        "Shizhou Xu",
+        "Qi Sun"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Attention-Guided Multi-Scale Feature Fusion based YOLOv7+ for Underwater Object Detection",
+      "doi": "10.14445/23488549/ijece-v13i12p110",
+      "url": "https://doi.org/10.14445/23488549/ijece-v13i12p110",
+      "venue": "International Journal of Electronics and Communication Engineering",
+      "date": "2026-12-29",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Atul Patil",
+        "Vinay Kumar Singh"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Surrogate-Assisted Evolutionary Neural Architecture Search for Breast Histopathological Image Classification",
+      "doi": "10.1142/s1469026827420016",
+      "url": "https://doi.org/10.1142/s1469026827420016",
+      "venue": "International Journal of Computational Intelligence and Applications",
+      "date": "2026-12-29",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Xujing Ma",
+        "Huijie Ruan",
+        "Weichen Pang",
+        "Ping Wang",
+        "Xiaoling Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "SDA-MIL: Scale-Aware and Distance-Aware Multiple Instance Learning for Whole-Slide Image Classification",
+      "doi": "10.1093/bioinformatics/btag979",
+      "url": "https://doi.org/10.1093/bioinformatics/btag979",
+      "venue": "Bioinformatics",
+      "date": "2026-12-29",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Mingjie Chen",
+        "Shengjiao Fan",
+        "Zheng Li",
+        "Yanxiao Gao",
+        "Ye Li",
+        "Ruxin Wang",
+        "Hao Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Hyperspectral image classification using confidence-aware hypergraph propagation with multidirectional context modelling",
+      "doi": "10.1080/01431161.2026.2782926",
+      "url": "https://doi.org/10.1080/01431161.2026.2782926",
+      "venue": "International Journal of Remote Sensing",
+      "date": "2026-12-29",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Shuaipu Wang",
+        "Xianglan Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "Unsupervised Anomaly Detection of Precursors to Fatigue Failure in PET Films under Cyclic Bending",
+      "doi": "10.1021/acsaenm.6c01632",
+      "url": "https://doi.org/10.1021/acsaenm.6c01632",
+      "venue": "ACS Applied Engineering Materials",
+      "date": "2026-12-29",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Yusho Kishimoto",
+        "Kyohei Hisano",
+        "Jiayi Yu",
+        "Masayuki Kishino",
+        "Atsushi Shishido"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
+      "routes": []
+    },
     {
       "title": "Secure Object Detection for Autonomous Vehicles",
       "doi": "10.64388/ire1727411",
@@ -79,6 +380,39 @@
       ],
       "source": "Crossref",
       "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "A spectral-spatial state-space and graph attention model for efficient hyperspectral image classification",
+      "doi": "10.1504/ijict.2027.10083101",
+      "url": "https://doi.org/10.1504/ijict.2027.10083101",
+      "venue": "International Journal of Information and Communication Technology",
+      "date": "2026-12-28",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Qun Liu"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
+      "title": "How much of a per-class gain is noise? A controlled multi-seed benchmark of YOLOv8, YOLO11, YOLO12 and RT-DETR for steel surface defect detection with test-set uncertainty quantification",
+      "doi": "10.1371/journal.pone.0360841",
+      "url": "https://doi.org/10.1371/journal.pone.0360841",
+      "venue": "PLoS ONE",
+      "date": "2026-12-28",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Woowon Jeong",
+        "JongHwi Song"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
       "routes": []
     },
     {
@@ -240,6 +574,23 @@
       ],
       "source": "Crossref",
       "added": "2026-12-26",
+      "routes": []
+    },
+    {
+      "title": "PCA-Based HOG Features Reduction for Herbal Leaf Image Classification using MobileNetV2 and SVM",
+      "doi": "10.53623/gisa.v6i2.1610",
+      "url": "https://doi.org/10.53623/gisa.v6i2.1610",
+      "venue": "Green Intelligent Systems and Applications",
+      "date": "2026-12-25",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Steffanie Angelica",
+        "Nur Rachmat"
+      ],
+      "source": "Crossref",
+      "added": "2026-12-30",
       "routes": []
     },
     {
@@ -565,6 +916,24 @@
       "routes": []
     },
     {
+      "title": "Stress-dependent assignment stability in aerial tiny-object detection",
+      "doi": "10.1016/j.neucom.2026.136100",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136100",
+      "venue": "Neurocomputing",
+      "date": "2026-12-24",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Yede Liu",
+        "Fang Wang",
+        "Jun Li"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-26",
+      "routes": []
+    },
+    {
       "title": "Dual-FE-AD: Dual feature extractor-based anomaly detection with ConvNeXt-ViT in steel manufacturing",
       "doi": "10.1016/j.heliyon.2026.e45877",
       "url": "https://doi.org/10.1016/j.heliyon.2026.e45877",
@@ -821,6 +1190,25 @@
       ],
       "source": "Crossref",
       "added": "2026-12-24",
+      "routes": []
+    },
+    {
+      "title": "Uncertainty-aware multi-scale attention deformable CNN for trustworthy medical image classification",
+      "doi": "10.1016/j.neucom.2026.136053",
+      "url": "https://doi.org/10.1016/j.neucom.2026.136053",
+      "venue": "Neurocomputing",
+      "date": "2026-12-23",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Hamza Hussaini",
+        "Eyad Elyan",
+        "Shahana Bano",
+        "Carlos Francisco Moreno‐García"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-26",
       "routes": []
     },
     {
@@ -1206,6 +1594,28 @@
       ],
       "source": "OpenAlex",
       "added": "2026-12-24",
+      "routes": []
+    },
+    {
+      "title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition",
+      "doi": "10.1016/j.media.2026.104435",
+      "url": "https://doi.org/10.1016/j.media.2026.104435",
+      "venue": "Medical Image Analysis",
+      "date": "2026-12-22",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Dong Zhang",
+        "Shaoyi Du",
+        "Jing Yang",
+        "Xin Yuan",
+        "Zhiqiang Tian",
+        "Jue Jiang",
+        "Juan Wang"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
       "routes": []
     },
     {
@@ -3053,6 +3463,28 @@
       "routes": []
     },
     {
+      "title": "Image Recognition Model and Quality Detection for Grain",
+      "doi": "10.62527/joiv.10.6-2.4715",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.4715",
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "date": "2026-12-14",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Nurzulaikha Abdullah",
+        "Nurul Dini Faqriah Miza Azmi",
+        "Amirul Erfan Saat",
+        "Hakimah Mat Harun",
+        "NUR AISYAH MOHD AZWAN",
+        "Nazaratul Asifa Abdullah Salim",
+        "Fakhitah Ridzuan"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
       "title": "Deep learning frameworks for semiconductor defect detection and yield prediction",
       "doi": "10.61173/stecep16402",
       "url": "https://doi.org/10.61173/stecep16402",
@@ -4670,6 +5102,27 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1002/anse.70153",
       "checked_title": "Training Image Classification Neural Networks for Optimal Performance in Excitation–Emission Sensing of Pathogenic Bacteria"
+    },
+    {
+      "title": "Attention-Augmented Hybrid CNN–Transformer Network for Endoscopic Image Classification of Gastrointestinal Diseases",
+      "doi": "10.5815/ijem.2026.06.12",
+      "url": "https://doi.org/10.5815/ijem.2026.06.12",
+      "venue": "International Journal of Engineering and Manufacturing",
+      "date": "2026-12-08",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Vivek Duraivelu",
+        "Srinivas Mulkalapalli",
+        "Spandana L.",
+        "Boddu Srilatha",
+        "B. Suresh Kumar",
+        "Kishore Dasari"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
+      "routes": []
     },
     {
       "title": "MLAD-Wafer: Multi-Level Anomaly Detection on WM-811K with Few-Shot Per-Class Level Selection",
@@ -6903,6 +7356,22 @@
       "routes": []
     },
     {
+      "title": "Improved CNN Based on Dynamic Feature Aggregation and Multi-Scale Fusion for Human-Horse Image Recognition",
+      "doi": "10.56028/ijpe.1.1.870-882.2026",
+      "url": "https://doi.org/10.56028/ijpe.1.1.870-882.2026",
+      "venue": "International journal of physics and energy",
+      "date": "2026-12-01",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Junchao Zhao"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
       "title": "Assistive Artificial Intelligence Technology: The Role of Image Classification Algorithms and a Comparative Performance Analysis",
       "doi": "10.55041/ijsrem69802",
       "url": "https://doi.org/10.55041/ijsrem69802",
@@ -7299,6 +7768,33 @@
       "routes": []
     },
     {
+      "title": "Suppression of imprint effect in AlScN-based ferroelectric capacitors and dynamic response for image recognition acceleration",
+      "doi": "10.1088/1674-4926/26050048",
+      "url": "https://doi.org/10.1088/1674-4926/26050048",
+      "venue": "Journal of Semiconductors",
+      "date": "2026-12-01",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Haiming Qin",
+        "Ping Xue",
+        "Cong Han",
+        "Rui Hu",
+        "Weijing Shao",
+        "Nan He",
+        "Hao Zhang",
+        "石云舟",
+        "Dayu Zhou",
+        "Yu Wang",
+        "Xinpeng Wang",
+        "Yi Tong"
+      ],
+      "source": "OpenAlex",
+      "added": "2026-12-30",
+      "routes": []
+    },
+    {
       "title": "Quantum-classical hybrid architecture with dynamic entanglement attention for efficient image classification",
       "doi": "10.1088/1402-4896/aec8ff",
       "url": "https://doi.org/10.1088/1402-4896/aec8ff",
@@ -7505,43 +8001,6 @@
       "verified_by": "Crossref",
       "record_url": "https://api.crossref.org/works/10.1016/j.patrec.2026.11.044",
       "checked_title": "Spatial-spectral relation-aware outlier detection for noise-robust hyperspectral image classification"
-    },
-    {
-      "title": "Stress-dependent assignment stability in aerial tiny-object detection",
-      "doi": "10.1016/j.neucom.2026.136100",
-      "url": "https://doi.org/10.1016/j.neucom.2026.136100",
-      "venue": "Neurocomputing",
-      "date": "2026-12-01",
-      "domains": [
-        "OD"
-      ],
-      "authors": [
-        "Yede Liu",
-        "Fang Wang",
-        "Jun Li"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-26",
-      "routes": []
-    },
-    {
-      "title": "Uncertainty-aware multi-scale attention deformable CNN for trustworthy medical image classification",
-      "doi": "10.1016/j.neucom.2026.136053",
-      "url": "https://doi.org/10.1016/j.neucom.2026.136053",
-      "venue": "Neurocomputing",
-      "date": "2026-12-01",
-      "domains": [
-        "CLS"
-      ],
-      "authors": [
-        "Hamza Hussaini",
-        "Eyad Elyan",
-        "Shahana Bano",
-        "Carlos Francisco Moreno‐García"
-      ],
-      "source": "OpenAlex",
-      "added": "2026-12-26",
-      "routes": []
     },
     {
       "title": "SAYOv12: A Shuffle Attention-Enhanced YOLOv12 Model for Object Detection in Autonomous Driving Environments",

@@ -1,5 +1,68 @@
 [
   {
+    "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
+    "url": "https://arxiv.org/abs/2612.45802",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis",
+    "url": "https://arxiv.org/abs/2612.45651",
+    "date": "2026-12-28",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection",
+    "url": "https://arxiv.org/abs/2612.45407",
+    "date": "2026-12-28",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Which Layers of Multimodal LLMs Are Effective for Anomaly Detection? A Layer-wise Analysis across Images and Videos",
+    "url": "https://arxiv.org/abs/2612.44741",
+    "date": "2026-12-28",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "RuleBookAD: Learning Readable Rule Books for Logical Anomaly Detection",
+    "url": "https://arxiv.org/abs/2612.44548",
+    "date": "2026-12-28",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "0-CLIP: Training-free Anomaly Detection Hidden in CLIP's Projection",
+    "url": "https://arxiv.org/abs/2612.43603",
+    "date": "2026-12-27",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Context Before Aggregation: Spatially Aligned Conditioning for Ultra-High-Resolution Object Detection",
+    "url": "https://arxiv.org/abs/2612.43347",
+    "date": "2026-12-27",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
     "title": "Beyond Known-Class Prompts: Sparse Factor Objectness for Open-World Object Detection",
     "url": "https://arxiv.org/abs/2612.42671",
     "date": "2026-12-26",
@@ -241,6 +304,15 @@
     "venue": "arXiv",
     "domains": [
       "OD"
+    ]
+  },
+  {
+    "title": "EXCEED: Distribution-Free False Discovery Control for Anomaly Localization from Nominal Images Only",
+    "url": "https://arxiv.org/abs/2612.43145",
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
     ]
   },
   {
