@@ -1,5 +1,50 @@
 [
   {
+    "title": "Quantum-Inspired Spectral-Spatial Pyramid Network for Hyperspectral Image Classification",
+    "url": "https://arxiv.org/abs/2612.47429",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "CLS"
+    ]
+  },
+  {
+    "title": "PriMuS: Transductive mutual scoring on foundation-model tokens improves a per-image anomaly detector for zero-shot industrial defect localization",
+    "url": "https://arxiv.org/abs/2612.47211",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
+    "title": "Resilient 3D Object Detection under Beam Sparsity: Structured Scan-Line Supervision and Soft Cross-Modal Gating",
+    "url": "https://arxiv.org/abs/2612.46987",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Advection-Consistent Spatiotemporal Modeling for Event-Based Small Object Detection",
+    "url": "https://arxiv.org/abs/2612.46183",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Remove the Ambiguity: Few-shot Multimodal Anomaly Detection Using Crossmodal Feature Replacer",
+    "url": "https://arxiv.org/abs/2612.46135",
+    "date": "2026-12-29",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
     "url": "https://arxiv.org/abs/2612.45802",
     "date": "2026-12-29",
@@ -234,7 +279,7 @@
     ]
   },
   {
-    "title": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+    "title": "ANR-RC: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
     "url": "https://arxiv.org/abs/2612.38336",
     "date": "2026-12-23",
     "venue": "arXiv",
