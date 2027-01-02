@@ -1,5 +1,42 @@
 [
   {
+    "title": "DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection",
+    "url": "https://arxiv.org/abs/2612.50796",
+    "date": "2026-12-31",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers",
+    "url": "https://arxiv.org/abs/2612.50336",
+    "date": "2026-12-31",
+    "venue": "arXiv",
+    "domains": [
+      "OD"
+    ]
+  },
+  {
+    "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+    "url": "https://arxiv.org/abs/2612.50087",
+    "date": "2026-12-31",
+    "venue": "arXiv",
+    "domains": [
+      "AD",
+      "AS"
+    ]
+  },
+  {
+    "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+    "url": "https://arxiv.org/abs/2612.49941",
+    "date": "2026-12-31",
+    "venue": "arXiv",
+    "domains": [
+      "AD"
+    ]
+  },
+  {
     "title": "Quantum-Inspired Spectral-Spatial Pyramid Network for Hyperspectral Image Classification",
     "url": "https://arxiv.org/abs/2612.47429",
     "date": "2026-12-29",

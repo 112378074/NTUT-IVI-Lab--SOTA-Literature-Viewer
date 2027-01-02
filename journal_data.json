@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sources": [
     {
       "name": "Crossref",
@@ -7,7 +7,7 @@
       "queries": 38,
       "planned": 38,
       "candidates": 3800,
-      "matched": 271,
+      "matched": 272,
       "errors": []
     },
     {
@@ -15,8 +15,8 @@
       "status": "ok",
       "queries": 4,
       "planned": 4,
-      "candidates": 325,
-      "matched": 247,
+      "candidates": 322,
+      "matched": 246,
       "errors": []
     }
   ],
@@ -33,6 +33,26 @@
       "authors": [],
       "source": "OpenAlex",
       "added": "2027-01-01",
+      "routes": []
+    },
+    {
+      "title": "Image Classification of Two-phase Flow Patterns Inside Effervescent Atomization Nozzles Based on Convolutional Neural Networks",
+      "doi": "10.47176/jafm.20.1.4702",
+      "url": "https://doi.org/10.47176/jafm.20.1.4702",
+      "venue": "Journal of Applied Fluid Mechanics",
+      "date": "2027-01-01",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "C. Chen",
+        "Y. H. Han",
+        "Q. Y. Zheng",
+        "Y. H. Guo",
+        "Z. W. Chen"
+      ],
+      "source": "Crossref",
+      "added": "2027-01-02",
       "routes": []
     },
     {
@@ -74,6 +94,25 @@
       ],
       "source": "OpenAlex",
       "added": "2027-01-01",
+      "routes": []
+    },
+    {
+      "title": "RAIF-DETR: A Reparameterized Adaptive Interaction Fusion Algorithm for Steel Surface Defect Detection",
+      "doi": "10.32604/cmes.2027.095644",
+      "url": "https://doi.org/10.32604/cmes.2027.095644",
+      "venue": "Computer Modeling in Engineering & Sciences",
+      "date": "2027-01-01",
+      "domains": [
+        "AD"
+      ],
+      "authors": [
+        "Qidi Liu",
+        "Enguo Chen",
+        "Qun Yan",
+        "Jianmin Yao"
+      ],
+      "source": "OpenAlex",
+      "added": "2027-01-02",
       "routes": []
     },
     {
@@ -152,6 +191,22 @@
       ],
       "source": "OpenAlex",
       "added": "2027-01-01",
+      "routes": []
+    },
+    {
+      "title": "A Study on an Improved YOLOv5 Model for Small Object Detection",
+      "doi": "10.54097/45hcaa53",
+      "url": "https://doi.org/10.54097/45hcaa53",
+      "venue": "Frontiers in Computing and Intelligent Systems",
+      "date": "2026-12-31",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Chuanshuo Zhang"
+      ],
+      "source": "Crossref",
+      "added": "2027-01-02",
       "routes": []
     },
     {
@@ -348,6 +403,26 @@
       "routes": []
     },
     {
+      "title": "DESIGN AND DEVELOPMENT OF AN AUTOMATED ROBOTIC ARM FOR BIOMEDICAL WASTE SEGREGATION USING YOLO-BASED OBJECT DETECTION",
+      "doi": "10.17148/ijarcce.2026.1512224",
+      "url": "https://doi.org/10.17148/ijarcce.2026.1512224",
+      "venue": "IJARCCE",
+      "date": "2026-12-31",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "Jeevan Kumar S",
+        "Manish JT",
+        "Naveen S",
+        "Madan D",
+        "Devika B"
+      ],
+      "source": "OpenAlex",
+      "added": "2027-01-02",
+      "routes": []
+    },
+    {
       "title": "FCEM-DETR: a frequency-aware and hypergraph-guided network for image-based aluminum profile surface defect detection",
       "doi": "10.1117/1.jei.35.6.063028",
       "url": "https://doi.org/10.1117/1.jei.35.6.063028",
@@ -363,6 +438,26 @@
       ],
       "source": "Crossref",
       "added": "2027-01-01",
+      "routes": []
+    },
+    {
+      "title": "A Dynamic Spectral-Spatial Perception and Decision Feedback Network for wetland hyperspectral image classification",
+      "doi": "10.1016/j.engappai.2026.117062",
+      "url": "https://doi.org/10.1016/j.engappai.2026.117062",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "date": "2026-12-31",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Yuquan Gan",
+        "Chang Su",
+        "Mengyu Zhao",
+        "Weidong Zhang",
+        "Tao Yu"
+      ],
+      "source": "OpenAlex",
+      "added": "2027-01-02",
       "routes": []
     },
     {
@@ -1109,6 +1204,23 @@
       "routes": []
     },
     {
+      "title": "Gradient Sensitivity Estimation of Convolutional Channels for Structural Pruning of UAV Small-Object Detectors",
+      "doi": "10.31319/2519-2884.rmv.2026.56",
+      "url": "https://doi.org/10.31319/2519-2884.rmv.2026.56",
+      "venue": "Collection of scholarly papers of Dniprovsk State Technical University (Technical Sciences)",
+      "date": "2026-12-28",
+      "domains": [
+        "OD"
+      ],
+      "authors": [
+        "М. А. Жмуцький",
+        "Андрій Олександрович Олійник"
+      ],
+      "source": "OpenAlex",
+      "added": "2027-01-02",
+      "routes": []
+    },
+    {
       "title": "A Hybrid Machine Learning Framework for Real-time Steel Surface Defect Detection Using Embedded Sensors",
       "doi": "10.18494/sam6663",
       "url": "https://doi.org/10.18494/sam6663",
@@ -1682,6 +1794,24 @@
       ],
       "source": "Crossref",
       "added": "2026-12-29",
+      "routes": []
+    },
+    {
+      "title": "Comparative Performance of Transfer Learning-Based Deep Learning Architectures for Multi-Class Animal Image Classification",
+      "doi": "10.17776/csj.1921896",
+      "url": "https://doi.org/10.17776/csj.1921896",
+      "venue": "Cumhuriyet Science Journal",
+      "date": "2026-12-24",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Yalçın Tahtalı",
+        "Lütfi Bayyurt",
+        "Ahmet Sinan Güler"
+      ],
+      "source": "Crossref",
+      "added": "2027-01-02",
       "routes": []
     },
     {
@@ -3531,6 +3661,26 @@
       ],
       "source": "Crossref",
       "added": "2026-12-18",
+      "routes": []
+    },
+    {
+      "title": "OI-Mamba: An Omnidirectional and Interleaved State-Space Model for Hyperspectral and LiDAR Image Classification",
+      "doi": "10.1109/tgrs.2026.3765186",
+      "url": "https://doi.org/10.1109/tgrs.2026.3765186",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "date": "2026-12-17",
+      "domains": [
+        "CLS"
+      ],
+      "authors": [
+        "Dekai Li",
+        "Guanhongye Peng",
+        "Uzair Aslam Bhatti",
+        "Jiaxin Li",
+        "Jón Atli Benediktsson"
+      ],
+      "source": "OpenAlex",
+      "added": "2027-01-02",
       "routes": []
     },
     {
